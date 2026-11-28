@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1181,
-    "title": "لماذا ترتاح لوعد مبهم أكثر من حقيقة صعبة؟",
-    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
-    "description": "هل تساءلت يومًا لماذا يمنحنا الغموض شعورًا بالراحة يفوق الحقيقة أحيانًا؟ قد يبدو الأمر غير منطقي، لكن عقولنا تعمل بطرق معقدة وغير متوقعة. عندما نواجه حقيقة قاسية، فإنها تتطلب منا مواجهة واقع قد لا نكون مستعدين له، وهذا بحد ذاته يولد ضغطًا نفسيًا هائلاً. أما الوعد المبهم، فهو يترك لنا مساحة للخيال والأمل، يسمح لأذهاننا ببناء سيناريوهات مثالية قد لا تتحقق أبدًا، لكنها في الوقت الحالي تبعث فينا شعورًا بالسكينة المؤقتة. هذا الهروب النفسي يمنحنا فرصة لتأجيل مواجهة الألم.  إنه أقرب لطريقة دفاعية تعكس احتياجنا العميق للأمان.  ما الذي يجعل أذهاننا تختار الأمل الزائف على الواقع المؤلم؟",
-    "hashtags": "#علم_نفس #فضول #تحليل_سلوك #مشاعر #غموض #حقيقة_صادمة #أمل #خيال #قوة_عقلية #psychology #curiosity #behavior #mindset #emotions #mystery",
-    "search_terms": [
-      "person staring thoughtfully out window cinematic",
-      "close up sad emotional face portrait",
-      "woman looking hopeful into distance",
-      "man contemplating difficult decision cinematic",
-      "person feeling relief after stress portrait",
-      "abstract feeling of hope and uncertainty"
-    ],
-    "duration": 14,
-    "title_theme": "red",
-    "read_theme": "purple",
-    "video_filter": "black",
-    "music": "a39.mp3",
-    "created_at": "2026-10-08T19:31:57.177325+00:00"
-  },
-  {
     "excel_number": 1182,
     "title": "السر وراء اقتناعك بفكرة لأن الجميع يكررونها",
     "read_text": "👇 التفسير النفسي في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_green",
     "music": "a37.mp3",
     "created_at": "2026-11-28T21:26:27.527381+00:00"
+  },
+  {
+    "excel_number": 1681,
+    "title": "ماذا يعني أن ينافسك أخوك في توافه الأمور؟",
+    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
+    "description": "هل لاحظت يومًا كيف يمكن للمنافسة أن تتسلل إلى أبسط علاقاتنا، حتى مع أقرب الناس إلينا؟ قد يبدو الأمر غريبًا، أن تجد شقيقك ينافسك في أمور تبدو بسيطة وغير ذات قيمة، لكن وراء هذا السلوك قصة أعمق مما تتخيل. غالبًا ما تخفي هذه المنافسة على التفاهات صراعًا خفيًا على الاهتمام، أو الاعتراف، أو حتى مكانة معينة في عائلتك. ربما يعكس هذا السلوك شعورًا بعدم الأمان، أو رغبة دفينة في إثبات الذات لشخص لطالما كنت تعتبره معيارًا لك. قد يكون الأمر متعلقًا بتجارب الطفولة المشتركة، حيث تشكلت ديناميكيات القوة والمقارنة منذ زمن بعيد. فهم هذه الدوافع النفسية هو مفتاح التعامل مع هذا الوضع. ما الذي يدفع شخصًا ما، وخاصة الأخ، إلى المنافسة معك على أصغر الأشياء؟",
+    "hashtags": "#علم_نفس #علاقات_أسرية #علم_نفس_اجتماعي #سلوك_بشري #تحليل_شخصية #منافسة_أشقاء #ديناميكيات_أسرية #فضول #غموض #مشاكل_عائلية #نصائح #تطوير_الذات #psychologyfacts #familydynamics #siblingrivalry",
+    "search_terms": [
+      "emotional family conflict cinematic",
+      "sibling rivalry subtle cinematic portrait",
+      "man looking frustrated quiet moment indoor",
+      "woman thoughtful looking away dramatic lighting",
+      "stress anxiety subtle visual metaphor",
+      "man feeling insecure close up"
+    ],
+    "duration": 11,
+    "title_theme": "black",
+    "read_theme": "purple",
+    "video_filter": "red",
+    "music": "a39.mp3",
+    "created_at": "2026-11-28T22:18:11.709295+00:00"
   }
 ]
