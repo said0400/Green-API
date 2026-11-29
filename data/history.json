@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1190,
-    "title": "ماذا يعني أن تصدق أول رواية تسمعها؟",
-    "read_text": "👇 السبب الحقيقي في الوصف👇",
-    "description": "هل فكرت يومًا لماذا يترسخ في ذهنك أول ما تسمعه عن شخص أو موقف ما؟ يبدو الأمر بسيطًا، لكنه يكشف عن آلية نفسية عميقة تتحكم في إدراكنا. هذه الظاهرة، المعروفة بتأثير الأولوية، تشكل قناعاتنا بشكل خفي، وغالبًا دون وعي منا. إنها كطبقة أولى من الطلاء تحدد لون التجربة المستقبلية. اكتشف كيف يمكن لتلك الانطباعات الأولية أن توجه قراراتنا وسلوكياتنا، وأن تقودنا نحو استنتاجات قد لا تكون دقيقة تمامًا. يتشكل عالمنا الداخلي من هذه الحكايات الأولى التي نصدقها، مما يؤثر على كيفية تفسيرنا للمعلومات اللاحقة. لماذا نسلم بهذه القصص الأولى دون تمحيص؟",
-    "hashtags": "#علم_النفس #التفكير #الإدراك #علم_نفس_اجتماعي #الانطباع_الأول #التحيز_المعرفي #قوة_العقل #العقل_الباطن #علم_نفس_سلوكي #Psychology #Mindset #Cognition #FirstImpression #ConfirmationBias #SelfAwareness",
-    "search_terms": [
-      "cinematic portrait thoughtful person",
-      "emotional close-up contemplation",
-      "person deep in thought, natural light",
-      "sadness and reflection, cinematic",
-      "first impression concept, abstract",
-      "psychological state, emotional portrait"
-    ],
-    "duration": 12,
-    "title_theme": "green",
-    "read_theme": "purple",
-    "video_filter": "black",
-    "music": "a52.mp3",
-    "created_at": "2026-10-09T17:34:51.670167+00:00"
-  },
-  {
     "excel_number": 1191,
     "title": "السر وراء خوفك من خسارة شيء لم تملكه",
     "read_text": "👇 التفسير الكامل في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "gray",
     "music": "a51.mp3",
     "created_at": "2026-11-29T19:35:28.214136+00:00"
+  },
+  {
+    "excel_number": 1690,
+    "title": "السر وراء شعور الأخت أن الجميع يسيئون فهمها",
+    "read_text": "👇 السبب الحقيقي في الوصف👇",
+    "description": "هل شعرت يومًا أن كل تصرفاتك تُفسر بطريقة خاطئة تمامًا؟  قد يبدو الأمر وكأنك تعيش في عالم موازٍ حيث لا يفهمك أحد، حتى أقرب الناس إليك.  هذا الشعور العميق بالإحباط والعزلة ليس مجرد خيال، بل هو مؤشر نفسي مهم يكشف عن تفاصيل دقيقة في عالمك الداخلي.  تتساءل لماذا تتكرر هذه المواقف؟  هل المشكلة في طريقة تواصلك أم في طبيعة الأشخاص من حولك؟  الجواب غالبًا ما يكون مزيجًا معقدًا من الاثنين، حيث تلعب توقعات الآخرين ودوافعك غير المعلنة دورًا كبيرًا.  عندما تشعر بأن الجميع يسيئون فهمك، فهذا يضعك في معركة خفية لتحسين صورتك وإثبات ذاتك.  تذكر أن قوة الفهم المتبادل تبدأ غالبًا من الداخل.  فما هو المفتاح الحقيقي لفك هذا اللغز النفسي المعقد؟",
+    "hashtags": "#علم_نفس #فهم_الذات #علاقات #تواصل_فعال #تحليل_شخصية #مشاكل_اجتماعية #احباط #نصائح_نفسية #تطوير_الذات #tiktokmena #relatable #psychology #misunderstood #selfawareness #socialdynamics",
+    "search_terms": [
+      "woman feeling misunderstood cinematic portrait",
+      "loneliness emotional close-up pensive",
+      "frustration isolation portrait thoughtful",
+      "internal struggle contemplation soft focus",
+      "woman looking away sadness thoughtful expression",
+      "communication breakdown close-up emotional"
+    ],
+    "duration": 11,
+    "title_theme": "yellow",
+    "read_theme": "green",
+    "video_filter": "dark_green",
+    "music": "a52.mp3",
+    "created_at": "2026-11-29T21:29:43.256065+00:00"
   }
 ]
