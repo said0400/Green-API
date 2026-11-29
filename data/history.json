@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1188,
-    "title": "لماذا تميل للمبالغة في أثر آخر تجربة؟",
-    "read_text": "👇 ما الذي يحدث فعلاً؟ في الوصف👇",
-    "description": "هل سبق وتساءلت لماذا يظل أثر آخر تجربة عالقاً في ذهنك، يتجاوز حجمها أو أهميتها الفعلية؟ يبدو أن هناك قوة خفية في أذهاننا تضخم بعض اللحظات، وتجعلها محورية في مسارنا. ما السر وراء هذا الميل البشري إلى رؤية الماضي من خلال عدسة مكبرة، حيث كل حدث يصبح درساً أو نهاية؟ إنها ليست مجرد ذاكرة، بل عملية نفسية معقدة تتحكم في تصورنا للأحداث وتأثيرها علينا. نحن نعيد تشكيل الماضي باستمرار، نمنحه معاني لم تكن فيه أصلاً. هذه المبالغة ليست عيباً، بل هي آلية دفاعية أو محاولة لإيجاد معنى في الفوضى. لكن متى تتحول هذه الآلية إلى عبء؟ هل يمكننا حقاً التعلم من تجاربنا دون أن ندعها تستهلك حاضرنا؟",
-    "hashtags": "#علم_النفس #التفكير_المفرط #الذاكرة #التحليل_النفسي #العلاقات #تطوير_الذات #مشاعر #صدمة #تجاوز_الصدمات #Psychology #Mindset #Behavioral_Analysis #Emotional_Intelligence #Self_Improvement #Mental_Health",
-    "search_terms": [
-      "emotional portrait introspection",
-      "mindful moment contemplation",
-      "thoughtful expression close-up",
-      "person reflecting deeply cinematic",
-      "woman pensive mood outdoor",
-      "man lost in thought looking away"
-    ],
-    "duration": 14,
-    "title_theme": "red",
-    "read_theme": "pink",
-    "video_filter": "dark_blue",
-    "music": "a50.mp3",
-    "created_at": "2026-10-09T03:10:59.935637+00:00"
-  },
-  {
     "excel_number": 1189,
     "title": "الحقيقة خلف اعتمادك على حدسك في أمور معقدة",
     "read_text": "👇 التفسير في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_green",
     "music": "a49.mp3",
     "created_at": "2026-11-29T04:01:13.322935+00:00"
+  },
+  {
+    "excel_number": 1688,
+    "title": "الحقيقة النفسية خلف قلق الأب من اختياراتك العاطفية",
+    "read_text": "👇 ما الذي يحدث فعلاً؟ في الوصف👇",
+    "description": "هل تخشى أن يكون خوف والدك عليك من قراراتك العاطفية مجرد انعكاس لقلقه الداخلي؟ قد يرتدي الآباء قناع الحماية، لكن في داخله قد تتصارع مخاوف أعمق لم يواجهها بعد.  ماذا لو كانت اعتراضاته ليست بدافع الغيرة، بل شعورًا بالأمان الناقص لديه؟  يكمن في أعماق النفس البشرية سر قديم حول كيفية انتقال القلق بين الأجيال، وكيف تؤثر تجارب الماضي على تصوراتنا للمستقبل.  إن فهم هذه الديناميكية الخفية يفتح بابًا لفهم أعمق لوالدك ولعلاقتكما.  ما هي الأسباب الحقيقية وراء تمسكه برأيه، وكيف يمكن كسر دائرة الخوف هذه؟  هل أنت مستعد لمواجهة الحقيقة النفسية التي تشكل حاجزًا صامتًا بينكما؟  ما الذي يجعله يرتبك بهذا الشكل أمام أي خطوة تخطوها في طريق الحب؟",
+    "hashtags": "#علم_النفس #قلق_الآباء #اختيارات_عاطفية #العلاقات_الأسرية #فهم_الآخرين #تطوير_الذات #نصائح_علاقات #صحة_نفسية #تحليل_سلوك #parental_anxiety #emotional_choices #family_dynamics #psychologytips #selfimprovement #relationshipadvice",
+    "search_terms": [
+      "father worried about daughter's relationship",
+      "parental anxiety over child's love life",
+      "man looking concerned, emotional portrait",
+      "generational anxiety, family conflict",
+      "inner struggle, emotional distress",
+      "father's protective fear, cinematic"
+    ],
+    "duration": 15,
+    "title_theme": "red",
+    "read_theme": "cyan",
+    "video_filter": "black",
+    "music": "a50.mp3",
+    "created_at": "2026-11-29T18:21:16.592161+00:00"
   }
 ]
