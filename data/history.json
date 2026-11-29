@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1185,
-    "title": "لماذا تبدو البداية أهم من النهاية في حكمك؟",
-    "read_text": "👇 الجزء الأهم موجود في الوصف👇",
-    "description": "هل لاحظت يومًا كيف أن الانطباعات الأولى تشكّل كل شيء؟ لماذا يملك العقل البشري هذه القوة الغريبة التي تجعل البداية تبدو دائمًا أهم بكثير من نهاية أي تجربة؟ إنها ظاهرة نفسية عميقة تتجاوز مجرد التفضيل السطحي، لتلامس جوهر إدراكنا وكيف نبني تصوراتنا عن الأشخاص والأحداث. يركز دماغنا على ما يأتي أولًا، ليبني عليه كل التوقعات اللاحقة، فتصبح الأخطاء البسيطة في البداية أكبر بكثير من إنجازات لاحقة. إن فهم هذه الآلية الخفية هو مفتاح فهم الآخرين وفهم أنفسنا بشكل أعمق. هذه المقدمات القوية تبني قناعات يصعب تغييرها، حتى لو توفرت أدلة مناقضة. هل يتشكل ما نراه بناءً على ما نتوقع رؤيته؟",
-    "hashtags": "#علم_نفس #سلوك_بشري #انطباع_أول #الإدراك #تطوير_الذات #علاقات #تحليل_نفسي #first_impression #psychologyfacts #humanbehavior #mindset #decisionmaking #bias #socialpsychology #selfimprovement",
-    "search_terms": [
-      "cinematic portrait thoughtful person thinking",
-      "emotional close-up face pensive mood",
-      "human connection deep thought introspection",
-      "memory formation first impression concept",
-      "psychological insight contemplative person",
-      "mind perception cognitive bias subtle emotion"
-    ],
-    "duration": 13,
-    "title_theme": "red",
-    "read_theme": "purple",
-    "video_filter": "dark_green",
-    "music": "a47.mp3",
-    "created_at": "2026-10-09T00:02:58.387548+00:00"
-  },
-  {
     "excel_number": 1186,
     "title": "ما الذي يحدث عندما تخلط بين الثقة والصحة؟",
     "read_text": "👇 ما وراء هذه الكلمات في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "purple",
     "music": "a46.mp3",
     "created_at": "2026-11-29T00:53:56.457656+00:00"
+  },
+  {
+    "excel_number": 1685,
+    "title": "ماذا يحدث عندما يشعر الأخ بالاستبدال؟",
+    "read_text": "👇 الجزء الأهم موجود في الوصف👇",
+    "description": "هل تساءلت يومًا عن الشعور الذي يعتري الأخ عندما يرى نفسه مستبدلاً في حياة والديه؟ إنها ليست مجرد غيرة عابرة، بل قد تكون جرحًا عميقًا يؤثر على علاقته بمن حوله. يتسلل هذا الشعور كظل خفي، يشوه إدراكه لذاته ولمكانته. سنكشف اليوم الستار عن الطبقات النفسية المعقدة التي تحيط بهذه التجربة المؤلمة. كيف تتجلى آثار هذا الاستبدال في السلوكيات اليومية؟ وما هي الأدوات التي يمكن أن تساعد في ترميم هذه العلاقة؟ فهم الدوافع الخفية وراء تصرفات الأخ يصبح مفتاحًا أساسيًا. العلاقة بين الأشقاء قوية، لكن الظروف قد تعصف بها. كيف نتعامل مع هذه المشاعر دون أن ندمر ما بنيناه؟ هل يمكن التعافي من هذا الشعور ومنع تكراره؟",
+    "hashtags": "#علم_نفس_الطفل #العلاقات_الأسرية #علم_نفس #دوافع_خفية #مشاعر_مكبوتة #تجارب_مؤلمة #تنمية_بشرية #تحليل_سلوك #FamilyDynamics #SiblingRivalry #PsychologyFacts #EmotionalIntelligence #PersonalGrowth #MentalHealth #RelationshipAdvice",
+    "search_terms": [
+      "sad brother looking out window cinematic",
+      "child feeling left out emotionally",
+      "sibling rivalry portrait",
+      "lonely young man thoughtful",
+      "family conflict close up emotion",
+      "boy feeling ignored cinematic"
+    ],
+    "duration": 13,
+    "title_theme": "purple",
+    "read_theme": "cyan",
+    "video_filter": "black",
+    "music": "a47.mp3",
+    "created_at": "2026-11-29T01:43:38.217211+00:00"
   }
 ]
