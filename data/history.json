@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1186,
-    "title": "ما الذي يحدث عندما تخلط بين الثقة والصحة؟",
-    "read_text": "👇 ما وراء هذه الكلمات في الوصف👇",
-    "description": "هل تعلم أن الثقة المفرطة في الصحة قد تكون بابًا للخطر؟ ماذا يحدث حقًا عندما يتداخل شعورنا بالأمان الصحي مع ثقتنا في قدرة أجسادنا على التحمل؟ غالبًا ما نميل إلى تجاهل العلامات الصغيرة، معتقدين أن قوتنا المناعية لا تُقهر، وأن هذه الأمور تحدث فقط للآخرين. لكن السر يكمن في الطريقة التي نفسر بها صحتنا، وكيف تسمح لنا أفكارنا ببناء حاجز وهمي حول أنفسنا. هذا الحاجز قد يجعلنا أكثر عرضة للمشاكل الصحية دون أن ندرك ذلك. يكمن التحدي في تحقيق التوازن؛ كيف يمكننا أن نثق في أجسادنا مع الحفاظ على اليقظة اللازمة؟ هل الوعي الحقيقي بالصحة يبدأ بالشك الصحي؟",
-    "hashtags": "#علم_النفس #صحة_نفسية #ثقة_بالنفس #صحة_جسدية #علاقات_صحية #تحليل_سلوك #فضول #غموض #معلومات_مهمة #نصائح #تفكير_عميق #psychology #self_confidence #health_awareness #mindset",
-    "search_terms": [
-      "man looking thoughtful outdoors cinematic",
-      "woman with worried expression close up emotional",
-      "person reflecting alone nature portrait",
-      "close up of eyes showing vulnerability",
-      "feeling of unease and contemplation",
-      "overcoming fear and doubt cinematic"
-    ],
-    "duration": 13,
-    "title_theme": "green",
-    "read_theme": "black",
-    "video_filter": "dark_blue",
-    "music": "a48.mp3",
-    "created_at": "2026-10-09T00:43:33.472343+00:00"
-  },
-  {
     "excel_number": 1187,
     "title": "السر وراء رفضك لحقيقة لا تناسب صورتك",
     "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a47.mp3",
     "created_at": "2026-11-29T01:43:38.217211+00:00"
+  },
+  {
+    "excel_number": 1686,
+    "title": "السر وراء خوف الأخت من أن تكبر وحدها",
+    "read_text": "👇 ما وراء هذه الكلمات في الوصف👇",
+    "description": "هل تشعر أحيانًا بأن عمرك يمر بسرعة جنونية وأنت لم تحقق ما كنت تصبو إليه؟ ما سر هذا الشعور العميق بالوحدة الذي يتسلل إلى نفوس البعض مع تقدم العمر؟ هناك طبقات خفية من الخوف تربط بين مرور الزمن والخوف من الوحدة، وكأن كل لحظة تمر هي خطوة أقرب إلى مصير مجهول. غالبًا ما يكون هذا الخوف أعمق من مجرد تفضيل الشركة، بل هو نداء فطري للارتباط والأمان. نستعرض هنا كيف تتشكل هذه الهواجس وكيف تؤثر على قراراتنا وعلاقاتنا. قد يكمن الحل في فهم جذور هذا القلق العميق، وكيف يمكننا إعادة صياغة مفهومنا عن النمو والوحدة. هل سبق لك أن شعرت بهذا الثقل في قلبك مع كل عام يمر، متسائلاً ما إذا كنت على المسار الصحيح نحو حياة مليئة بالمعنى أم مجرد تائه في بحر الزمن؟",
+    "hashtags": "#علم_النفس #خوف_الوحدة #كبر_بالعمر #نفسية #تحليل_سلوك #مشاعر #تطوير_الذات #علاقات #فضول #تأملات #Psychology #FearOfBeingAlone #SelfReflection #LifeStages #Mindset",
+    "search_terms": [
+      "woman looking out window pensive",
+      "young woman thoughtful alone",
+      "female anxiety clock ticking",
+      "woman feeling lonely indoors",
+      "woman reflecting on life",
+      "close up sad woman face"
+    ],
+    "duration": 11,
+    "title_theme": "cyan",
+    "read_theme": "pink",
+    "video_filter": "dark_blue",
+    "music": "a48.mp3",
+    "created_at": "2026-11-29T02:45:38.910871+00:00"
   }
 ]
