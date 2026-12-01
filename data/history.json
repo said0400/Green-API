@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1200,
-    "title": "ما الذي يحدث عندما تعاند فقط لأنك دُفعت؟",
-    "read_text": "👇 التفاصيل التي تغير كل شيء في الوصف👇",
-    "description": "لماذا يصر البعض على تحدي الأوامر حتى لو كانت منطقية، فقط لأنهم شعروا بأن هناك قوة تحاول السيطرة عليهم؟ هل هو مجرد عناد أم دفاع نفسي عميق يتجاوز مجرد الرفض؟ هذا الشعور بالدفع القسري يثير في النفس مقاومة لا شعورية، ورغبة في استعادة السيطرة حتى لو كان الثمن باهظاً. في أعماق النفس البشرية، يكمن مبدأ أساسي وهو حب الحرية والاستقلالية. عندما نشعر بأن هذه الحرية مهددة، حتى لو كان التهديد بسيطاً، فإن آليات الدفاع تبدأ بالعمل. هذا التحدي ليس بالضرورة سلبياً، فقد يكون مؤشراً على قوة الشخصية والوعي بالذات. لكن أين يقع الخط الفاصل بين إثبات الذات والحمق الناتج عن العناد؟ متى يتحول هذا التحدي إلى سلوك مدمر؟ هل أنت شخص يفضل القيادة أم ترفض أي محاولة للتوجيه؟",
-    "hashtags": "#علم_النفس #سلوك_بشري #العناد #الشخصية #السيطرة #الاستقلالية #التحفيز #التفكير #تحليل_السلوك #الدافعية #Psychology #HumanBehavior #Defiance #Control #SelfEsteem",
-    "search_terms": [
-      "man resisting external force cinematic",
-      "woman defiant expression close up emotional",
-      "feeling controlled internal struggle cinematic",
-      "inner conflict portrait dramatic lighting",
-      "person pushing back against unseen pressure",
-      "struggle for autonomy emotional portrait"
-    ],
-    "duration": 15,
-    "title_theme": "pink",
-    "read_theme": "yellow",
-    "video_filter": "gray",
-    "music": "a67.mp3",
-    "created_at": "2026-10-10T16:24:54.274237+00:00"
-  },
-  {
     "excel_number": 1201,
     "title": "لماذا تتصل أمك في اللحظة التي تحتاج فيها عزلة؟",
     "read_text": "👇 الجزء الأهم موجود في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a66.mp3",
     "created_at": "2026-12-01T00:25:18.917250+00:00"
+  },
+  {
+    "excel_number": 1700,
+    "title": "الحقيقة خلف حاجة الأب لأن يُحترم قبل أن يُفهم",
+    "read_text": "👇 التفاصيل التي تغير كل شيء في الوصف👇",
+    "description": "هل سمعت يومًا بأن احترام الأب يأتي قبل أي محاولة للفهم؟ هذا ما يتجاهله الكثيرون، مما يخلق فجوة عميقة بين الأجيال. يظن البعض أن الحب وحده يكفي، لكن الأب يحمل بداخله رغبة أصيلة في تقدير مكانته ودوره. قد تبدو هذه الحاجة بسيطة، لكنها جوهرية في بناء علاقة متينة قائمة على الاحترام المتبادل. عندما يشعر الأب بالتقدير، تنفتح لديه أبواب أرحب للفهم والتواصل. عدم تلبيتها يخلق جدارًا غير مرئي يعيق أي محاولة للتواصل الحقيقي. هذه الديناميكية النفسية تؤثر بعمق على تماسك الأسرة ومستقبل العلاقات. ما هي الخطوات التي يمكنك اتخاذها لتعزيز هذا الاحترام في حياتك اليومية؟ فكر مليًا في أفعالك وكلماتك.",
+    "hashtags": "#علم_نفس #احترام_الوالدين #علاقات_أسرية #تقدير #أبوة #تواصل_فعال #فهم_الآخر #تحليل_سلوك #ديناميكيات_نفسية #قوة_الاحترام #FamilyDynamics #Parenting #Respect #Psychology #Understanding",
+    "search_terms": [
+      "father son emotional moment cinematic",
+      "parent child understanding close up",
+      "man reflecting thoughtful cinematic portrait",
+      "generational gap connection cinematic",
+      "family respect quiet moment",
+      "fatherhood emotional connection intimate"
+    ],
+    "duration": 12,
+    "title_theme": "green",
+    "read_theme": "black",
+    "video_filter": "purple",
+    "music": "a67.mp3",
+    "created_at": "2026-12-01T04:16:51.792068+00:00"
   }
 ]
