@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1203,
-    "title": "ماذا يعني أن ينسحب أخوك وقت المواجهة؟",
-    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
-    "description": "هل شعرت يومًا بالصدمة عندما تجد أقرب الناس إليك يختفي عند احتدام الموقف؟ لماذا يختار البعض الفرار بدلاً من المواجهة، خاصة من يفترض أنهم سندك؟ هذا التصرف ليس مجرد ضعف، بل هو لغة صامتة تحمل معاني عميقة عن شخصيته وقيمه. قد يدل على خوف دفين، أو عدم قدرة على تحمل الضغوط، أو حتى عدم اكتراث حقيقي بمجريات الأمور. البعض يراها خيانة، بينما يراها آخرون حكمة في تجنب الصراع. لكن ماذا تخبرنا هذه الـ«انسحابات» عن طبيعة العلاقة نفسها، وعن الأدوار التي نلعبها فيها؟ هل اختفاؤه وقت الأزمة هو رسالة لك، أم عن نفسه؟",
-    "hashtags": "#علم_النفس #علاقات_أسرية #تحليل_سلوك #تنمية_بشرية #مشاعر #علم_اجتماع #نصائح #قصص #تطوير_الذات #فهم_الآخر #Psychology #BehavioralAnalysis #Relationships #FamilyDynamics #EmotionalIntelligence",
-    "search_terms": [
-      "emotional man looking away cinematic",
-      "person overwhelmed stress portrait",
-      "lonely individual in thought cinematic",
-      "sadness isolation close up dramatic",
-      "person facing dilemma cinematic portrait",
-      "man looking out window pensive"
-    ],
-    "duration": 13,
-    "title_theme": "green",
-    "read_theme": "yellow",
-    "video_filter": "purple",
-    "music": "a70.mp3",
-    "created_at": "2026-10-10T20:44:35.380517+00:00"
-  },
-  {
     "excel_number": 1204,
     "title": "السر وراء كلام أختك اللطيف حين تغضب منك",
     "read_text": "👇 ما الذي يحدث فعلاً؟ في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_green",
     "music": "a69.mp3",
     "created_at": "2026-12-01T07:56:13.598289+00:00"
+  },
+  {
+    "excel_number": 1703,
+    "title": "ماذا يحدث عندما يقيّمك مديرك بنظرة واحدة؟",
+    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
+    "description": "هل تعلم أن انطباع مديرك الأول عنك يمكن أن يحدد مسارك المهني بأكمله؟ تلك النظرة الواحدة السريعة تحمل في طياتها تقييمًا أعمق مما تتصور، وكأنها تلخص سنوات من الخبرة في لحظة خاطفة. لكن ما هي الأسرار التي تكشفها تلك النظرة؟ وكيف تشكّل صورة ذهنية يصعب تغييرها؟ في هذا الفيديو، نغوص في أعماق علم النفس الإداري لنكشف كيف تقوم هذه التقييمات اللاواعية بتشكيل قرارات المصير. سنستعرض العوامل الخفية التي تؤثر في حكم المدير، وكيف يمكن لتفسير خاطئ لنظرة واحدة أن يؤدي إلى سوء فهم كبير. اكتشف كيف تترك انطباعًا قويًا من اللحظة الأولى. كيف يمكن لنظرة واحدة أن تمنحك فرصة ذهبية أو تقضي عليها؟",
+    "hashtags": "#علم_النفس #مديرك #تقييم_الأداء #انطباع_أول #مسار_مهني #psychology #management #first_impression #career_path #workplace #leadership #performance_review #behavioral_analysis #self_improvement #social_skills",
+    "search_terms": [
+      "emotional portrait manager assessment",
+      "manager judging employee first impression cinematic",
+      "psychology of workplace evaluation subtle glance",
+      "career path decision subconscious bias manager",
+      "human resources assessment subtle cues portrait",
+      "professional development first impression stress cinematic"
+    ],
+    "duration": 12,
+    "title_theme": "red",
+    "read_theme": "orange",
+    "video_filter": "dark_blue",
+    "music": "a70.mp3",
+    "created_at": "2026-12-01T08:45:38.113219+00:00"
   }
 ]
