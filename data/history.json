@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1201,
-    "title": "لماذا تتصل أمك في اللحظة التي تحتاج فيها عزلة؟",
-    "read_text": "👇 الجزء الأهم موجود في الوصف👇",
-    "description": "هل شعرت يومًا أن العالم يتآمر عليك لمنع لحظة هدوئك؟ لماذا تظهر والدتك دائمًا في الوقت الذي تشتد فيه حاجتك للعزلة التامة، وكأنها تملك جهاز استشعار خاص بها؟ هل هو محض صدفة أم أن هناك تفسيرًا أعمق لهذا التزامن الغريب؟ قد نعتقد أن الأمر يتعلق بحاجتها للتواصل فقط، لكن الحقيقة قد تكون أكثر تعقيدًا وإثارة للدهشة. يتجاوز الأمر مجرد القلق العادي؛ إنه يتعلق بعلم النفس البشري المعقد، وحاجتنا الفطرية للرعاية، وكيف تترجم أمهاتنا ذلك إلى تصرفات لا إرادية. هذه اللحظات، رغم إزعاجها، تحمل بصمة عميقة لعلاقة لا مثيل لها. متى كانت آخر مرة شعرت فيها بهذا النوع من التوقيت المثالي وغير المرغوب فيه؟",
-    "hashtags": "#علم_النفس #علاقات_أسرية #تحليل_سلوك #الأمومة #عزلة #فضول #صدمة_نفسية #تواصل #حياة_واقعية #psychology #family_dynamics #motherhood #connection #curiosity #real_life",
-    "search_terms": [
-      "woman seeking solitude cinematic",
-      "emotional portrait isolation",
-      "mother calling daughter thoughtful",
-      "person overwhelmed by demands",
-      "need for personal space",
-      "vulnerability seeking comfort"
-    ],
-    "duration": 15,
-    "title_theme": "green",
-    "read_theme": "purple",
-    "video_filter": "black",
-    "music": "a68.mp3",
-    "created_at": "2026-10-10T18:05:01.689078+00:00"
-  },
-  {
     "excel_number": 1202,
     "title": "الحقيقة خلف نصيحة الأب التي تأتي كأمر",
     "read_text": "👇 ما وراء هذه الكلمات في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "purple",
     "music": "a67.mp3",
     "created_at": "2026-12-01T04:16:51.792068+00:00"
+  },
+  {
+    "excel_number": 1701,
+    "title": "لماذا تتعبك المهام السهلة إذا كانت مراقبة؟",
+    "read_text": "👇 الجزء الأهم موجود في الوصف👇",
+    "description": "هل سبق وشعرت بإرهاق غريب أمام مهمة بسيطة جداً، فقط لأنك تعلم أن شخصاً ما يراقبك؟ هذا الشعور المربك ليس وهماً، بل هو صدى عميق لما يحدث داخل عقولنا تحت ضغط المراقبة. لماذا تتغير ديناميكيات أدائنا وتصبح أبسط المهام عبئاً ثقيلاً بمجرد أن نعرف أن الأنظار مسلطة علينا؟ إنها ظاهرة نفسية تتقاطع فيها الهشاشة مع القوة الخفية للانتباه الجماعي. اكتشف كيف يؤثر مجرد وجود شخص آخر، ولو بشكل غير مباشر، على قدرتنا على التركيز والإنجاز. إن فهم هذه الآلية النفسية يفتح لنا أبواباً لفهم أعمق لأنفسنا ولتفاعلاتنا اليومية، وكيف يمكننا التغلب على هذا التوتر غير المبرر. هل هذه المراقبة هي في الحقيقة محفز مكبوت أم أنها مجرد قيد وهمي؟",
+    "hashtags": "#علم_نفس #علم_النفس #الاداء #الانجاز #تحفيز #تطوير_الذات #صحة_نفسية #علم_السلوك #psychology #selfimprovement #motivation #productivity #mindset #behavioralpsychology #performance",
+    "search_terms": [
+      "person feeling watched cinematic portrait",
+      "anxious individual under observation emotional closeup",
+      "psychological pressure in public cinematic shot",
+      "subtle stress of being seen portrait footage",
+      "vulnerable person feeling judged cinematic close-up",
+      "internal struggle under scrutiny emotional atmosphere"
+    ],
+    "duration": 13,
+    "title_theme": "orange",
+    "read_theme": "green",
+    "video_filter": "dark_blue",
+    "music": "a68.mp3",
+    "created_at": "2026-12-01T06:18:04.977158+00:00"
   }
 ]
