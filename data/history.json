@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1209,
-    "title": "ماذا يعني أن يقلدك أخوك ثم يسخر منك؟",
-    "read_text": "👇 ما الذي يقصده فعلاً؟ في الوصف👇",
-    "description": "هل شعرت يومًا بأن هناك سرًا غريبًا يكمن خلف تقليد أخيك لك ثم سخرية لاذعة؟ إنها ليست مجرد لعبة عابرة، بل قد تكون انعكاسًا أعمق للصراعات الخفية ورغبات لا واعية. هذه الأفعال المتناقضة تخفي رسائل مشفرة حول علاقتكما وديناميكيات القوة بينكما. قد يكشف التقليد عن الإعجاب والرغبة في التقارب، بينما السخرية قد تنبع من الغيرة أو محاولة إثبات التفوق. هذه السلوكيات المتشابكة تحتاج إلى فهم دقيق لتفكيك ألغازها النفسية. ما هي الأسباب الحقيقية وراء هذا التصرف المزدوج الذي يجعلك تتساءل عن معناه الحقيقي؟ هل هو تعبير عن حب معقد أم صراع على الاهتمام؟",
-    "hashtags": "#علم_النفس #علم_النفس_الاجتماعي #العلاقات_الأسرية #ديناميكيات_السلطة #التقليد #السخرية #فهم_السلوك #تحليل_الشخصية #التواصل_غير_اللفظي #الغيرة #الاخوة #psychology #familydynamics #behavioranalysis #siblingrivalry",
-    "search_terms": [
-      "brother sibling rivalry emotional portrait",
-      "childhood imitation subtle conflict cinematic",
-      "family dynamics subtle tension close up",
-      "sibling relationship complex emotions thoughtful",
-      "childhood imitation playful yet serious",
-      "emotional family portrait brother sister"
-    ],
-    "duration": 12,
-    "title_theme": "cyan",
-    "read_theme": "yellow",
-    "video_filter": "gray",
-    "music": "a10.mp3",
-    "created_at": "2026-10-11T16:00:19.531586+00:00"
-  },
-  {
     "excel_number": 1210,
     "title": "السر وراء تعليقات أختك على ثقتك بنفسك",
     "read_text": "👇 السر وراء ذلك في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a5.mp3",
     "created_at": "2026-12-02T07:20:02.563463+00:00"
+  },
+  {
+    "excel_number": 1709,
+    "title": "لماذا تخشى الترقية التي سعيت لها؟",
+    "read_text": "👇 ما الذي يقصده فعلاً؟ في الوصف👇",
+    "description": "هل شعرت يومًا بالخوف من تحقيق هدف طالما حلمت به، خاصةً عندما تكون الترقية التي اجتهدت لأجلها على وشك الوقوع؟ قد يبدو هذا متناقضًا، لكن علم النفس يكشف لنا أسرارًا عميقة حول هذه الظاهرة. إن السعي نحو هدف يختلف تمامًا عن الاقتراب من تحقيقه فعليًا. كلما اقتربت من القمة، بدأت تظهر مخاوف لم تكن لتتخيلها، تتسلل إلى عقلك ببطء. قد تكون الخوف من الفشل في المستوى الجديد، أو القلق من تحمل مسؤوليات أكبر، أو ربما حتى الخوف من التغيير الذي سيحدث في حياتك. عقلك يبدأ في مقاومة ما يعتبره خروجًا عن منطقة الراحة المألوفة، حتى لو كانت تلك المنطقة ضيقة. يتجلى هذا الخوف في صور مختلفة، مثل التسويف، أو التقليل من شأن قدراتك، أو حتى البحث عن أعذار لتجنب الخطوة التالية. لكن ما هو الجذر الحقيقي لهذا الخوف المفاجئ، ولماذا يظهر في اللحظة التي نكون فيها على وشك النجاح؟",
+    "hashtags": "#علم_النفس #الخوف_من_النجاح #التحفيز #تطوير_الذات #علم_النفس_الإيجابي #تحليل_الشخصية #النجاح #التطوير_المهني #العلاقات_الإنسانية #التعامل_مع_الخوف #Psychology #FearOfSuccess #Motivation #SelfImprovement #PersonalGrowth",
+    "search_terms": [
+      "woman looking thoughtful, cinematic",
+      "man contemplating future, emotional portrait",
+      "person facing a dilemma, soft lighting",
+      "overcoming fear, subtle metaphor",
+      "career ambition, internal struggle",
+      "anxious anticipation, close-up portrait"
+    ],
+    "duration": 13,
+    "title_theme": "black",
+    "read_theme": "pink",
+    "video_filter": "black",
+    "music": "a10.mp3",
+    "created_at": "2026-12-02T09:33:20.694198+00:00"
   }
 ]
