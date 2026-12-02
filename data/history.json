@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1213,
-    "title": "ماذا يحدث لعقلك عندما تختبرك أمك بالتلميحات؟",
-    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
-    "description": "هل تعلم أن تلميحات الأم ليست مجرد كلمات عابرة، بل هي اختبارات عميقة للعقل البشري؟ ما الذي يحدث فعلاً في أعمق جزء من شخصيتك حين تخوض هذه التجربة غير المباشرة؟ يبدو الأمر بسيطًا، لكن خلف هذه العبارات القصيرة تكمن استراتيجيات معقدة مصممة لفهم ردود أفعالك الحقيقية. إنها آلية نفسية دقيقة تهدف إلى كشف نقاط قوتك وضعفك، وقدرتك على الفهم والاستجابة دون أوامر مباشرة. هل تشعر أحيانًا بالإرهاق من هذه التلميحات؟ هل تساءلت يومًا عن الغرض الحقيقي وراءها؟ قد تكون هذه الاختبارات هي مفتاح لفهم أعمق لنفسك ولطريقة تفاعلك مع الأشخاص الذين تهتم لأمرهم، وتعلمك كيف تقرأ ما بين السطور في علاقاتك. هل أنت دائمًا قادر على اجتياز هذه الاختبارات أم أن هناك ما تخفيه عن نفسك؟",
-    "hashtags": "#علم_نفس #اختبارات_الأم #العلاقات_الأسرية #تنمية_الذات #تحليل_السلوك #تلميحات #تواصل_غير_لفظي #فهم_النفس #قوة_الأم #Motherhood #Psychology #BehaviorAnalysis #FamilyDynamics #SubtleHints #MindGames",
-    "search_terms": [
-      "emotional woman thinking",
-      "mother and daughter thoughtful conversation",
-      "woman looking out window pensive",
-      "family emotional moment",
-      "woman reflecting introspection",
-      "subtle communication close up"
-    ],
-    "duration": 11,
-    "title_theme": "pink",
-    "read_theme": "yellow",
-    "video_filter": "dark_blue",
-    "music": "a16.mp3",
-    "created_at": "2026-10-11T21:06:30.767112+00:00"
-  },
-  {
     "excel_number": 1214,
     "title": "السر وراء قسوة الأب في لحظات خوفه عليك",
     "read_text": "👇 التفسير النفسي في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a15.mp3",
     "created_at": "2026-12-02T14:39:02.430424+00:00"
+  },
+  {
+    "excel_number": 1713,
+    "title": "لماذا يبدو الإنجاز عاديًا بعد تحقيقه؟",
+    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
+    "description": "هل شعرت يومًا بأن قمة الجبل بدت باهتة بمجرد الوصول إليها؟ لماذا يتحول الشغف المتوهج بالإنجاز إلى مجرد إحساس عابر بعد لحظات؟ يكمن السر في طبيعة الدماغ البشري وفهمه للمكافآت، فهو دائمًا يتطلع إلى التالي. عندما نضع هدفًا، فإن رحلة السعي إليه هي ما يمنحنا السعادة الحقيقية، وليس مجرد الظفر بالنتيجة. هذا السعي يفرز مواد كيميائية في الدماغ تجلب الشعور بالرضا والترقب. بمجرد الحصول على الهدف، تتوقف هذه الإفرازات، ويشعر الدماغ بفراغ يتطلب هدفًا جديدًا. إنها آلية بقاء تضمن استمرارنا في النمو والبحث. فهل نكون مدمنين على السعي أم أن هذا هو جوهر تطورنا؟",
+    "hashtags": "#علم_نفس #تطوير_الذات #تحفيز #سلوك_بشري #اكتشف_نفسك #فضول #تساؤلات #الحياة_قصيرة #تفكير #إنجاز #successmindset #psychology #motivation #selfimprovement #goalsetting",
+    "search_terms": [
+      "cinematic emotional portrait success disappointment",
+      "person looking thoughtful contemplative achievement plateau",
+      "man woman reflecting on journey goal reached emptiness",
+      "cinematic close-up face feeling anticlimactic after winning",
+      "portrait of person feeling unfulfilled after reaching summit",
+      "emotional journey goal achieved brain reward dopamine fading"
+    ],
+    "duration": 15,
+    "title_theme": "green",
+    "read_theme": "pink",
+    "video_filter": "dark_blue",
+    "music": "a16.mp3",
+    "created_at": "2026-12-02T15:21:01.504898+00:00"
   }
 ]
