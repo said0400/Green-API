@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1215,
-    "title": "لماذا يبرر أخوك وقاحته بقربه منك؟",
-    "read_text": "👇 الحقيقة كاملة في الوصف👇",
-    "description": "هل سبق لك أن تساءلت لماذا يفسر البعض وقاحته بكونه قريبًا منك؟ هذا الشعور المزدوج بالانزعاج والارتباك يخفي وراءه دوافع نفسية معقدة تتجاوز مجرد سوء الأدب العابر. قد تبدو هذه التصرفات أحيانًا كاختبار للحدود أو حتى كشكل غريب من أشكال طلب الاهتمام، لكنها غالبًا ما تعكس انعدام الأمان أو الحاجة إلى تأكيد الذات بطريقة مشوهة. يكمن السر في فهم أن هذا السلوك ليس دائمًا عدوانيًا متعمدًا، بل قد يكون عرضًا لتجربة شخصية أو آلية دفاعية لم يتم التعامل معها. كل كلمة قاسية تُقال قد تكون صرخة صامتة لحاجة أعمق، ونحن أحيانًا نقع في فخ الاستجابة بنفس القسوة، مما يزيد الطين بلة. يفتح الباب لفهم أعمق للغة غير المنطوقة خلف هذه التصرفات. هل حقًا القرب يمنح الحق في الإيذاء، أم أن هناك طريقة أخرى للتفاعل؟",
-    "hashtags": "#علم_النفس #العلاقات_الأسرية #السلوك_البشري #التواصل_الفعال #الدوافع_النفسية #الاحترام_المتبادل #التعامل_مع_الوقاحة #التحديات_الأسرية #فهم_الآخرين #النمو_الشخصي #PsychologyFacts #FamilyDynamics #HumanBehavior #EmotionalIntelligence #CommunicationSkills",
-    "search_terms": [
-      "emotional portrait isolated person looking away",
-      "thoughtful person close up cinematic",
-      "sadness reflection solitary figure",
-      "person feeling conflicted internal struggle",
-      "vulnerability close up portrait moody lighting",
-      "anxiety subtle expression cinematic"
-    ],
-    "duration": 12,
-    "title_theme": "orange",
-    "read_theme": "yellow",
-    "video_filter": "gray",
-    "music": "a18.mp3",
-    "created_at": "2026-10-11T23:18:24.503630+00:00"
-  },
-  {
     "excel_number": 1216,
     "title": "ماذا يعني أن تراقبك أختك أكثر مما تسمعك؟",
     "read_text": "👇 التفاصيل التي تغير كل شيء في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "gray",
     "music": "a17.mp3",
     "created_at": "2026-12-02T15:51:16.454328+00:00"
+  },
+  {
+    "excel_number": 1715,
+    "title": "ماذا يعني أن تؤجل الإرسال خوفًا من الخطأ؟",
+    "read_text": "👇 الحقيقة كاملة في الوصف👇",
+    "description": "هل تساءلت يومًا لماذا تشعر بقلق عميق قبل أن تضغط زر الإرسال، وكأنك تسلم حكم مصيرك؟ هذا التأجيل ليس مجرد تردد بسيط، بل هو صدى لدوافع نفسية أعمق تتجاوز مجرد الخوف من الخطأ الظاهري. إنها معركة داخلية بين رغبتك في الكمال وتجنب المواجهة مع احتمالية النقد أو الرفض. كل تأجيل هو محاولة لإعادة صياغة الواقع، لتجنب مواجهة احتماليات غير سارة، وللبحث عن الصيغة المثالية التي تضمن لك القبول المطلق، وهو ما قد يكون مستحيلًا. هذا السلوك يكشف عن قلق كامن تجاه تقييم الآخرين، وشعور بعدم الكفاءة الذاتية، ورغبة جامحة في السيطرة على ردود أفعال العالم. هل هذا الخوف يحميك حقًا، أم أنه يقيدك ويمنعك من التطور؟",
+    "hashtags": "#علم_النفس #تأجيل_الإرسال #الخوف_من_الخطأ #تطوير_الذات #تحليل_سلوك #الكمال #قلق #تفكير #علاقات #نصائح #تحفيز #selfimprovement #psychology #fearoffailure #mindset",
+    "search_terms": [
+      "anxiety before sending email cinematic",
+      "fear of judgment sending document emotional portrait",
+      "perfectionism struggle internal conflict close up",
+      "hesitation sending message thoughtful expression",
+      "procrastination before submission pensive mood",
+      "self doubt sending work cinematic portrait"
+    ],
+    "duration": 14,
+    "title_theme": "pink",
+    "read_theme": "orange",
+    "video_filter": "dark_blue",
+    "music": "a18.mp3",
+    "created_at": "2026-12-02T16:27:44.974804+00:00"
   }
 ]
