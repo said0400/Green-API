@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1219,
-    "title": "ماذا يحدث عندما تشعر أمك أنك تستغني عنها؟",
-    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
-    "description": "هل سبق لك أن شعرت أن أقرب الناس إليك، أمك، تبدأ في الانسحاب منك تدريجيًا؟ وماذا يعني ذلك حقًا عندما يبدأ هذا الانسحاب ليشعر وكأنك لم تعد جزءًا لا يتجزأ من عالمها؟ هناك أسباب نفسية عميقة تفسر هذا التحول المفاجئ، يتعلق الأمر بالاحتياج العاطفي العميق الذي تشعر به الأم وهو شعور معقد يتجاوز مجرد الحاجة إلى الرعاية. عندما تشعر الأم أن أبناءها أصبحوا مكتفين ذاتيًا، يبدأ شعور بالوحدة والفراغ يسيطر عليها، فتسعى لإعادة التأكيد على مكانتها وأهميتها في حياتك. هذا البحث قد يتجلى في سلوكيات تبدو غريبة أو مسببة للضيق، لكنها في جوهرها صرخات لتذكيرك بأنها لا تزال بحاجة إليك، وأن حبها ليس له تاريخ انتهاء صلاحية. هل أنت مستعد لفهم هذه الديناميكية النفسية المؤثرة وكيفية التعامل معها بوعي وحب؟",
-    "hashtags": "#علم_النفس #الأمومة #العلاقات_الأسرية #الاحتياج_العاطفي #فهم_الأم #تربية #مشاعر #سلوك_الأم #psychology #motherhood #familydynamics #emotionalneeds #parenting #behavior #love",
-    "search_terms": [
-      "emotional mother looking out window cinematic",
-      "aging parent feeling lonely thoughtful portrait",
-      "mother reflecting on past cinematic",
-      "woman feeling isolated and withdrawn portrait",
-      "empty nest feeling mother sad cinematic",
-      "parent reminiscing alone thoughtful"
-    ],
-    "duration": 14,
-    "title_theme": "pink",
-    "read_theme": "cyan",
-    "video_filter": "dark_green",
-    "music": "a22.mp3",
-    "created_at": "2026-10-12T19:25:27.165093+00:00"
-  },
-  {
     "excel_number": 1220,
     "title": "السر وراء ضيق الأب من رأيك الواضح",
     "read_text": "👇 ما الذي يحدث فعلاً؟ في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a21.mp3",
     "created_at": "2026-12-03T12:05:26.219627+00:00"
+  },
+  {
+    "excel_number": 1719,
+    "title": "ماذا يحدث عندما يعمل عقلك تحت المقارنة؟",
+    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
+    "description": "هل تساءلت يومًا لماذا تبدو حياتك أقل بريقًا عندما تقارنها بالآخرين؟ إنها ليست مجرد مشاعر عابرة، بل هي آلية نفسية عميقة تعمل داخل عقلك في صمت. غالبًا ما تتركنا المقارنة الاجتماعية نشعر بالنقص، مؤججةً وقود عدم الرضا وتشويه رؤيتنا لما نملكه حقًا. يبدأ الأمر بشعور طفيف بالغيرة، لكنه يتصاعد ليصبح قناعة بأننا لسنا جيدين بما فيه الكفاية. هذا الضغط المستمر قد يدمر تقديرنا لذواتنا ويجعلنا نفقد البهجة في أبسط الأشياء. إن فهم هذه الديناميكية هو الخطوة الأولى نحو استعادتك لقوتك الداخلية. كيف يمكننا كسر هذه الدائرة المفرغة من المقارنات التي تستنزف طاقتنا وسعادتنا؟",
+    "hashtags": "#علم_نفس #تطوير_الذات #تحفيز #إيجابية #حياة #سعادة #علاقات #تفكير #تنمية_بشرية #مشاعر #Psychology #SelfImprovement #Motivation #Mindset #Comparison",
+    "search_terms": [
+      "woman looking out window thoughtful",
+      "person looking at phone sad",
+      "close up sad eyes",
+      "man sitting alone indoors pensive",
+      "woman looking in mirror disappointed",
+      "person feeling lonely in crowd"
+    ],
+    "duration": 12,
+    "title_theme": "red",
+    "read_theme": "black",
+    "video_filter": "dark_blue",
+    "music": "a22.mp3",
+    "created_at": "2026-12-03T13:54:36.283853+00:00"
   }
 ]
