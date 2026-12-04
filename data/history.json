@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1231,
-    "title": "لماذا تقلق أمك من هدوئك أكثر من صراخك؟",
-    "read_text": "👇 الحقيقة كاملة في الوصف👇",
-    "description": "هل لاحظت يومًا أن هدوء البعض قد يكون مدعاة للقلق أكثر من ضجيجهم المعتاد؟ قد يبدو الأمر غريبًا، لكن وراء هذا السكون الظاهري تكمن أحيانًا أسرار عميقة جدًا، تتجاوز بكثير فهمنا السطحي. ما الذي يجعل هذا الهدوء يحمل ثقلًا أكبر من أي صرخة؟ إنها تلك المساحة غير المرئية حيث تتشكل الأفكار والتساؤلات، حيث تراكمات لا يتم التعبير عنها علنًا. هذه المساحة قد تنذر بتغييرات جوهرية أو بمشاعر مكبوتة تنتظر اللحظة المناسبة للظهور. إن فهم لغة الصمت هو مفتاح حقيقي لفهم دواخل الآخرين، خاصةً الأمهات اللواتي يمتلكن قدرة فريدة على استشعار ما لا يُقال. هل هذا الهدوء هو قمة السيطرة، أم بداية لانهيار داخلي؟",
-    "hashtags": "#علم_النفس #الهدوء_والقلق #فهم_الأمهات #لغة_الصمت #psychology #hidden_emotions #motherhood #behavioral_analysis #curiosity #mind_tricks #deep_thoughts #communication #parenting #psychological_facts #unspoken",
-    "search_terms": [
-      "cinematic portrait thoughtful woman pensive",
-      "emotional close-up woman internal struggle",
-      "sadness contemplation quiet moment",
-      "woman deep thought introspection silent",
-      "melancholy gaze pensive mood",
-      "woman reflecting inner turmoil"
-    ],
-    "duration": 13,
-    "title_theme": "pink",
-    "read_theme": "red",
-    "video_filter": "dark_blue",
-    "music": "a39.mp3",
-    "created_at": "2026-10-13T23:59:59.727501+00:00"
-  },
-  {
     "excel_number": 1232,
     "title": "الحقيقة خلف دفاع الأب عنك أمام الغرباء فقط",
     "read_text": "👇 التفاصيل التي تغير كل شيء في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "red",
     "music": "a37.mp3",
     "created_at": "2026-12-04T11:42:54.343780+00:00"
+  },
+  {
+    "excel_number": 1731,
+    "title": "ماذا يعني أن يرهقك الفراغ بين مشروعين؟",
+    "read_text": "👇 الحقيقة كاملة في الوصف👇",
+    "description": "هل تشعر بأن الفراغ بين مشروعين يبدو وكأنه عبء ثقيل يثقل كاهلك؟ يتجاوز الأمر مجرد وقت للراحة، إنه انعكاس عميق لحالتك النفسية وهيكلك الداخلي. ما الذي يكمن حقًا وراء هذا الشعور بالإرهاق رغم غياب الضغوط الخارجية؟ يتعلق الأمر بتوقعاتك وطريقتك في إدارة هويتك وسط التحولات. أحيانًا، يكون عدم وجود ما تفعله هو بحد ذاته تحدٍ كبير لطاقتك وتركيزك. هذا الفراغ يبرز مخاوفك الدفينة بشأن قيمتك الذاتية وارتباطها بإنجازاتك المستمرة. هل القيمة الحقيقية مرتبطة دائمًا بالحركة الدائمة أم أن السكون له دوره العميق في اكتشاف الذات؟",
+    "hashtags": "#فراغ #ملل #تحفيز #علم_نفس #تطوير_الذات #تحديات #اكتشاف_الذات #هدوء #تأمل #استراتيجيات #إدارة_الوقت #إنتاجية #motivation #psychology #self_improvement",
+    "search_terms": [
+      "man sitting alone thoughtful",
+      "woman staring out window pensive",
+      "person looking stressed indoors",
+      "overwhelmed artist workspace empty",
+      "man walking in nature contemplative",
+      "woman reflecting by water cinematic"
+    ],
+    "duration": 12,
+    "title_theme": "red",
+    "read_theme": "purple",
+    "video_filter": "red",
+    "music": "a39.mp3",
+    "created_at": "2026-12-04T18:28:13.217056+00:00"
   }
 ]
