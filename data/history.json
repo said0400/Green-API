@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1234,
-    "title": "السر وراء سؤال أختك \"مع مين كنت؟\"",
-    "read_text": "👇 ما وراء هذه الكلمات في الوصف👇",
-    "description": "هل تساءلت يومًا لماذا يتغير سلوك أخواتنا فجأة عند طرح سؤال بسيط مثل 'مع مين كنت؟' . قد تبدو مجرد فضول عابر، لكنها غالبًا ما تخفي أبعادًا نفسية معقدة تكشف الكثير عن علاقاتنا وديناميكيات العائلة. هذه الظاهرة ليست عشوائية؛ إنها نتيجة لتفاعلات عميقة بين الثقة، الأمان، وحتى الخوف من الحكم. ما هي الأسباب الحقيقية وراء هذا الاستجواب المفاجئ؟ هل هو قلق أم محاولة للسيطرة؟ إن فهم هذه الإشارات الدقيقة يمكن أن يفتح لنا أبواباً لفهم أعمق لما يدور في أذهان أحبائنا. هل لاحظت يومًا هذا التغير في سلوكها؟",
-    "hashtags": "#علم_نفس #علاقات_أسرية #تحليل_سلوك #فضول #أخوات #حقيقة #غموض #مجتمع #مشاعر #نصائح #تساؤلات #psychology #family #behavior #secrets",
-    "search_terms": [
-      "emotional portrait woman thoughtful",
-      "woman concerned looking away",
-      "young woman pensive close-up",
-      "family tension argument indoors",
-      "woman distressed thinking hard",
-      "female introspection looking out window"
-    ],
-    "duration": 14,
-    "title_theme": "yellow",
-    "read_theme": "orange",
-    "video_filter": "dark_green",
-    "music": "a46.mp3",
-    "created_at": "2026-10-14T14:43:25.743761+00:00"
-  },
-  {
     "excel_number": 1235,
     "title": "لماذا يعاتبك صديقك على غياب لم يلاحظ وجوده؟",
     "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "purple",
     "music": "a45.mp3",
     "created_at": "2026-12-04T21:42:09.457502+00:00"
+  },
+  {
+    "excel_number": 1734,
+    "title": "الحقيقة النفسية خلف إحساسك أن النجاح صدفة",
+    "read_text": "👇 ما وراء هذه الكلمات في الوصف👇",
+    "description": "هل تعتقد حقًا أن النجاح مجرد ضربة حظ عابرة؟ ما الذي يدفعنا أحيانًا للشعور بأن إنجازاتنا الكبرى ليست نتاج جهدنا بل مجرد صدفة جميلة؟ هذا الإحساس الخفي يلقي بظلاله على ما نعتقده عن قدراتنا. السر يكمن في فهم آلية نفسية عميقة تتعلق بتقدير الذات والإنجاز. هل تعلم أن عقولنا قد تخلق واقعًا يبدو فيه النجاح دائمًا خارجيًا؟ سنغوص في أعماق هذا الاعتقاد ونفكك أسبابه الحقيقية، ليس لتغيير ما تعتقد، بل لتفهم لماذا تفكر هكذا. قد تتفاجأ عندما تدرك أن هذه ليست سوى قناع يحمي شيئًا أعمق. اكتشف الجانب النفسي الخفي الذي يجعل النجاح يبدو دائمًا كأنه حدث لشخص آخر. هل أنت مستعد لمواجهة هذا الوهم؟",
+    "hashtags": "#علم_نفس #النجاح #تحفيز #تطوير_الذات #الصحة_النفسية #اعتقادات #عقلية_النجاح #الصدفة #تحليل_السلوك #فكر_بشكل_مختلف #Psychology #SuccessMindset #SelfImprovement #MindsetMatters #Motivation",
+    "search_terms": [
+      "cinematic portrait of a person contemplating",
+      "emotional close-up of a thoughtful face",
+      "person reflecting on past achievements",
+      "woman looking out a window with introspection",
+      "man in quiet contemplation, soft natural light",
+      "symbolic representation of inner struggle and clarity"
+    ],
+    "duration": 13,
+    "title_theme": "cyan",
+    "read_theme": "yellow",
+    "video_filter": "black",
+    "music": "a46.mp3",
+    "created_at": "2026-12-04T22:55:13.931936+00:00"
   }
 ]
