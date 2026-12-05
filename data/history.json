@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1243,
-    "title": "ماذا يعني أن تذكرك أمك بتعبها عند رفضك؟",
-    "read_text": "👇 لماذا يحدث هذا؟ في الوصف👇",
-    "description": "هل شعرت يومًا بأن تذكير الأم بتعبها عند رفضك يشبه سلاحًا نفسيًا غير مرئي؟ لماذا تختار الأمهات أحيانًا هذه الطريقة لفرض رؤيتهن أو إقناعك بوجهة نظرهن، حتى لو كانت نواياهن طيبة؟ يبدو الأمر بسيطًا، لكنه يحمل طيات معقدة من المشاعر والرغبات اللاواعية، ربما لم تلحظها من قبل. إنها ليست مجرد محاولة للإقناع، بل هي استدعاء لشبكة من الذكريات العاطفية والرابط العميق بين الأم وطفلها. هل يمكن أن يكون هذا التذكير استراتيجية للتأثير على قراراتك، أم هو ببساطة تعبير عن قلقها ورغبتها في حمايتك بطريقتها الخاصة؟ إنه تفاعل إنساني عميق يكشف الكثير عن ديناميكيات العلاقات الأسرية، وكيف يمكن للكلمات غير المقصودة أن تحمل ثقلًا عاطفيًا هائلاً، مما يدفعك للتساؤل: ما هو الهدف الحقيقي وراء هذا السلوك؟",
-    "hashtags": "#علم_نفس #علاقات_أسرية #تربية #تأثير_الأم #مشاعر #سلوك_بشري #ذكاء_عاطفي #FamilyDynamics #Parenting #Psychology #EmotionalManipulation #Motherhood #BehaviorAnalysis #LifeLessons #PsychologicalTriggers",
-    "search_terms": [
-      "mother child emotional connection cinematic",
-      "parental emotional manipulation thoughtful",
-      "family unspoken tension intimate portrait",
-      "mother's sacrifice reflection cinematic",
-      "childhood memories emotional bond portrait",
-      "parental influence subtle tension cinematic"
-    ],
-    "duration": 12,
-    "title_theme": "red",
-    "read_theme": "pink",
-    "video_filter": "purple",
-    "music": "a57.mp3",
-    "created_at": "2026-10-15T01:55:48.142037+00:00"
-  },
-  {
     "excel_number": 1244,
     "title": "السر وراء حدة الأب حين يشعر أنك لا تحتاجه",
     "read_text": "👇 الإشارة التي لم تنتبه لها في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "purple",
     "music": "a54.mp3",
     "created_at": "2026-12-05T19:34:05.839531+00:00"
+  },
+  {
+    "excel_number": 1743,
+    "title": "ماذا يحدث عندما يصير الإنجاز لغة حبك الوحيدة؟",
+    "read_text": "👇 لماذا يحدث هذا؟ في الوصف👇",
+    "description": "هل سبق لك أن شعرت بأنك تبذل قصارى جهدك، ومع ذلك لا تشعر بالتقدير الكافي؟ ماذا يعني حقًا عندما يصبح الإنجاز هو طريقتك الأساسية للتعبير عن الحب، ولكنك تجد نفسك دائمًا في حاجة للمزيد؟ هذا الفيديو يكشف الستار عن هذه المعادلة النفسية المعقدة، ويغوص في أعماق السلوك البشري لنفهم لماذا يحدث هذا. عندما يكون الإنجاز لغتك الوحيدة، فإنك تضع شروطًا للعلاقات، وتتوقع مكافأة محددة لكل جهد تبذله. لكن ما الذي تخفيه هذه الحاجة الدائمة للإثبات؟ هل تبحث عن التأكيد أم عن شيء أعمق؟ ربما يتعلق الأمر بالخوف من عدم الكفاية، أو الرغبة في السيطرة على مشاعرك. اكتشف كيف يؤثر هذا النمط على علاقاتك، ولماذا قد تجد نفسك محاصرًا في دوامة من العطاء غير المتبادل. هل أنت مستعد لمواجهة الحقيقة؟",
+    "hashtags": "#علم_نفس #لغة_الحب #علم_النفس_الإيجابي #العلاقات_الإنسانية #تحليل_الشخصية #التطوير_الذاتي #النجاح #التقدير #التأثير_النفسي #مشاعر #سلوك #psychoanalysis #selflove #relationships #motivation",
+    "search_terms": [
+      "cinematic emotional portrait of a person looking thoughtful",
+      "close up of someone contemplating a challenge",
+      "person achieving a personal goal with subtle emotion",
+      "moment of introspection in natural light",
+      "vulnerable human expression, cinematic",
+      "person reflecting on effort and recognition"
+    ],
+    "duration": 14,
+    "title_theme": "red",
+    "read_theme": "green",
+    "video_filter": "dark_green",
+    "music": "a57.mp3",
+    "created_at": "2026-12-05T21:35:43.283944+00:00"
   }
 ]
