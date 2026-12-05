@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1235,
-    "title": "لماذا يعاتبك صديقك على غياب لم يلاحظ وجوده؟",
-    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
-    "description": "هل سبق وتساءلت لماذا يلومك شخص على غياب لم يشعر به حقًا؟  قد يبدو الأمر متناقضًا، أليس كذلك؟  هذا الشعور الغامض يكشف عن ديناميكيات نفسية معقدة غالبًا ما نتجاهلها.  الأمر لا يتعلق بالوقت الذي قضيته بعيدًا، بل بما كنت تمثله لهم وما تخيلوا فقدانه.  قد يكون عتابهم صدى لاحتياجاتهم غير الملباة أو مخاوفهم الدفينة.  يُظهر هذا التصرف كيف يربط الناس غياب شخص بما كانوا يأملون في الحصول عليه منه، حتى لو لم يدركوا ذلك بوعي.  إنها طريقة غريبة للتعبير عن أهمية وجودك، حتى عندما تعتقد أنك كنت غير مرئي.  هل فكرت يومًا في القوة الكامنة وراء عتاب كهذا؟",
-    "hashtags": "#علم_النفس #علاقات #تحليل_سلوك #فضول #عتاب #غياب #صداقة #مشاعر #نفسية #HumanBehavior #PsychologyFacts #RelationshipGoals #SelfAwareness #EmotionalIntelligence #MindGames",
-    "search_terms": [
-      "emotional portrait lonely thoughtful",
-      "sadness contemplation regret looking away",
-      "feeling misunderstood isolation longing",
-      "inner conflict deep thought anxiety",
-      "nostalgia yearning for connection",
-      "vulnerability introspection quiet sadness"
-    ],
-    "duration": 13,
-    "title_theme": "pink",
-    "read_theme": "orange",
-    "video_filter": "black",
-    "music": "a47.mp3",
-    "created_at": "2026-10-14T16:00:16.797731+00:00"
-  },
-  {
     "excel_number": 1236,
     "title": "ماذا يعني أن ترفض زوجتك الحل وتطلب قربك؟",
     "read_text": "👇 ما الذي يحدث فعلاً؟ في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a46.mp3",
     "created_at": "2026-12-04T22:55:13.931936+00:00"
+  },
+  {
+    "excel_number": 1735,
+    "title": "ماذا يحدث عندما ترى زميلًا يتقدم أسرع؟",
+    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
+    "description": "هل تشعر بأن شخصًا ما يتفوق عليك باستمرار في العمل، مما يولد بداخلك شعورًا غريبًا بالانزعاج؟ هذا الإحساس ليس مجرد غيرة عابرة، بل هو مؤشر نفسي معقد يكشف عن أمور أعمق حول تقديرك لذاتك وطموحاتك. يكمن السر في كيفية تفسير عقلك لهذا التقدم، هل تراه تهديدًا لقيمتك أم حافزًا للنمو؟ غالبًا ما يعكس تفوق الآخرين مخاوفنا الداخلية وتحدياتنا الشخصية التي نتجنب مواجهتها. قد يكون الدافع وراء تسارعهم نابعًا من رؤية مختلفة للأهداف، أو استخدام استراتيجيات لم تخطر ببالك. اكتشف كيف يمكن لهذا الموقف أن يكون فرصة لك لإعادة تقييم مسارك وفهم دوافعك الحقيقية. هل نجاحهم يذكرك بنقاط ضعفك أم يسلط الضوء على إمكانياتك غير المستغلة؟",
+    "hashtags": "#علم_النفس #تطوير_الذات #تحفيز #النجاح #علم_النفس_الاجتماعي #العلاقات_المهنية #التفوق #المنافسة #التحفيز_الذاتي #الحياة_المهنية #Psychology #SelfImprovement #Motivation #CareerGoals #SuccessMindset",
+    "search_terms": [
+      "man stressed at work cinematic",
+      "woman looking thoughtful portrait",
+      "employee feeling overwhelmed indoors",
+      "competitive colleagues disagreement close-up",
+      "person reflecting alone emotional",
+      "anxiety in workplace subtle"
+    ],
+    "duration": 14,
+    "title_theme": "purple",
+    "read_theme": "green",
+    "video_filter": "gray",
+    "music": "a47.mp3",
+    "created_at": "2026-12-05T00:15:40.568365+00:00"
   }
 ]
