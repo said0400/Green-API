@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1245,
-    "title": "لماذا يهاجمك أخوك على شكل أسئلة بريئة؟",
-    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
-    "description": "هل سبق وتساءلت لماذا يبدو أخوك وكأنه يهاجمك بأسئلة بسيطة تبدو بريئة، بينما تشعر بوجود شيء أعمق بكثير؟ ألا تلاحظ أن هذه الاستفسارات اللطيفة تحمل أحيانًا نبرة خفية أو تسعى للوصول إلى معلومة معينة لا تبوح بها؟ قد يكون الأمر أكثر تعقيدًا مما تظن، فالنوايا تختبئ خلف الكلمات العادية. هذا الفيديو يكشف لك الحقيقة المخفية وراء تلك الأسئلة البريئة ظاهريًا، ليدلك على الدوافع الحقيقية التي تحرك أفعاله. سنغوص في أعماق النفس البشرية لنفهم كيف يمكن للمحبة أن تتشابك مع الرغبة في السيطرة أو القلق. قد يكون أخوك يحاول حمايتك بطريقة ملتوية، أو ربما يستكشف حدودك لتأكيد مكانته. أحيانًا، تكون هذه الأسئلة مجرد انعكاس لقلقه الخاص أو رغبته في فهمك بشكل أفضل. هل هذه الأسئلة دائمًا سلبية، أم قد تكون في بعض الأحيان علامة على الاهتمام الحقيقي؟",
-    "hashtags": "#علم_النفس #علم_نفس_الأسرة #العلاقات_الأسرية #تحليل_الشخصية #السلوك_البشري #الذكاء_العاطفي #تنمية_بشرية #علاقات_صحية #علم_النفس_الاجتماعي #لغة_الجسد #قوة_العقل #FamilyDynamics #PsychologyFacts #BehavioralAnalysis #SiblingRivalry",
-    "search_terms": [
-      "cinematic emotional portrait introspection",
-      "thoughtful person looking away thoughtful",
-      "sadness contemplation man alone",
-      "woman pensive looking out window cinematic",
-      "overwhelmed person deep thought cinematic",
-      "introspective face close up emotional"
-    ],
-    "duration": 11,
-    "title_theme": "green",
-    "read_theme": "yellow",
-    "video_filter": "red",
-    "music": "a61.mp3",
-    "created_at": "2026-10-15T15:47:52.631306+00:00"
-  },
-  {
     "excel_number": 1246,
     "title": "الحقيقة النفسية خلف مزاح الأخت الموجع المتكرر",
     "read_text": "👇 التفسير النفسي في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "gray",
     "music": "a60.mp3",
     "created_at": "2026-12-05T22:32:35.765056+00:00"
+  },
+  {
+    "excel_number": 1745,
+    "title": "لماذا تفضّل التعب المعروف على فرصة جديدة؟",
+    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
+    "description": "هل تساءلت يومًا لماذا تجذبنا رتابة المألوف أكثر من بريق المجهول؟  قد تبدو الإجابة بسيطة، لكنها تخفي دوافع نفسية عميقة تتشكل عبر السنين.  نحن نميل إلى الثبات، حتى لو كان هذا الثبات مليئًا بالإحباط، خوفًا من صدمة التغيير المفاجئ.  لكن ما سر هذا التمسك بالهوامش القديمة؟  إنها رحلة استكشاف للمنطقة المريحة، وكيف تتحول إلى سجن غير مرئي.  نفهم آلية التردد أمام الفرص الجديدة، ولماذا يصبح التعب المستمر خيارًا أسهل من مواجهة الخوف.  ندخل عالم اللاوعي لنكتشف كيف يبني مخاوفه الخاصة.  هل نحن أسرى لعاداتنا أم أن هناك تفسيرًا أعمق لهذه الظاهرة؟  شاركنا رأيك، ما الذي يدفعك نحو المألوف دائمًا؟",
+    "hashtags": "#علم_نفس #علم_النفس #تطوير_الذات #تحفيز #فيديوهات_قصيرة #reels #tiktok #shorts #psychology #behavior #habits #fear_of_change #comfort_zone #self_improvement #mindset",
+    "search_terms": [
+      "person feeling stuck cinematic",
+      "woman looking thoughtful portrait",
+      "man reflecting alone dramatic lighting",
+      "hesitation before opportunity emotional",
+      "comfort zone struggle close up",
+      "anxiety about change cinematic"
+    ],
+    "duration": 13,
+    "title_theme": "cyan",
+    "read_theme": "red",
+    "video_filter": "black",
+    "music": "a61.mp3",
+    "created_at": "2026-12-05T23:30:31.759395+00:00"
   }
 ]
