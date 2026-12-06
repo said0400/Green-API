@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1249,
-    "title": "لماذا ترفض أمك أن تراها ضعيفة؟",
-    "read_text": "👇 الجزء الأهم موجود في الوصف👇",
-    "description": "هل سبق لك أن شعرت بأن أمك ترفض تمامًا رؤيتك في حالة ضعف؟ يبدو الأمر وكأن هناك حاجزًا غير مرئي يمنعها من إظهار تعاطف حقيقي، أليس كذلك؟ لكن ما السر وراء هذا السلوك الغريب الذي يجعلك تتساءل عن طبيعة علاقتكما؟ قد يكون الأمر أعمق مما تظن، يتعلق بذكريات قديمة ورغبات دفينة لم تتحدث عنها قط. هذا السلوك ليس انعكاسًا لقلة حبها، بل قد يكون قناعًا يخفي الكثير. إنه يعكس فهمها الخاص للقوة وكيفية بناء شخصية قادرة على مواجهة تحديات الحياة. ربما ترى في ضعفِك تذكيرًا بأمور تتمنى لو تجنبتها في حياتها. إنها محاولة لحمايتك بطريقتها الخاصة، وإن بدت قاسية. فهل تعتقد حقًا أن أمك تخشى عليك أكثر مما تتخيل؟",
-    "hashtags": "#علم_النفس #الأمومة #العلاقات_الأسرية #سلوك_الأم #الضعف #القوة_النفسية #التربية #تحليل_السلوك #نصائح_عائلية #التواصل_الفعال #motherhood #parenting #psychologyfacts #familydynamics #emotionalintelligence",
-    "search_terms": [
-      "mother hugging child emotional portrait cinematic",
-      "woman comforting sad daughter empathetic close-up",
-      "parent protecting child strength resilience cinematic",
-      "generational emotional connection mother daughter filmic",
-      "woman reflecting inner strength thoughtful portrait cinematic",
-      "family support emotional bond tender moments cinematic"
-    ],
-    "duration": 13,
-    "title_theme": "cyan",
-    "read_theme": "green",
-    "video_filter": "dark_blue",
-    "music": "a66.mp3",
-    "created_at": "2026-10-15T21:52:02.601888+00:00"
-  },
-  {
     "excel_number": 1250,
     "title": "الحقيقة خلف صلابة الأب التي تخفي ارتباكه",
     "read_text": "👇 ما وراء هذه الكلمات في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_green",
     "music": "a65.mp3",
     "created_at": "2026-12-06T01:57:28.737001+00:00"
+  },
+  {
+    "excel_number": 1749,
+    "title": "لماذا تعتبر الخطأ الصغير تهديدًا للهوية؟",
+    "read_text": "👇 الجزء الأهم موجود في الوصف👇",
+    "description": "هل شعرت يومًا بأن خطأ بسيطًا يمكن أن يهدم كل ما بنيته عن نفسك؟ قد يبدو الأمر غريبًا، لكن أحيانًا تكون التفاصيل الصغيرة مفتاح فهم دواخلنا العميقة، فماذا لو كان هذا الخطأ ليس مجرد زلة لسان أو تصرف عابر، بل هو مرآة تكشف عن معتقداتنا الأساسية التي شكلت هويتنا؟ إن إدراك أن نقطة ضعف تبدو غير مهمة يمكن أن تهدد جوهر إدراكك لذاتك هو أمر محير، فكيف لأمر تافه أن يصبح تهديدًا وجوديًا؟ يبدو وكأن جدارًا هشًا انهار، كاشفًا عن قلق دفين لم نكن ندرك وجوده، إن العقل البشري يميل إلى البحث عن التناسق، وعندما يواجه تناقضًا، حتى لو كان صغيرًا، يبدأ في إعادة تقييم كل شيء. هل يمكن لخطأ واحد أن يغير كل شيء؟",
+    "hashtags": "#علم_النفس #تطوير_الذات #علم_نفس_اجتماعي #تحليل_الشخصية #الهوية #الثقة_بالنفس #الجانب_النفسي #تحديات_الحياة #العقل_البشري #Psychoanalysis #Self_Awareness #PsychologyFacts #Mindset #BehavioralScience #EmotionalIntelligence",
+    "search_terms": [
+      "sad person looking out window cinematic",
+      "woman crying alone emotional portrait",
+      "man deep in thought close up",
+      "anxiety stress relief slow motion",
+      "vulnerability introspection cinematic",
+      "identity crisis contemplation abstract"
+    ],
+    "duration": 15,
+    "title_theme": "purple",
+    "read_theme": "cyan",
+    "video_filter": "purple",
+    "music": "a66.mp3",
+    "created_at": "2026-12-06T02:55:06.689353+00:00"
   }
 ]
