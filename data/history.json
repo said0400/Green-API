@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1256,
-    "title": "لماذا تنجذب لِما يحتاج إصلاحًا فيك وفي غيرك؟",
-    "read_text": "👇 المعنى الحقيقي في الوصف👇",
-    "description": "هل تساءلت يومًا لماذا تجد نفسك منجذبًا بشكل لا يقاوم للأشخاص أو المواقف التي تبدو وكأنها تحتاج إلى 'إصلاح'؟ هذا الانجذاب ليس صدفة، بل هو بصمة نفسية عميقة تحمل في طياتها مفتاح فهم أعمق لذواتنا. إنه انعكاس لرغباتنا الخفية، لمخاوفنا، وربما لمناطق لم تُشفَ بعد في دواخلنا. في كل مرة نرى فيها 'عيبًا' أو 'نقصًا' لدى الآخر، قد نكون في الواقع ننظر إلى مرآة تخبرنا عن شيء نحتاج لمعالجته داخلنا. هذا السلوك، وإن بدا مؤذيًا أحيانًا، هو فرصة ذهبية للنمو. إنه دعوة لاستكشاف تلك الأجزاء التي نخشى مواجهتها. ولكن، هل هذا الانجذاب هو طريق للشفاء أم مجرد فخ يديم دائرة الألم؟",
-    "hashtags": "#علم_النفس #تحليل_الشخصية #علاقات_معقدة #الجاذبية_النفسية #إصلاح_الذات #التفكير_العميق #فضول #ما_وراء_المظاهر #psychology #self_awareness #relationships #attraction #healing #behavioral_analysis #mindset",
-    "search_terms": [
-      "emotional portrait introspection",
-      "sadness empathy deep thinking",
-      "vulnerability human connection",
-      "healing inner conflict reflection",
-      "contemplative mood thoughtful gaze",
-      "complex emotions person looking away"
-    ],
-    "duration": 11,
-    "title_theme": "purple",
-    "read_theme": "orange",
-    "video_filter": "red",
-    "music": "a3.mp3",
-    "created_at": "2026-10-16T17:43:39.312998+00:00"
-  },
-  {
     "excel_number": 1257,
     "title": "ما الذي يحدث لعقلك عندما تشعر أنك مكشوف؟",
     "read_text": "👇 ما الذي يقصده فعلاً؟ في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "purple",
     "music": "a2.mp3",
     "created_at": "2026-12-06T23:40:28.020589+00:00"
+  },
+  {
+    "excel_number": 1756,
+    "title": "الحقيقة النفسية خلف التوتر من الأصوات غير المعروفة",
+    "read_text": "👇 المعنى الحقيقي في الوصف👇",
+    "description": "هل سبق لك أن شعرت برعشة في جسدك لمجرد سماع صوت غريب لا تعرف مصدره؟ هذا الشعور المألوف يخفي وراءه آليات نفسية عميقة تثير فضولنا بقوة، وكأن عقولنا تطلق إنذارات مبكرة لما هو غير مرئي. يكمن سر هذا التوتر المفاجئ في طريقة معالجة دماغنا للمعلومات غير المتوقعة، وكيف يقارنها بخبراتنا السابقة بحثًا عن أي خطر محتمل. إنها رحلة شيقة إلى أغوار النفس البشرية، حيث كل صوت مجهول يمثل لغزًا يتطلب فك شفرته. يحاول دماغنا استيعاب ما يحيط به، وفي حالة عدم اليقين، يستجيب بالغريزة، مانحًا الأولوية للبقاء. ولكن لماذا يتفاوت هذا التوتر من شخص لآخر، وهل يمكن أن يكشف هذا الرد الفطري عن مخاوف دفينة؟ إن فهم استجابتنا لهذه الأصوات قد يكشف عن جوانب لم نكن نعرفها عن أنفسنا.",
+    "hashtags": "#علم_نفس #توتر #أصوات #غموض #نفسية #عقول #فضول #تفكير #سلوك #تحليل #psychology #stress #fear #unknown #mystery",
+    "search_terms": [
+      "emotional portrait anxiety unknown sound",
+      "cinematic fear of unseen source",
+      "psychological stress reaction to mystery noise",
+      "person feeling anxious from ambient sound",
+      "subtle fear reaction portrait",
+      "mind processing unexpected stimuli"
+    ],
+    "duration": 13,
+    "title_theme": "yellow",
+    "read_theme": "black",
+    "video_filter": "gray",
+    "music": "a3.mp3",
+    "created_at": "2026-12-07T00:44:04.600033+00:00"
   }
 ]
