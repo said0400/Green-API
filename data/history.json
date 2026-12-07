@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1259,
-    "title": "لماذا يبدو لك الحزن أكثر صدقًا من الفرح؟",
-    "read_text": "👇 لماذا يحدث هذا؟ في الوصف👇",
-    "description": "هل سبق وتساءلت لماذا تبدو لك مشاعر الحزن أعمق وأكثر حقيقية من لحظات الفرح العابرة؟ قد يبدو الأمر غير منطقي، لكن علم النفس يكشف لنا أسرارًا دفينة حول كيفية معالجتنا لهذه المشاعر. ما الذي يجعل ذكرياتنا الحزينة غالبًا ما تحمل ثقلًا عاطفيًا أكبر ورسالة أصدق؟ اكتشف معنا كيف تشكل تجاربنا النفسية رؤيتنا للعالم وكيف يعكس حزننا جانبًا أعمق من هويتنا. إنه ليس ضعفًا، بل هو عمق قد لا ندركه بسهولة. هل أنت مستعد لفك شيفرة هذه المفارقة النفسية العميقة التي تعيشها دون أن تدري؟",
-    "hashtags": "#علم_النفس #الحزن #الفرح #مشاعر #تحليل_سلوك #فضول #اكتشف #نفسي #تفكير #عمق #صدق #حياة #تعلم #psychology #emotions",
-    "search_terms": [
-      "melancholy person portrait",
-      "sadness reflection close up",
-      "contemplative mood emotional",
-      "inner thoughts pensive expression",
-      "vulnerability human connection",
-      "deep emotion cinematic"
-    ],
-    "duration": 15,
-    "title_theme": "cyan",
-    "read_theme": "red",
-    "video_filter": "dark_blue",
-    "music": "a10.mp3",
-    "created_at": "2026-10-16T21:48:22.446094+00:00"
-  },
-  {
     "excel_number": 1260,
     "title": "الحقيقة خلف شعورك بالذنب عند وضع حدود",
     "read_text": "👇 الإشارة التي لم تنتبه لها في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_green",
     "music": "a5.mp3",
     "created_at": "2026-12-07T02:08:33.868844+00:00"
+  },
+  {
+    "excel_number": 1759,
+    "title": "لماذا يخيفك صمت المصعد أكثر من عطله؟",
+    "read_text": "👇 لماذا يحدث هذا؟ في الوصف👇",
+    "description": "لماذا تجد صمت المصعد المقلق أكثر من جلوسه متوقفًا؟ هل هو صوت الأنفاس المكتومة أم شعور الضعف أمام قوة لا تراها؟ غالبًا ما يرتبط الخوف بما هو غير مرئي، فالأصوات الهامسة أو الحركات البسيطة يمكن أن تستدعي مخاوف دفينة. هذا الفيديو يكشف لك الأسرار النفسية وراء هذا الشعور الغريب، ويغوص في أعماق العقل البشري ليكشف لك سبب تأثرنا بالصمت المحيط بنا أكثر من الضوضاء. ستفهم لماذا تستشعر الخطر في السكون، وكيف أن حواسنا تتفاعل مع الإشارات الدقيقة. اكتشف كيف تفسر أدمغتنا المجهول، وماذا يقول هذا عن طبيعتنا البشرية. هل سبق لك أن شعرت بأن شيئًا ما يختبئ في الظلام، أو أن الصمت يحمل همسات لا تسمعها؟",
+    "hashtags": "#علم_النفس #الخوف #صمت_المصعد #تحليل_سلوك #فضول #مخاوف #علم_النفس_الاجتماعي #عقل_البشر #psychology #fear #elevator_silence #behavioral_analysis #curiosity #mind_games #viral",
+    "search_terms": [
+      "man in elevator looking anxious",
+      "woman closing eyes in elevator fear",
+      "close up of worried face in confined space",
+      "person feeling trapped in small room",
+      "introspective portrait in dim lighting",
+      "abstract representation of anxiety"
+    ],
+    "duration": 13,
+    "title_theme": "cyan",
+    "read_theme": "red",
+    "video_filter": "dark_blue",
+    "music": "a10.mp3",
+    "created_at": "2026-12-07T02:58:07.184473+00:00"
   }
 ]
