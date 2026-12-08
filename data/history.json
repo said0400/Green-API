@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1264,
-    "title": "ما الذي يحدث عندما تتعود على الفوضى العاطفية؟",
-    "read_text": "👇 التفاصيل التي تغير كل شيء في الوصف👇",
-    "description": "هل تعتقد أنك أصبحت أقوى بمقاومتك للفوضى العاطفية أم أنك أصبحت مجرد شخص لا يشعر؟ هل اعتيادك على الاضطراب العاطفي يجعلك أكثر قدرة على التعامل مع صعوبات الحياة أم أنه يطفئ داخلك شرارة الحياة؟ قد يبدو لك أن هذه القدرة على التحمل هي انتصار، لكن في الحقيقة، إنها قد تكون خديعة نفسية خطيرة. عندما تتعود الأذهان على فترات الغضب والخصام ثم تعود الأمور لطبيعتها، يصبح العقل مبرمجًا لتوقع هذا النمط. هذا الروتين المتقلب يخلق حالة من الترقب المستمر، مما يجعلك أقل حساسية للمشكلات الحقيقية وأكثر استعدادًا لقبول أي مستوى من عدم الاستقرار. هل فقدت القدرة على الشعور بالسلام الداخلي الحقيقي؟",
-    "hashtags": "#علم_النفس #فوضى_عاطفية #علاقات_سامة #تحليل_سلوك #صحة_نفسية #تطوير_الذات #إدمان_الدراما #نفسبسولوجيا #EmotionalChaos #PsychologyFacts #ToxicRelationships #SelfImprovement #Mindset #BehavioralAnalysis #InnerPeace",
-    "search_terms": [
-      "emotional turmoil cinematic",
-      "person struggling with inner conflict portrait",
-      "woman feeling overwhelmed by emotions close up",
-      "man lost in thought dramatic lighting",
-      "sadness and resilience cinematic portrait",
-      "anxiety and emotional distress close up"
-    ],
-    "duration": 12,
-    "title_theme": "yellow",
-    "read_theme": "purple",
-    "video_filter": "dark_green",
-    "music": "a17.mp3",
-    "created_at": "2026-10-17T13:18:01.225023+00:00"
-  },
-  {
     "excel_number": 1265,
     "title": "الحقيقة النفسية خلف شعورك بأنك عبء مؤقت",
     "read_text": "👇 الجزء الأهم موجود في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "purple",
     "music": "a16.mp3",
     "created_at": "2026-12-08T03:14:05.125024+00:00"
+  },
+  {
+    "excel_number": 1764,
+    "title": "الحقيقة النفسية خلف بحثك عن أسوأ احتمال أولًا",
+    "read_text": "👇 التفاصيل التي تغير كل شيء في الوصف👇",
+    "description": "لماذا يميل عقلك دائمًا لتخيل أسوأ السيناريوهات الممكنة أولًا؟ هل تساءلت يومًا عن السبب الجذري لهذا التشاؤم الذي يبدو وكأنه مبرمج في دواخلنا؟ هذا الفيديو يكشف الستار عن الآلية النفسية الخفية التي تدفعك للبحث عن الاحتمال الأسوأ باستمرار، وكيف يؤثر ذلك على قراراتك اليومية. إنه ليس مجرد خوف عشوائي، بل استراتيجية بقاء قديمة تتجسد في شكل قلق حديث. نتعمق في كيف يمكن لهذا النمط السلوكي أن يكون له فوائد خفية، لكنه في الوقت نفسه قد يعيق تقدمك وسعادتك. هل أنت مستعد لمواجهة هذه الحقيقة وتغيير منظورك؟ اكتشف كيف يؤثر هذا على طريقة تفكيرك وكيف يمكنك إعادة توجيه طاقتك الذهنية نحو حلول إيجابية بدلًا من التركيز على الكوارث المتوقعة. هل هذا البحث عن أسوأ احتمال دليل على ضعف أم ذكاء خارق؟",
+    "hashtags": "#علم_نفس #تفكير #تحليل_سلوك #قلق #تشاؤم #تفاؤل #تطوير_ذات #صحة_نفسية #علاقات #فهم_الآخرين #تنمية_بشرية #psychology #mindset #behavioral_analysis #selfimprovement",
+    "search_terms": [
+      "man thinking deeply cinematic",
+      "woman lost in thought emotional portrait",
+      "person contemplating future anxiety cinematic",
+      "overwhelmed mind close up emotional",
+      "stressful decision making cinematic",
+      "brain storming abstract cinematic"
+    ],
+    "duration": 11,
+    "title_theme": "orange",
+    "read_theme": "red",
+    "video_filter": "black",
+    "music": "a17.mp3",
+    "created_at": "2026-12-08T04:44:16.149060+00:00"
   }
 ]
