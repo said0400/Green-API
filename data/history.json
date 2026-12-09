@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1275,
-    "title": "ماذا يعني أن تبحث عن المعنى في كل شيء؟",
-    "read_text": "👇 لماذا يحدث هذا؟ في الوصف👇",
-    "description": "هل تساءلت يومًا لماذا يلاحقك شعور دائم بالبحث عن شيء غير محدد؟  هذا الشعور الذي يدفعك للتساؤل عن الغاية من وراء كل حدث وكل كلمة وكل علاقة، قد يكون أقرب إلى اضطراب عميق مما تتخيل.  اكتشف كيف يتحول البحث عن المعنى إلى هاجس يستهلك طاقتك العقلية دون أن تدري.  فهم هذه الدوافع النفسية الخفية هو مفتاح التحرر من هذا الإحساس المستمر بالنقص.  قد يكون تفسير هذا السلوك بسيطًا ومعقدًا في آن واحد، يتعلق بجذور عميقة في هويتك وكيف تتفاعل مع العالم من حولك.  هذا البحث الدائم قد يعكس فراغًا داخليًا تسعى لملئه، أو ربما رغبة فطرية في فهم أعمق للوجود.  هل هذا البحث هو طريقك نحو الاكتمال، أم أنه يباعدك عنه باستمرار؟ 🤔",
-    "hashtags": "#بحث_عن_المعنى #علم_نفس #تحليل_سلوك #فضول #حياة #تطوير_الذات #وعي #فلسفة_الحياة #mindfulness #psychology #selfawareness #meaningoflife #deepthoughts #innerpeace #mentalhealth",
-    "search_terms": [
-      "existential contemplation cinematic",
-      "searching for purpose emotional portrait",
-      "deep thought abstract visuals",
-      "inner turmoil introspection close-up",
-      "meaning of life thoughtful gaze",
-      "psychological depth atmospheric"
-    ],
-    "duration": 12,
-    "title_theme": "orange",
-    "read_theme": "purple",
-    "video_filter": "purple",
-    "music": "a32.mp3",
-    "created_at": "2026-10-18T14:54:07.121055+00:00"
-  },
-  {
     "excel_number": 1276,
     "title": "السر وراء حاجتك لإعادة التفكير بعد كل ارتياح",
     "read_text": "👇 الإشارة التي لم تنتبه لها في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "purple",
     "music": "a31.mp3",
     "created_at": "2026-12-09T01:32:28.871376+00:00"
+  },
+  {
+    "excel_number": 1775,
+    "title": "لماذا يصبح الليل مسرحًا لكل أفكارك السوداء؟",
+    "read_text": "👇 لماذا يحدث هذا؟ في الوصف👇",
+    "description": "هل لاحظت يومًا كيف يبدو الليل كمرآة تعكس كل مخاوفك الدفينة؟ تتسلل الظلال لتنسج حول عقلك خيوطًا من القلق، محولةً أهدأ اللحظات إلى عاصفة داخلية. يكتسب الصمت ثقلًا غريبًا، وتتضخم الأفكار التي ظننت أنك تغلبت عليها. إنه وقت تنفس الأسرار التي تخفيها النهار. ما الذي يجعل هذه الساعات الهادئة ملاذًا لأحزاننا وهمومنا؟ ربما هي تلك اللحظة التي تخفت فيها الأصوات الخارجية، فتصبح الأصوات الداخلية أعلى. ربما هو شعورنا بالوحدة، حتى وسط كل شيء. أو قد يكون مجرد توقف الدماغ عن مقاومة كل ما يزعجه. اكتشف كيف يتحول الليل إلى لوحة فنية لحالاتك النفسية الأكثر تعقيدًا. هل أنت مستعد لمواجهة الظلال التي تنشأ في داخلك؟",
+    "hashtags": "#علم_النفس #العقل_الباطن #الليل #الأفكار_السوداء #الحالة_النفسية #الخوف #القلق #التحليل_النفسي #صحة_نفسية #تفكير_عميق #psychology #nightthoughts #darkthoughts #mentalhealth #mindset",
+    "search_terms": [
+      "cinematic night portrait",
+      "emotional person alone at night",
+      "contemplative mood indoors night",
+      "sadness in dark room cinematic",
+      "anxiety at night close up",
+      "overthinking in bed at night"
+    ],
+    "duration": 13,
+    "title_theme": "black",
+    "read_theme": "pink",
+    "video_filter": "red",
+    "music": "a32.mp3",
+    "created_at": "2026-12-09T02:56:20.829460+00:00"
   }
 ]
