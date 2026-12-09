@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1277,
-    "title": "لماذا تشتاق لمن كان يتعبك أحيانًا؟",
-    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
-    "description": "هل تساءلت يومًا لماذا تنجذب بقوة إلى الأشخاص الذين جلبوا لك الألم سابقًا؟ قد يبدو الأمر غير منطقي، لكن أعماق النفس البشرية تخفي أسرارًا أغرب مما نتخيل. هذا الارتباط الغريب ليس مجرد ضعف، بل قد يكون انعكاسًا لاحتياجات عاطفية عميقة وغير ملباة، أو ربما استجابة لأنماط سلوكية اعتدنا عليها لدرجة أصبحت جزءًا من هويتنا. قد نشعر بالأمان الغريب في مألوفية الألم، فهو أشبه بمسرحية نعرف نهايتها. ربما نبحث لا شعوريًا عن فرصة لتغيير الماضي أو لإثبات أنفسنا. هل هذه الرغبة في الشوق هي دعوة للتغيير أم مجرد فخ تستدرجنا إليه تجاربنا القديمة؟",
-    "hashtags": "#علم_نفس #علاقات #حب_مؤلم #جاذبية #سلوك_بشري #نصائح #تحفيز #فهم_الذات #مشاعر #العلاقات_المعقدة #psychology #relationships #toxicrelationships #selfawareness #emotionalintelligence",
-    "search_terms": [
-      "sad woman looking out window cinematic",
-      "pensive man portrait emotional",
-      "lonely person reflection thoughtful",
-      "woman crying softly close up",
-      "man staring into distance contemplative",
-      "overwhelmed person emotional struggle"
-    ],
-    "duration": 13,
-    "title_theme": "red",
-    "read_theme": "cyan",
-    "video_filter": "dark_green",
-    "music": "a34.mp3",
-    "created_at": "2026-10-18T18:23:03.127030+00:00"
-  },
-  {
     "excel_number": 1278,
     "title": "ما الذي يحدث عندما تخلط بين القلق والاهتمام؟",
     "read_text": "👇 التفسير النفسي في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_green",
     "music": "a33.mp3",
     "created_at": "2026-12-09T03:57:35.141611+00:00"
+  },
+  {
+    "excel_number": 1777,
+    "title": "ماذا يحدث لعقلك عندما تنتظر اسمك في قائمة؟",
+    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
+    "description": "هل تساءلت يومًا عن القوة الخفية التي تمارسها لحظة انتظار ظهور اسمك في قائمة ما؟ هذه اللحظة البسيطة تحمل في طياتها طقوسًا نفسية عميقة ومعقدة، كاشفة عن جوانب قد لا ندركها في أنفسنا. إنها مزيج من الأمل، القلق، والترقب الذي يشكل لوحة سريالية لمشاعرنا الداخلية. يتصارع في عقلك ألف احتمال، كل منها ينسج قصة مختلفة، ويشعل شمعة في غرفة الظلام. تتسارع دقات قلبك، وتتلاحق الأفكار، بينما تتجمد حواسك في محاولة لاختراق ستار المستقبل القريب. هذه ليست مجرد قائمة، بل هي مرآة تعكس آمالنا، مخاوفنا، وقدرتنا على التحمل. ألا ترى كيف تصبح كل ثانية وكأنها دهر، تتشكل فيه رؤى المستقبل؟",
+    "hashtags": "#علم_نفس #الانتظار #قوائم #تفكير_عميق #مشاعر #توتر #ترقب #تحليل_سلوك #عقل_الإنسان #psychology #waiting #anticipation #mindfulness #humanbehavior #lists",
+    "search_terms": [
+      "person waiting anxiously indoors cinematic",
+      "close up face thoughtful contemplation",
+      "woman looking out window pensive",
+      "man pacing nervously in soft light",
+      "emotional portrait anticipation",
+      "abstract representation of thought process"
+    ],
+    "duration": 12,
+    "title_theme": "red",
+    "read_theme": "pink",
+    "video_filter": "gray",
+    "music": "a34.mp3",
+    "created_at": "2026-12-09T04:25:46.574297+00:00"
   }
 ]
