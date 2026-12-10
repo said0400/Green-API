@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1284,
-    "title": "لماذا تشك في أي قرب يأتي بدون مقابل؟",
-    "read_text": "👇 ما الذي يحدث فعلاً؟ في الوصف👇",
-    "description": "هل تساءلت يومًا لماذا يمتلئ قلبك بالشك تجاه أي ودٍّ يبدو بلا ثمن؟  هذا الشعور المتجذر بعمق في النفس البشرية يفتح أبوابًا واسعة لفهم دوافعنا الخفية.  لماذا نُسقط تجارب الماضي على حاضرنا، فنرتعش عند كل لمسة حانية؟  إنها آلية دفاع نفسية معقدة، تتغذى على ندوب التجارب السابقة، تحذرنا من تكرار الأذى، وتجعلنا نقيس كل عطاء بمكيال الارتياب.  لكن هل هذا الارتياب يحمينا حقًا، أم أنه يبني أسوارًا تمنع عنّا السعادة النقية؟  هل نفقد فرصًا ثمينة لا تعوض لأننا نخشى ما قد يختبئ خلف الواجهة؟  توقف قليلًا، تأمل في أعماق نفسك، ما هو الثمن الذي تدفعه فعلاً مقابل 'أمانك'؟",
-    "hashtags": "#علم_النفس #الشك #العلاقات #التفكير_السلبي #التحفيز #التعلق_المرضي #السعادة #التطوير_الذاتي #psychology #self_awareness #doubt #relationships #behavior #emotional_intelligence #mindset",
-    "search_terms": [
-      "thoughtful person looking away cinematic",
-      "woman looking out window pensive",
-      "man with concerned expression close up",
-      "overthinking alone in room",
-      "nostalgic memory flashback",
-      "person reflecting on past experiences"
-    ],
-    "duration": 12,
-    "title_theme": "orange",
-    "read_theme": "green",
-    "video_filter": "dark_green",
-    "music": "a46.mp3",
-    "created_at": "2026-10-19T16:40:07.032509+00:00"
-  },
-  {
     "excel_number": 1285,
     "title": "ما الذي يحدث لعقلك عندما يُترك لك الاختيار؟",
     "read_text": "👇 التفسير في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_blue",
     "music": "a45.mp3",
     "created_at": "2026-12-10T04:42:07.971309+00:00"
+  },
+  {
+    "excel_number": 1784,
+    "title": "الحقيقة خلف ارتجافك من فكرة لا من واقع",
+    "read_text": "👇 ما الذي يحدث فعلاً؟ في الوصف👇",
+    "description": "لماذا ترتجف أجسادنا خوفًا من أشباح العقل أكثر من وحوش الواقع؟ هل سبق وتساءلت عن القوة الخفية لأفكارنا التي تتسلل إلى واقعنا، لتخلق لنا كوابيس نعيشها بوعي أو بغير وعي؟ هذا الفيديو يكشف النقاب عن آلية عمل المخ التي تجعل الخيال يبدو أكثر تهديدًا من الحقيقة الملموسة. سنغوص في أعماق النفس البشرية لنفهم كيف تتشكل هذه المخاوف المتجذرة، وكيف تؤثر في قراراتنا اليومية وسلوكياتنا. اكتشف كيف يمكن لعقلك أن يصبح سجنك أو ملاذك، وكيف تبني جدران وهمية تحجب عنك رؤية الحقيقة. هل أنت مستعد لمواجهة الظلال التي ينسجها عقلك، أم ستظل أسيرًا لوهم يلاحقك؟",
+    "hashtags": "#علم_النفس #تطوير_الذات #الخوف #القلق #العقل_الباطن #التفكير_الإيجابي #تحليل_الشخصية #العلاقات_الإنسانية #التنمية_البشرية #علم_المشاعر #قوة_الفكر #صحة_نفسية #self_help #psychology #mindfulness",
+    "search_terms": [
+      "anxiety thoughts cinematic",
+      "fearful person portrait emotional",
+      "mind over matter cinematic",
+      "internal struggle emotional portrait",
+      "psychological distress close up",
+      "overthinking cinematic portrait"
+    ],
+    "duration": 14,
+    "title_theme": "red",
+    "read_theme": "purple",
+    "video_filter": "gray",
+    "music": "a46.mp3",
+    "created_at": "2026-12-10T06:00:56.214104+00:00"
   }
 ]
