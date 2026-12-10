@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1283,
-    "title": "الحقيقة النفسية خلف تعلّقك بالوعود لا الأشخاص",
-    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
-    "description": "هل سبق لك أن تساءلت لماذا تعلق بأمور لم تتحقق قط، متجاهلًا الحاضر؟ غالبًا ما يخفي هذا التعلق الوهمي عميقًا شعورًا بعدم الأمان أو خوفًا من فقدان السيطرة. إنها ليست قصة حب ضائعة، بل هي قصة خوف من الفراغ القادم. يبدأ الأمر كأمل صغير، ثم ينمو ليصبح سجنًا ذهنيًا نحميه بشراسة. نرى في الوعود شعاعًا قد ينير ظلمة المستقبل، بينما في الواقع، هي مجرد غبار يشتت انتباهنا عن واقع يستحق العيش.  نتشبث بالأوهام لأنها أسهل من مواجهة الحقيقة.  هل أنت أسير وعودك المؤجلة أم قائد واقعك الحالي؟",
-    "hashtags": "#علم_نفس #الوعود #تعلق #فضول #تحليل_سلوك #مشاعر #ذهن #واقع #تطوير_الذات #علاقات #نصيحة #تفكير #psychology #promises #attachment",
-    "search_terms": [
-      "cinematic emotional portrait longing gaze",
-      "hopeful person looking into distance contemplative",
-      "anxious individual by window pensive mood",
-      "person trapped in thought looking for escape",
-      "vulnerable expression looking upwards seeking answers",
-      "melancholy portrait soft focus yearning"
-    ],
-    "duration": 12,
-    "title_theme": "black",
-    "read_theme": "purple",
-    "video_filter": "black",
-    "music": "a45.mp3",
-    "created_at": "2026-10-19T01:53:58.611648+00:00"
-  },
-  {
     "excel_number": 1284,
     "title": "لماذا تشك في أي قرب يأتي بدون مقابل؟",
     "read_text": "👇 ما الذي يحدث فعلاً؟ في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_blue",
     "music": "a44.mp3",
     "created_at": "2026-12-10T01:46:58.730843+00:00"
+  },
+  {
+    "excel_number": 1783,
+    "title": "لماذا تخاف من الأمل بعد سلسلة خيبات؟",
+    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
+    "description": "هل يمكن لآلام الماضي أن تقتل رغبتك الطبيعية في السعادة؟ قد يبدو الأمر غريباً، لكن الخوف من الأمل بعد خيبات متكررة هو آلية دفاعية معقدة تشكلت بفعل التجارب القاسية. حينما تتعرض لنكسات متتالية، يبدأ عقلك في بناء جدران واقية، محاولاً تجنب الألم المتوقع، حتى لو كان هذا الألم مجرد احتمال بعيد. هذه الاستراتيجية، وإن بدت منطقية في لحظتها، قد تحرمك من فرص النمو والتجدد. يتساءل البعض إن كان هذا الخوف مجرد ضعف أم ذكاء حذر. هل أنت أسير تجاربك السابقة، أم أن لديك القدرة على كسر هذه الحلقة؟ إن فهم هذه الديناميكية النفسية هو الخطوة الأولى نحو استعادة ثقتك بنفسك وبالحياة، وتجاوز هذا الحاجز الذي وضعته لسلامتك. كيف يمكنك أن تبدأ في رؤية الأمل كصديق وليس كعدو؟",
+    "hashtags": "#علم_نفس #خوف_من_الأمل #خيبات_الأمل #تنمية_بشرية #تحليل_سلوك #صحة_نفسية #التغلب_على_الخوف #الأمل_والتفاؤل #تطوير_الذات #نصائح_نفسية #psychology #hope #fear #resilience #selfgrowth",
+    "search_terms": [
+      "woman looking out window pensive",
+      "man sitting alone thoughtful",
+      "close up sad eyes",
+      "person walking in rain alone",
+      "silhouette facing sunset",
+      "overcoming adversity emotional scene"
+    ],
+    "duration": 12,
+    "title_theme": "purple",
+    "read_theme": "black",
+    "video_filter": "dark_blue",
+    "music": "a45.mp3",
+    "created_at": "2026-12-10T04:42:07.971309+00:00"
   }
 ]
