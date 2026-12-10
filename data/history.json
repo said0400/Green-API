@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1289,
-    "title": "ماذا يعني أن ترتاح لفكرة الهروب لا المكان؟",
-    "read_text": "👇 ما الذي يقصده فعلاً؟ في الوصف👇",
-    "description": "هل تساءلت يومًا لماذا يمنحك مجرد التفكير في الهروب شعورًا بالراحة يتجاوز أي وجهة محددة؟ غالبًا ما يكون الانجذاب لفكرة التخلي عن كل شيء أقوى من أي حلم بالسفر. هذا الشعور ليس مجرد نزوة عابرة، بل هو مؤشر عميق على رغباتنا المكبوتة. يتحدث الكثير عن وجهات السفر المثالية، لكن قليلون يتوقفون ليفهموا لماذا تبدو فكرة الهروب نفسها ملاذًا. هل يعني ذلك أننا نبحث عن نهاية لمشكلة أكثر من بحثنا عن بداية جديدة؟ ربما تكون الرحلة ليست بالضرورة إلى مكان، بل هي رحلة داخلية لتجاوز واقع معين. هذا الانجذاب لفكرة الهروب يكشف عن آليات نفسية معقدة تتعلق بالتحرر والتجديد. ماذا لو كانت راحتنا الحقيقية تكمن في إدراكنا لقوة الاختيار؟",
-    "hashtags": "#علم_النفس #الهروب #التفكير_الإيجابي #التحفيز #تطوير_الذات #مشاعر #تحليل_الشخصية #الواقع #الراحة_النفسية #mindfulness #psychology #escape #motivation #selfimprovement #behavioranalysis",
-    "search_terms": [
-      "person looking out window thoughtful cinematic",
-      "woman contemplating nature emotional portrait",
-      "man gazing at distance pensive cinematic",
-      "alone in thought peaceful landscape cinematic",
-      "woman feeling relief quiet moment cinematic",
-      "man escaping urban environment cinematic"
-    ],
-    "duration": 13,
-    "title_theme": "red",
-    "read_theme": "pink",
-    "video_filter": "black",
-    "music": "a51.mp3",
-    "created_at": "2026-10-19T22:40:55.634759+00:00"
-  },
-  {
     "excel_number": 1290,
     "title": "السر وراء مقاومة عقلك للعلاقات الواضحة",
     "read_text": "👇 السر وراء ذلك في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_blue",
     "music": "a50.mp3",
     "created_at": "2026-12-10T09:05:21.194995+00:00"
+  },
+  {
+    "excel_number": 1789,
+    "title": "ماذا يعني أن تبحث عن تأكيد لخوفك؟",
+    "read_text": "👇 ما الذي يقصده فعلاً؟ في الوصف👇",
+    "description": "لماذا نميل أحيانًا للبحث عن أدلة تؤكد أسوأ مخاوفنا، حتى لو كان ذلك مؤلمًا؟ هل هي رغبة لا واعية في السيطرة على ما لا يمكن التحكم به، أم طريقة للتكيف مع واقع نعتبره حتميًا؟ قد يبدو الأمر غير منطقي، لكن هناك تفسيرات نفسية عميقة تقف وراء هذا السلوك. عندما نشعر بالقلق تجاه شيء ما، فإن تأكيد هذا القلق قد يمنحنا شعورًا زائفًا بالاطمئنان، وكأننا نتوقع المصير المحتوم. إنها آلية دفاعية تحاول أن تجعل المجهول مألوفًا، والخطر المتوقع أقل ترويعًا من المفاجأة. هل تساءلت يومًا ما إذا كانت هذه الرغبة في تأكيد المخاوف قد تجعلنا أسرى لدائرة مفرغة من السلبية؟",
+    "hashtags": "#علم_نفس #تنمية_بشرية #تحليل_سلوك #الخوف #القلق #الصحة_النفسية #تطوير_الذات #علم_النفس_الاجتماعي #تفكير_إيجابي #selfhelp #psychologyfacts #mindset #behavioralanalysis #innerpeace #motivation",
+    "search_terms": [
+      "cinematic emotional portrait anxiety",
+      "person looking thoughtful worried contemplative",
+      "sadness introspection alone cinematic",
+      "fearful expression contemplating future",
+      "person experiencing inner conflict emotional",
+      "overthinking mind cinematic portrait"
+    ],
+    "duration": 14,
+    "title_theme": "black",
+    "read_theme": "purple",
+    "video_filter": "dark_blue",
+    "music": "a51.mp3",
+    "created_at": "2026-12-10T10:05:41.475972+00:00"
   }
 ]
