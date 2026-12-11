@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1292,
-    "title": "ما الذي يحدث عندما يصبح التفكير بديلاً عن الفعل؟",
-    "read_text": "👇 الإشارة التي لم تنتبه لها في الوصف👇",
-    "description": "هل تعلم أن عقلك قد يخدعك ليجعلك تعتقد أنك تقوم بعمل ما، بينما أنت في الحقيقة لا تفعل شيئًا على الإطلاق؟ هذا هو الفخ النفسي العميق الذي يقع فيه الكثيرون، حيث يتحول التفكير المفرط إلى سلوك كامن. عندما يصبح التحليل بديلاً عن التنفيذ، تبدأ رحلة ضياع الفرص والطاقات. إنها دائرة مفرغة تبدو وكأنها إنتاجية، لكنها في جوهرها هروب من الواقع. كل قرار مؤجل، كل خطوة مترددة، هي دليل على هذه الظاهرة. أنت ترى الأبعاد، تتوقع النتائج، لكنك تتوقف قبل بداية المسار. هل مجرد التفكير بكثافة يعادل الإنجاز؟ ما هي الحدود الفاصلة بين التأمل البناء والشلل التحليلي؟",
-    "hashtags": "#علم_نفس #تفكير #فعل #تحفيز #تنمية_ذاتية #سلوك #عقل #إلهام #تحدي #تطوير_الذات #إنتاجية #فرص #فضول #psy_facts #mindset",
-    "search_terms": [
-      "cinematic thoughtful person looking out window",
-      "emotional close up portrait man deep in thought",
-      "woman sitting alone contemplating",
-      "frustrated person pacing indoors",
-      "abstract visualization of overthinking",
-      "person hesitating before taking action"
-    ],
-    "duration": 12,
-    "title_theme": "cyan",
-    "read_theme": "orange",
-    "video_filter": "dark_green",
-    "music": "a54.mp3",
-    "created_at": "2026-10-20T00:51:45.107020+00:00"
-  },
-  {
     "excel_number": 1293,
     "title": "الحقيقة النفسية خلف خوفك من التعلّق السليم",
     "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "gray",
     "music": "a53.mp3",
     "created_at": "2026-12-11T02:56:41.740577+00:00"
+  },
+  {
+    "excel_number": 1792,
+    "title": "الحقيقة خلف إنذار الجسد الكاذب أحيانًا",
+    "read_text": "👇 الإشارة التي لم تنتبه لها في الوصف👇",
+    "description": "هل سبق وشعرت بأن جسدك يرسل لك تحذيرات غير حقيقية؟ أحيانًا، تبدو الأعراض مقلقة، لكنها تخفي حقيقة أبسط مما نتوقع، وتثير فينا مخاوف لا أساس لها. ماذا لو كانت هذه الإشارات الجسدية مجرد أوهام عقلية تتلاعب بإدراكنا، وليست نذير شؤم حقيقي؟ سنغوص اليوم في أعماق النفس البشرية لنكشف كيف يمكن للدماغ أن يولد شعورًا بالألم أو الانزعاج بناءً على توقعاتنا أو ضغوطنا الداخلية. إن فهم هذه الآلية النفسية يفتح بابًا لفهم أعمق لذواتنا. كيف يمكن أن يخدعنا جسدنا بهذه السهولة، ولماذا؟",
+    "hashtags": "#علم_النفس #صحة_نفسية #إنذار_الجسد #عقل_سليم #تنمية_بشرية #تحليل_سلوك #نصائح_نفسية #وعي_ذاتي #قلق #طب_نفسي #body_signals #psychologyfacts #mind_body #mentalhealth #selfawareness",
+    "search_terms": [
+      "woman's face thoughtful cinematic",
+      "person looking out window emotional",
+      "close up anxious expression",
+      "man meditating calm portrait",
+      "woman stressed hands on head",
+      "brain waves abstract cinematic"
+    ],
+    "duration": 14,
+    "title_theme": "orange",
+    "read_theme": "yellow",
+    "video_filter": "red",
+    "music": "a54.mp3",
+    "created_at": "2026-12-11T04:49:01.906452+00:00"
   }
 ]
