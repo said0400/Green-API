@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1317,
-    "title": "الحقيقة النفسية خلف مزاح الشخص عن نفسه",
-    "read_text": "👇 التفسير في الوصف👇",
-    "description": "هل سبق لك أن شعرت أن المبالغة في السخرية من الذات قد تخفي أبعادًا أعمق مما تبدو عليه؟ ما الذي يدفع شخصًا ما للانتقاص المستمر من قدراته أو صفاته أمام الآخرين، هل هي مجرد دعابة عابرة أم رسالة أعمق؟ يكشف علم النفس أن هذا السلوك قد يكون قناعًا يخفي صراعات داخلية ورغبات دفينة، ربما يسعى من خلالها إلى بناء جدار واقٍ أو لفت انتباه بطريقة غير مباشرة. قد يكون الأمر متعلقًا بتقدير الذات المتدني، أو الخوف من عدم الكفاءة، أو حتى محاولة لتجنب التوقعات العالية. أحيانًا، يكون هذا الفعل محاولة لتوجيه النقد الذاتي قبل أن يقوم به الآخرون. إنها رحلة استكشاف للنفس البشرية تتطلب فهمًا دقيقًا للإشارات غير المعلنة. كيف يمكن للمرء أن يفرق بين الدعابة الصحية والاختباء وراءها؟",
-    "hashtags": "#علم_النفس #تحليل_السلوك #تقدير_الذات #علاقات_إنسانية #التنمر_على_الذات #صحة_نفسية #فكاهة_سوداء #علم_المشاعر #رسائل_خفية #تقدير_الذات_المتأرجح #self_deprecation #psychology_facts #behavioral_analysis #inner_conflicts #mind_hacks",
-    "search_terms": [
-      "cinematic emotional portrait introspection",
-      "thoughtful person close up thoughtful",
-      "melancholy mood contemplation solitary",
-      "vulnerable expression quiet reflection",
-      "introspective gaze person looking away",
-      "deep thought cinematic portrait subtle emotion"
-    ],
-    "duration": 12,
-    "title_theme": "yellow",
-    "read_theme": "cyan",
-    "video_filter": "gray",
-    "music": "a20.mp3",
-    "created_at": "2026-10-22T20:52:04.575315+00:00"
-  },
-  {
     "excel_number": 1318,
     "title": "لماذا تراقب حجم الخط والرموز في الرسائل؟",
     "read_text": "👇 السبب الحقيقي في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "red",
     "music": "a19.mp3",
     "created_at": "2026-12-13T07:47:27.066997+00:00"
+  },
+  {
+    "excel_number": 1817,
+    "title": "لماذا تخلط بين الهدوء والبرود العاطفي؟",
+    "read_text": "👇 التفسير في الوصف👇",
+    "description": "هل سبق لك أن شعرت بأن هدوءك الذي يبدو عليه البعض هو في الحقيقة مجرد قناع للبرود العاطفي؟ قد تتساءل لماذا يظهر الأشخاص من حولك بهذا الشكل، وكيف يمكن تمييز الفرق الدقيق بينهما. إن فهم هذه الظاهرة يكشف أسرارًا عميقة عن النفس البشرية وعن طبيعة العلاقات الإنسانية. هل هو هدوء ناتج عن سلام داخلي حقيقي، أم أنه حاجز نفسي لمنع الآخرين من الاقتراب؟ أحيانًا، يكون الهدوء رفيقًا لطيفًا، لكن متى يتحول إلى حاجز جليدي يصعب اختراقه؟ قد تكون الإجابة مخفية في دوافعنا الداخلية وتجاربنا التي شكلتنا. هذا التباين قد يؤثر بشكل كبير على فهمنا للآخرين وكيفية تفاعلهم معنا. هل أنت قادر على رؤية ما وراء الابتسامة الهادئة؟",
+    "hashtags": "#علم_نفس #علم_النفس #علاقات #تحليل_سلوك #علم_نفس_اجتماعي #psychology #emotionalintelligence #selfawareness #mindfulness #humanbehavior #relationshipgoals #communicationskills #innerpeace #emotions #personaldevelopment",
+    "search_terms": [
+      "cinematic emotional portrait",
+      "thoughtful person looking away",
+      "calm face close up",
+      "person with neutral expression",
+      "inner peace contemplation",
+      "emotional connection struggle"
+    ],
+    "duration": 15,
+    "title_theme": "yellow",
+    "read_theme": "purple",
+    "video_filter": "dark_blue",
+    "music": "a20.mp3",
+    "created_at": "2026-12-13T08:18:10.600156+00:00"
   }
 ]
