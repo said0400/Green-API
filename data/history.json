@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1325,
-    "title": "لماذا يرهقك أن تكون مفهومًا طوال الوقت؟",
-    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
-    "description": "هل شعرت يومًا بأن فهم الآخرين لك هو عبء ثقيل؟ قد يكون وراء هذا الشعور سر نفسي عميق يكمن في طبيعة التواصل البشري المعقدة. عندما يسعى الجميع لإدراك أفكارك ومشاعرك دون جهد، قد تشعر بفقدان جزء من هويتك الفريدة. إن الحاجة المستمرة لتوضيح دوافعك قد تستنزف طاقتك وتجعلك تتساءل عن قيمة أصالتك. ربما يكمن الحل في تقبل الغموض بعض الشيء، والسماح للآخرين ببذل القليل من الجهد لفهمك. هذه الدائرة المفرغة من الشفافية المطلقة قد تخنق الروح الإنسانية. هل تفضل أن تكون واضحًا تمامًا أم تحتفظ ببعض الغموض؟ 🤔",
-    "hashtags": "#علم_النفس #فهم_الذات #العلاقات_الإنسانية #الغموض_النفسي #قوة_الشخصية #التحفيز_الداخلي #التواصل_الفعال #التفكير_العميق #الوعي_الذاتي #التنمية_الشخصية #psychology #self_awareness #human_behavior #understanding #emotional_intelligence",
-    "search_terms": [
-      "emotional portrait close up",
-      "thoughtful person introspection",
-      "pensive expression subtle emotion",
-      "lonely person contemplation",
-      "vulnerable human connection",
-      "internal struggle cinematic"
-    ],
-    "duration": 12,
-    "title_theme": "yellow",
-    "read_theme": "black",
-    "video_filter": "dark_green",
-    "music": "a32.mp3",
-    "created_at": "2026-10-23T17:59:19.820485+00:00"
-  },
-  {
     "excel_number": 1326,
     "title": "الحقيقة النفسية خلف استخدامك للسخرية دفاعًا",
     "read_text": "👇 التفسير النفسي في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a31.mp3",
     "created_at": "2026-12-14T05:59:58.821899+00:00"
+  },
+  {
+    "excel_number": 1825,
+    "title": "لماذا ترتاح لمن يشبه مدينة تعرفها؟",
+    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
+    "description": "هل تساءلت يومًا لماذا تجذبك بعض الوجوه كما لو أنك تعرفها منذ زمن بعيد؟ الأمر ليس مجرد صدفة، بل هو انعكاس عميق لما تخبئه أعماق النفس البشرية. نحن في الغالب ننجذب بشكل لا إرادي للأشخاص الذين يحملون في ملامحهم أو سلوكهم شيئًا يذكرنا بمدن ألفناها، بمكان شعرت فيه بالأمان والراحة. هذه الظاهرة النفسية تفسر الكثير عن ارتباطاتنا المبكرة وكيف تبني أدمغتنا خرائط عاطفية. هذا الانسجام الظاهري يكشف عن طبقات من الذاكرة والتجارب التي شكلت هويتنا. إنه بحث مستمر عن ذلك الشعور المألوف، عن جزء منا في الآخر. هل هذا الانجذاب يعبر عن احتياجاتنا أم عن ماضينا؟ 🤔",
+    "hashtags": "#علم_النفس #الجاذبية #العلاقات #الارتباط #الراحة_النفسية #الذاكرة #السلوك_البشري #تحليل_الشخصية #التواصل_الفعال #psychology #attraction #relationships #familiarity #human_behavior #connection",
+    "search_terms": [
+      "people recognizing familiar faces cinematic",
+      "emotional connection portrait",
+      "nostalgic human connection",
+      "strangers feeling comfort cinematic",
+      "warm human interaction close up",
+      "psychological comfort faces"
+    ],
+    "duration": 11,
+    "title_theme": "cyan",
+    "read_theme": "black",
+    "video_filter": "black",
+    "music": "a32.mp3",
+    "created_at": "2026-12-14T07:14:19.874427+00:00"
   }
 ]
