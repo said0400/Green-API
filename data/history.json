@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1344,
-    "title": "ما الذي يحدث عندما يمدحك شخص على هيئة سؤال؟",
-    "read_text": "👇 التفاصيل التي تغير كل شيء في الوصف👇",
-    "description": "هل يمكن أن يكون المدح سلاحًا خفيًا لتوجيه قراراتك؟ يتساءل الكثيرون عن دوافع الآخرين، خاصة عندما تتدفق المديح منهم بكلمات براقة. هل تتوقف لتفكر في الآلية العقلية التي تجعلنا نتأثر بهذه الإشادات؟ إن فهم هذه الديناميكية النفسية يكشف عن نقاط ضعف قد لا ندركها في أنفسنا. ما هي الثغرات التي يفتحها الإعجاب في وعينا؟ وكيف تستغلها بعض الشخصيات للتأثير علينا دون أن ندري؟ نحن على وشك كشف القناع عن هذا التلاعب اللطيف الذي يحول انتباهك عن الواقع. استعد لتغيير نظرتك إلى أبسط الكلمات وأكثرها شيوعًا. هل شعرت يومًا أن مديحًا ما جعلك تفعل شيئًا لم تكن تنوي فعله؟",
-    "hashtags": "#علم_النفس #علم_النفس_الاجتماعي #تحفيز #تطوير_الذات #تفكير_تحليلي #إقناع #تلاعب #علاقات_إنسانية #تأثير #سلوك_بشري #psychology #socialpsychology #manipulation #persuasion #humanbehavior",
-    "search_terms": [
-      "thoughtful person looking away cinematic",
-      "pensive woman portrait emotional",
-      "man contemplating deep thought cinematic",
-      "subtle influence manipulation visual metaphor",
-      "inner conflict psychological struggle cinematic",
-      "vulnerable expression close-up emotional"
-    ],
-    "duration": 14,
-    "title_theme": "cyan",
-    "read_theme": "black",
-    "video_filter": "dark_blue",
-    "music": "a60.mp3",
-    "created_at": "2026-10-25T18:38:08.645580+00:00"
-  },
-  {
     "excel_number": 1345,
     "title": "الحقيقة خلف كثرة استخدام \"يمكن\" في حديثك",
     "read_text": "👇 الجزء الأهم موجود في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a57.mp3",
     "created_at": "2026-12-16T06:49:36.927019+00:00"
+  },
+  {
+    "excel_number": 1844,
+    "title": "السر وراء ربطك الملامح بالحظ أو الخطر",
+    "read_text": "👇 التفاصيل التي تغير كل شيء في الوصف👇",
+    "description": "هل تساءلت يومًا لماذا يربط عقلك الباطن بين بعض الملامح الجسدية ومفاهيم الحظ أو الخطر؟ قد يبدو الأمر مجرد خيال، لكنه يخفي آليات نفسية عميقة ومتجذرة في تاريخ البشرية. إنها استجابة تطورية متقنة، تعمل في الظل لتفسير العالم من حولنا بسرعة وكفاءة. هذه الظاهرة ليست مصادفة، بل هي جزء من نظامنا الداخلي للتنقل في البيئة المعقدة. سنكشف النقاب عن كيف ينسج دماغك هذه الارتباطات، مستندًا إلى تجارب سابقة وتأثيرات ثقافية خفية. الأمر يتعلق أكثر بكيفية معالجة المعلومات وكيف نبني تصوراتنا عن الآخرين. اكتشف الآن كيف تؤثر هذه الروابط اللاواعية على قراراتك اليومية دون أن تدري. ما مدى سيطرة هذه الارتباطات على حكمك على الأمور؟",
+    "hashtags": "#علم_النفس #علم_النفس_الاجتماعي #تحليل_الشخصية #التفكير_النقدي #الارتباطات_العقلية #علم_النفس_العميق #psychology #behavioral_economics #mind_hacks #social_psychology #perception #intuition #unconscious_mind #face_reading #self_awareness",
+    "search_terms": [
+      "close up face thoughtful introspection",
+      "person contemplating difficult decision cinematic",
+      "emotional portrait looking away seeking answers",
+      "human face subtle expression anxiety danger",
+      "mindful reflection inner turmoil calm",
+      "psychological portrait deep thought connection"
+    ],
+    "duration": 13,
+    "title_theme": "green",
+    "read_theme": "orange",
+    "video_filter": "black",
+    "music": "a60.mp3",
+    "created_at": "2026-12-16T07:34:44.904293+00:00"
   }
 ]
