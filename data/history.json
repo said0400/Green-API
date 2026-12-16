@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1355,
-    "title": "ماذا يعني أن تكره السؤال الذي تحتاجه؟",
-    "read_text": "👇 لماذا يحدث هذا؟ في الوصف👇",
-    "description": "هل سبق لك أن شعرت بكره غريب للسؤال الذي يمثل مفتاح فهمك لنفسك؟ إنها ظاهرة نفسية عميقة تربك العقل وتثير التساؤلات حول دوافعنا اللاواعية. ماذا يحدث في عقولنا عندما ننفر من المعرفة التي نبحث عنها بشدة؟ هذا التناقض يحمل في طياته أسراراً دفينة حول مخاوفنا، ومعتقداتنا المقيدة، ورغبتنا الخفية في البقاء في منطقة الراحة، مهما كانت مؤلمة. إن تجنب ما نحتاجه هو شكل من أشكال الدفاع النفسي، محاولة لحماية الذات من مواجهة حقيقة قد تبدو صعبة أو مؤلمة، أو قد تهدد استقرار مفهومنا الحالي عن أنفسنا. لكن هذا الهروب له ثمن غالٍ، فهو يمنعنا من النمو والتطور، ويضعنا في دائرة مفرغة من المعاناة. هل حقًا نكره السؤال، أم نكره الإجابة التي قد يكشفها لنا؟",
-    "hashtags": "#علم_نفس #علم_النفس_العميق #سلوك_البشر #تطوير_الذات #تحليل_الشخصية #علم_النفس_الاجتماعي #نصائح_نفسية #الوعي_الذاتي #علاقات_إنسانية #علم_النفس_الإيجابي #mindset #psychology #selfawareness #behavioralanalysis #personalgrowth",
-    "search_terms": [
-      "cinematic portrait of someone looking thoughtful",
-      "emotional close-up of a person in contemplation",
-      "person struggling with an internal conflict, cinematic",
-      "headshot of someone with a pensive expression",
-      "dramatic lighting on a person's face, introspection",
-      "vulnerable portrait, emotional depth"
-    ],
-    "duration": 14,
-    "title_theme": "yellow",
-    "read_theme": "purple",
-    "video_filter": "purple",
-    "music": "a2.mp3",
-    "created_at": "2026-10-26T22:55:10.683193+00:00"
-  },
-  {
     "excel_number": 1356,
     "title": "السر النفسي وراء تعلقك بأوقات معينة من اليوم",
     "read_text": "👇 الإشارة التي لم تنتبه لها في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "gray",
     "music": "a1.mp3",
     "created_at": "2026-12-16T22:50:38.368494+00:00"
+  },
+  {
+    "excel_number": 1855,
+    "title": "لماذا تعود الوجوه المنسية في الأحلام؟",
+    "read_text": "👇 لماذا يحدث هذا؟ في الوصف👇",
+    "description": "هل تساءلت يومًا لماذا تعود وجوه الأشخاص الذين ظننت أنك نسيتهم تمامًا لتزورك في أحلامك؟ هناك سر نفسي عميق يكمن خلف هذه الظاهرة الغامضة، ارتباطات عقلية خفية لم تفك شفرتها بعد. دماغك يخزن ذكريات أكثر مما تعتقد، وفي عالم الأحلام، تبدأ هذه الذكريات بالظهور بطرق غير متوقعة. قد يكون هذا الوجه المنسي رمزًا لقضية لم تُحل، أو شعورًا مكبوتًا، أو حتى رسالة من عقلك الباطن. فهم هذه الرسائل يمنحك مفتاحًا لفهم نفسك بشكل أفضل. هل هذه الأحلام مجرد صدفة، أم أنها دعوة للتفكير العميق فيماضيك؟",
+    "hashtags": "#علم_نفس_الأحلام #تفسير_الأحلام #العقل_الباطن #الذكريات_المنسية #تحليل_الشخصية #الأحلام_الغريبة #علم_النفس #psychology #dreamanalysis #subconsciousmind #memory #mindfulness #selfdiscovery #dreaminterpretation #viral",
+    "search_terms": [
+      "dreaming face emotional cinematic portrait",
+      "forgotten memory subconscious mind cinematic",
+      "dream psychology hidden connection portrait",
+      "nostalgic emotion cinematic close up",
+      "subconscious message dreamscape portrait",
+      "erased memory cinematic emotional gaze"
+    ],
+    "duration": 12,
+    "title_theme": "green",
+    "read_theme": "orange",
+    "video_filter": "dark_blue",
+    "music": "a2.mp3",
+    "created_at": "2026-12-16T23:37:00.282060+00:00"
   }
 ]
