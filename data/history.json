@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1361,
-    "title": "ماذا يعني أن تشعر بالتهديد من شخص واثق؟",
-    "read_text": "👇 الجزء الأهم موجود في الوصف👇",
-    "description": "هل شعرت يومًا أن ثقة الآخرين بك تنقُص من قيمتك؟ هذا الشعور الغريب قد يكون أقرب مما تظن إلى فهم أعمق للنفس البشرية. إن الشعور بالتهديد من شخص واثق بنفسه لا يعني بالضرورة ضعفًا فيك، بل قد يكشف عن ظواهر نفسية معقدة. يعود هذا الإحساس إلى صراعات داخلية قد لا تكون واعيًا بها. قد تنبع جذوره من مقارنات لا شعورية، أو من رغبات مكبوتة، أو حتى من تجارب سابقة تركت أثرًا. إن فهم هذه الديناميكيات يمكن أن يحررك من قيودها. ما الذي يجعلك تشعر بالانكماش أمام بريق الآخرين؟ هل هو خوف من المقارنة، أم سعي خفي للتشبه؟",
-    "hashtags": "#علم_نفس #ثقة_بالنفس #تحليل_شخصية #تطوير_الذات #علاقات_إنسانية #صحة_نفسية #تفكير_إيجابي #تحفيز #السعادة #psychology #selfconfidence #mindset #relationships #personaldevelopment #humanbehavior",
-    "search_terms": [
-      "confident person looking thoughtful cinematic",
-      "person feeling insecure cinematic portrait",
-      "internal struggle emotional close up",
-      "anxiety and self doubt cinematic",
-      "overcoming fear introspection cinematic",
-      "vulnerability and strength contrast portrait"
-    ],
-    "duration": 12,
-    "title_theme": "green",
-    "read_theme": "yellow",
-    "video_filter": "black",
-    "music": "a14.mp3",
-    "created_at": "2026-10-27T16:53:45.752243+00:00"
-  },
-  {
     "excel_number": 1362,
     "title": "السر وراء بحثك عن علامة تؤكد خوفك",
     "read_text": "👇 ما وراء هذه الكلمات في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a13.mp3",
     "created_at": "2026-12-17T03:35:33.666572+00:00"
+  },
+  {
+    "excel_number": 1861,
+    "title": "ماذا يحدث عندما تستيقظ قبل نهاية حلم مهم؟",
+    "read_text": "👇 الجزء الأهم موجود في الوصف👇",
+    "description": "هل تساءلت يومًا لماذا تشعر بالضياع اللحظي عند الاستيقاظ المفاجئ من حلم حيوي؟ قد يكون هذا الشعور الغريب أكثر عمقًا مما تظن. يكمن وراءه عالم نفسي معقد يتحكم في إدراكنا للواقع. يبدو الأمر وكأن جزءًا منك لا يزال عالقًا في ذلك العالم الخيالي، تاركًا حيرة غامضة تتملكك. هل عقلك يرفض فجأة العودة إلى الروتين اليومي؟ أم أن هناك آلية دفاعية تحدث دون وعي؟ هذا الانقطاع المفاجئ بين عالم النوم واليقظة يكشف عن قوى خفية في أذهاننا. قد يمنحك فهم هذه الظاهرة مفتاحًا لفهم سلوكك اليومي بشكل أفضل. فكيف يؤثر هذا الاستيقاظ المبكر على حالتك النفسية وتفكيرك لاحقًا؟",
+    "hashtags": "#علم_نفس #احلام #حلم #نوم #استيقاظ #تحليل_سلوك #سلوك #ادراك #عقل #نفسي #فضول #Mystery #Psychology #Dreams #Mind",
+    "search_terms": [
+      "man waking up confused",
+      "woman looking lost after waking",
+      "dream ending abrupt realization",
+      "person in bed disoriented",
+      "emotional portrait waking up",
+      "cinematic shot of someone waking suddenly"
+    ],
+    "duration": 14,
+    "title_theme": "yellow",
+    "read_theme": "purple",
+    "video_filter": "red",
+    "music": "a14.mp3",
+    "created_at": "2026-12-17T16:08:16.898307+00:00"
   }
 ]
