@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1363,
-    "title": "لماذا تشتاق لأماكن لم تكن تخصك؟",
-    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
-    "description": "هل سبق وشعرت بحنين عميق لأماكن لم تطأها قدماك من قبل؟  هذا الشعور الغريب يراود الكثيرين، حيث ترتبط أرواحنا بذكريات خفية قد لا ندرك مصدرها.  لماذا ننجذب إلى طقوس غريبة أو أماكن لم نختبرها، وكأن جزءًا منا كان يعيش هناك؟  هذه الظواهر النفسية تشير إلى طبقات أعمق من وعينا، مستوحاة ربما من تجارب سابقة لأجدادنا أو من الطاقة الكونية.  إنها ليست مجرد خيالات، بل استجابات روحية لأماكن تحمل بصمة وجودية.  قد يكون هذا الشوق دعوة لاكتشاف هويات متعددة تختبئ في أعماقنا.  فكيف تفسر رغبتك الجامحة لزيارة مدينة لم تعرفها يومًا؟",
-    "hashtags": "#علم_نفس #حنين #ذكريات_خفية #طاقة_روحية #فضول #تأمل #اكتشاف_الذات #تجارب_سابقة #الوعي_الجمعي #تحليل_نفسي #psychoanalysis #memories #spirituality #curiosity #selfdiscovery",
-    "search_terms": [
-      "cinematic emotional portrait longing",
-      "nostalgic longing for unknown places",
-      "person gazing at distant landscape cinematic",
-      "dreamy contemplative mood portrait",
-      "abstract feeling of connection to place",
-      "soulful gaze looking into distance"
-    ],
-    "duration": 11,
-    "title_theme": "cyan",
-    "read_theme": "orange",
-    "video_filter": "dark_blue",
-    "music": "a16.mp3",
-    "created_at": "2026-10-27T20:19:30.268754+00:00"
-  },
-  {
     "excel_number": 1364,
     "title": "الحقيقة خلف إحساسك بأن اللحظة مهمة دون سبب",
     "read_text": "👇 ما الذي يحدث فعلاً؟ في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "purple",
     "music": "a15.mp3",
     "created_at": "2026-12-17T17:22:23.246989+00:00"
+  },
+  {
+    "excel_number": 1863,
+    "title": "لماذا تبدو بعض الكوابيس واقعية جسديًا؟",
+    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
+    "description": "هل تساءلت يومًا لماذا تشعر بألم حقيقي أثناء كابوس مرعب؟ إنها ليست مجرد أحلام، بل تجربة جسدية قد تتركك مذعورًا في الظلام. السر يكمن في تفاعل معقد بين عقلك وجسدك أثناء نومك، حيث تتلاشى الحدود بين الواقع والخيال. يشرح علماء النفس أن عقولنا تعيد تمثيل تجاربنا ومشكلاتنا العميقة في شكل رموز وصور. عندما يتعمق هذا التمثيل، تبدأ إشارات الألم والخوف في الظهور، مما يمنح الكوابيس ذلك الواقع المخيف. تتأثر هذه العملية بحالتنا العاطفية، مستوى القلق، وحتى التجارب اليومية التي نمر بها. أحيانًا، تكون هذه الكوابيس محاولة من العقل لمعالجة مشاعر لم نتعامل معها بشكل واعٍ. إنها رحلة إلى أعماق اللاوعي، تكشف لنا عن مخاوف دفينة. ولكن، ما الذي تخبرنا به هذه التجارب الجسدية القوية عن أنفسنا؟",
+    "hashtags": "#علم_نفس #كوابيس #أحلام #نوم #واقع #خوف #عقل #جسد #علاج_نفسي #لا_وعي #تفكير #تحليل_نفسي #psychology #nightmares #dreams",
+    "search_terms": [
+      "cinematic emotional portrait fear",
+      "psychological distress close up",
+      "nightmare human face anxiety",
+      "trauma reflection solo person",
+      "intense emotion dark room",
+      "vulnerable human expression cinematic"
+    ],
+    "duration": 11,
+    "title_theme": "yellow",
+    "read_theme": "pink",
+    "video_filter": "gray",
+    "music": "a16.mp3",
+    "created_at": "2026-12-17T18:42:37.470180+00:00"
   }
 ]
