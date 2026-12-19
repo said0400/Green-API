@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1386,
-    "title": "الحقيقة النفسية خلف شعورك بأنك ستُستبدل دائمًا",
-    "read_text": "👇 السر وراء ذلك في الوصف👇",
-    "description": "هل تشعر دائمًا بأن مكانك مهدد وأن هناك دائمًا من هو أفضل منك وقادر على إزاحتك؟ هذا الشعور ليس محض خيال، بل يحمل في طياته أسرارًا نفسية عميقة ترتبط بجذور تكوينك الذاتي. لماذا تتسلل إليك هذه الهواجس وكيف تؤثر على قراراتك وعلاقاتك دون أن تدرك؟ قد يكون السبب كامنًا في تجارب الطفولة المبكرة أو في آليات الدفاع التي طورتها لحماية نفسك. نفهم هذه الديناميكيات الداخلية لنكشف الغموض الذي يحيط بهذا الخوف المتجذر. نتعمق في العقل الباطن لنكتشف كيف تشكلت هذه المعتقدات الأساسية وكيف تعززها مواقف الحياة اليومية. إن فهم الآلية التي تعمل بها هذه المخاوف هو الخطوة الأولى نحو التحرر منها. هل أنت مستعد لتحدي هذا الشعور والبدء في بناء ثقة حقيقية بنفسك؟",
-    "hashtags": "#علم_نفس #تطوير_الذات #علاقات #تحليل_سلوك #ثقة_بالنفس #خوف_الاستبدال #صحة_نفسية #تنمية_بشرية #مشاعر #تفكير #psychology #self_improvement #relationships #behavioral_analysis #insecurity",
-    "search_terms": [
-      "anxiety person looking out window cinematic",
-      "sadness portrait thoughtful gaze",
-      "loneliness empty room emotional",
-      "fearful expression close up cinematic",
-      "doubtful person looking away thoughtful",
-      "vulnerability close up emotional portrait"
-    ],
-    "duration": 15,
-    "title_theme": "yellow",
-    "read_theme": "red",
-    "video_filter": "dark_blue",
-    "music": "a48.mp3",
-    "created_at": "2026-10-29T23:42:38.840726+00:00"
-  },
-  {
     "excel_number": 1387,
     "title": "ماذا يحدث لعقلك عندما يتحقق أسوأ توقع؟",
     "read_text": "👇 لماذا يحدث هذا؟ في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a47.mp3",
     "created_at": "2026-12-19T20:36:57.711107+00:00"
+  },
+  {
+    "excel_number": 1886,
+    "title": "السر وراء النوم كوسيلة للهروب المؤقت",
+    "read_text": "👇 السر وراء ذلك في الوصف👇",
+    "description": "هل تساءلت يومًا لماذا نجد في النوم ملاذًا نلجأ إليه هربًا من واقعنا؟ قد يكون ذلك الهروب المؤقت هو مفتاح فهم أعمق لطبائعنا البشرية المعقدة. هذا الفعل اللاواعي يكشف عن رغبات مكبوتة وتحديات لا نريد مواجهتها في يقظتنا. إنه ليس مجرد راحة، بل هو رسالة صامتة من عقلك الباطن. استكشف معنا كيف يتحول سريرك إلى قارب نجاة، وكيف يعكس هذا الهروب الأبدي صراعاتنا الداخلية. نتعمق في سيكولوجية هذا الهروب، لنكشف عن دوافعه الخفية وطرق تعامله مع ضغوط الحياة. لماذا نميل للغطس في بحر الأحلام حينما يثقل الواقع كاهلنا؟",
+    "hashtags": "#علم_النفس #سيكولوجية #هروب_من_الواقع #النوم #علم_النفس_العميق #العقل_الباطن #الصحة_النفسية #تحليل_السلوك #الهروب_الزمني #الراحة_النفسية #psychology #mindfulness #escape #dreams #behavioral_analysis",
+    "search_terms": [
+      "cinematic sleeping person, emotional, close up",
+      "person dreaming, peaceful, soft lighting",
+      "man escaping reality, serene, thoughtful",
+      "woman resting, introspection, calm atmosphere",
+      "psychological escape, symbolic, cinematic",
+      "subconscious mind, quiet moment, emotional portrait"
+    ],
+    "duration": 11,
+    "title_theme": "red",
+    "read_theme": "purple",
+    "video_filter": "black",
+    "music": "a48.mp3",
+    "created_at": "2026-12-19T21:46:39.943017+00:00"
   }
 ]
