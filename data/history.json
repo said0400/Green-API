@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1379,
-    "title": "ماذا يحدث عندما يصبح الأمل نفسه مرهقًا؟",
-    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
-    "description": "هل سبق وشعرت بأن الأمل نفسه بدأ يستنزفك بدلاً من أن يمدك بالقوة؟ في عالم تتسارع فيه وتيرة الحياة، يصبح التمسك بتوقعات معينة عبئًا ثقيلًا قد يكسر الروح. هذا الفيديو يكشف الستار عن تلك اللحظات الدقيقة التي يتحول فيها السعي نحو غدٍ أفضل إلى مصدر للإرهاق النفسي العميق. سنغوص في أعماق الذات لنفهم كيف يتسلل هذا الشعور بالإرهاق إلينا، وكيف يؤثر على قراراتنا اليومية وطاقتنا الداخلية. ستتعلم كيف تميز علاماته المبكرة وكيف تتعامل مع هذا التناقض المؤلم بين الرغبة في التحسن والواقع الذي يفرض ثقله. إنه رحلة استكشاف للجانب المظلم للأمل، وكيف يمكن للضوء الخافت أن يصبح عبئًا. هل نحن حقًا أقوياء بما يكفي لمواجهة عبء الأمل؟ 🤔",
-    "hashtags": "#علم_نفس #تطوير_الذات #صحة_نفسية #تفكير_عميق #إرهاق_نفسي #الأمل #واقع #مشاعر #تحديات #تحليل_سلوك #psychoanalysis #selfhelp #mentalhealth #hope #psychology",
-    "search_terms": [
-      "woman looking out window thoughtful",
-      "man sitting alone pensive",
-      "person silhouetted against sunset contemplative",
-      "close up sad eyes emotional",
-      "overwhelmed person holding head",
-      "person walking away into distance pensive"
-    ],
-    "duration": 13,
-    "title_theme": "black",
-    "read_theme": "purple",
-    "video_filter": "gray",
-    "music": "a36.mp3",
-    "created_at": "2026-10-29T02:57:57.463498+00:00"
-  },
-  {
     "excel_number": 1380,
     "title": "السر النفسي وراء خوفك من التحقق لا التمني",
     "read_text": "👇 ما الذي يحدث فعلاً؟ في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "red",
     "music": "a35.mp3",
     "created_at": "2026-12-18T23:58:16.236051+00:00"
+  },
+  {
+    "excel_number": 1879,
+    "title": "لماذا تبدو بعض الكوابيس أذكى من الواقع؟",
+    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
+    "description": "هل سبق لك أن شعرت بأن عقلك ينسج ألغازًا أكثر تعقيدًا من تعقيدات حياتك اليومية؟ لماذا تبدو بعض الكوابيس وكأنها تحمل ذكاءً خفيًا يتفوق على منطق الواقع؟ قد يكون السبب أعمق مما تتخيل، يتعلق بكيفية معالجة دماغنا للخوف والتوتر أثناء النوم. غالبًا ما تتجلى هذه الكوابيس الذكية كرمز لمخاوف مكبوتة أو صراعات لم يتم حلها، حيث يحاول العقل الباطن إيجاد حلول بطرق غير تقليدية. إنها رحلة استكشافية إلى أعماق النفس البشرية، تكشف عن قدرة العقل على الابتكار حتى في أحلك لحظاته. هل تستطيع كوابيسنا حقًا أن تقدم لنا رؤى أعمق حول حياتنا مما يفعله الواقع أحيانًا؟",
+    "hashtags": "#علم_النفس #الكوابيس #العقل_الباطن #علم_النفس_العميق #تحليل_الأحلام #علم_النفس_التحليلي #تطوير_الذات #الحياة_الواقعية #الألغاز_النفسية #فهم_النفس #Dreams #Psychology #Subconscious #Nightmares #Mindfulness",
+    "search_terms": [
+      "cinematic emotional portrait of person in thought",
+      "person experiencing anxiety in dim lighting",
+      "abstract representation of fear or stress",
+      "dreamlike visuals of subconscious mind",
+      "close up of eyes showing contemplation",
+      "solitary figure in a metaphorical landscape"
+    ],
+    "duration": 15,
+    "title_theme": "pink",
+    "read_theme": "orange",
+    "video_filter": "black",
+    "music": "a36.mp3",
+    "created_at": "2026-12-19T00:59:17.521262+00:00"
   }
 ]
