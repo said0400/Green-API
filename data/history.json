@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1389,
-    "title": "لماذا يبدو الخوف أوضح من الرغبة أحيانًا؟",
-    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
-    "description": "هل سبق لك أن شعرت بأن الخوف يمسك بزمامك أقوى من أي رغبة جامحة؟  تلك المشاعر الأولية، هل حقاً تسكننا بنفس العمق؟  استعد لكشف المستور حول سيميائية العقل البشري المعقدة.  إنها ليست مجرد صدفة، بل هي استراتيجية بقاء متجذرة في أعماق وعينا.  نحن مبرمجون لندرك الخطر أولاً، قبل أن ندرك ما نسعى إليه.  هذا يفسر لماذا تتألق ظلال القلق في عقولنا أكثر من بريق أحلامنا.  الأمر أشبه بأنظمة الإنذار المبكر في حياتنا الداخلية.  فهل هذه الأسبقية المطلقة للخوف هي مجرد بقايا من الماضي، أم أنها تتحكم في قراراتنا الحاضرة بشكل أعمق مما نتخيل؟",
-    "hashtags": "#علم_نفس #علم_نفس_سلوكي #الخوف #الرغبة #تحليل_سلوك #تطوير_الذات #علم_نفس_اجتماعي #مشاعر #نفسي #ذكاء_عاطفي #psychology #behavioral_psychology #fear #desire #mindset",
-    "search_terms": [
-      "cinematic emotional portrait fear close up",
-      "introspective person looking away anxiety subtle fear",
-      "dramatic lighting human face contemplation thoughtful gaze",
-      "vulnerability raw emotion close up portrait",
-      "person lost in thought worried expression",
-      "moody cinematic shot of a person's face in shadow"
-    ],
-    "duration": 14,
-    "title_theme": "purple",
-    "read_theme": "orange",
-    "video_filter": "purple",
-    "music": "a51.mp3",
-    "created_at": "2026-10-30T03:02:01.598435+00:00"
-  },
-  {
     "excel_number": 1390,
     "title": "الحقيقة خلف إحساسك بأنك تأخرت عن حياتك",
     "read_text": "👇 التفسير النفسي في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_blue",
     "music": "a50.mp3",
     "created_at": "2026-12-19T23:37:39.055708+00:00"
+  },
+  {
+    "excel_number": 1889,
+    "title": "ماذا يعني أن تكره الاستيقاظ في أيام بعينها؟",
+    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
+    "description": "هل شعرت يومًا بأن يومًا معينًا في الأسبوع يثقل كاهلك وتكره أن تبدأه؟ ما الذي يخفيه عقلك الباطن خلف هذه المقاومة الشديدة للانطلاق في بداية أسبوع جديد أو يوم بعينه؟ قد لا يكون الأمر مجرد كسل، بل هو إشارة عميقة جدًا لما يحدث داخلك. هل سبق لك أن تساءلت عن الأسباب النفسية وراء هذا الشعور المبطن بالنفور من الاستيقاظ في أيام معينة؟ ربما هناك ارتباط خفي بين ذكريات سلبية مرتبطة بهذا اليوم، أو ربما ضغوط مستقبلية تتجسد في قلق غير مبرر. يبدو الأمر كأنه لغز نفسي يحتاج إلى فك شفرته، حيث تتداخل المشاعر والأفكار لتخلق حاجزًا غير مرئي. اكتشف معنا الأبعاد النفسية العميقة لهذا الظاهرة الغامضة التي قد تكون مفتاحًا لفهم أعمق لذاتك. ما هي الشرارة الحقيقية التي تطلق هذا الشعور البغيض كلما اقترب موعد ذلك اليوم؟",
+    "hashtags": "#كره_الاستيقاظ #علم_نفس #فضول #لغز_نفسي #صحة_نفسية #تحفيز #تطوير_الذات #مشاعر #اكتئاب_موسمي #قلق #حلول #تأمل #اكتشاف_الذات #wakingupblues #psychology",
+    "search_terms": [
+      "cinematic emotional person waking up tired",
+      "melancholy morning light window",
+      "thoughtful person looking out window",
+      "sadness in eyes close up portrait",
+      "alone in bed morning dread",
+      "slow motion emotional face morning"
+    ],
+    "duration": 13,
+    "title_theme": "yellow",
+    "read_theme": "red",
+    "video_filter": "dark_green",
+    "music": "a51.mp3",
+    "created_at": "2026-12-20T00:20:11.472490+00:00"
   }
 ]
