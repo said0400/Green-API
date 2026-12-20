@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1397,
-    "title": "السر وراء انجذابك للقصص التي تترك سؤالًا",
-    "read_text": "👇 التفسير في الوصف👇",
-    "description": "هل تساءلت يومًا لماذا تجذبك تلك القصص التي تنتهي بتركك معلقًا، تبحث عن إجابة؟ هناك سر نفسي عميق يكمن وراء هذا الانجذاب اللاواعي، شعور غامض يربط بين عقلك وبين ما لم يُكشف بعد. إنه ليس مجرد فضول عابر، بل استجابة بيولوجية عميقة لعدم الاكتمال. أدمغتنا مصممة لإكمال الأنماط وسد الفجوات، ولذلك عندما نواجه نهاية مفتوحة، تبدأ رحلة البحث الداخلية عن الحل. هذه النهايات غير المكتملة تحفز مناطق معينة في الدماغ مرتبطة بالتعلم وحل المشكلات، مما يجعل التجربة أكثر إثارة وتشويقًا. نحن نميل إلى الاهتمام بالأمور التي لا نفهمها بالكامل، فكلما كانت القصة أقل وضوحًا، زادت جاذبيتها. هل يعكس هذا الانجذاب دافعًا أساسيًا للإنسان لفهم العالم من حوله؟",
-    "hashtags": "#علم_نفس #علم_النفس_الإيجابي #فضول #تفكير_عميق #تحليل_شخصية #nlp #psychologyfacts #mindhacks #storytelling #narrative #completeness #curiosity #unsolvedmysteries #psychological #tiktokpsychology",
-    "search_terms": [
-      "cinematic close up thoughtful expression",
-      "emotional contemplative portrait looking away",
-      "person lost in thought mysterious atmosphere",
-      "woman with pensive look soft lighting",
-      "man deep in reflection looking into distance",
-      "unresolved emotion expressive face"
-    ],
-    "duration": 14,
-    "title_theme": "pink",
-    "read_theme": "yellow",
-    "video_filter": "gray",
-    "music": "a64.mp3",
-    "created_at": "2026-10-31T00:12:00.741178+00:00"
-  },
-  {
     "excel_number": 1398,
     "title": "لماذا تشعر أن بعض النهايات بدأت مبكرًا؟",
     "read_text": "👇 السبب الحقيقي في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a62.mp3",
     "created_at": "2026-12-20T21:59:12.124174+00:00"
+  },
+  {
+    "excel_number": 1897,
+    "title": "ماذا يعني أن تشعر أنك لم تنم رغم نومك؟",
+    "read_text": "👇 التفسير في الوصف👇",
+    "description": "هل تشعر بأنك لم تنم على الإطلاق رغم قضائك ساعات طويلة في السرير؟ هذا الإحساس الغريب قد يكون أكثر عمقًا مما تظن، فهو يضرب صميم صحتك النفسية والجسدية. ما السر وراء هذا الشعور المستمر بالإرهاق وعدم الانتعاش وكأن جفونك ثقيلة كالصخر؟ قد يكون جسدك يعطي إشارات خفية عن اختلال ما يحدث داخلك. هناك عوامل نفسية وعصبية معقدة تتلاعب بإدراكك للراحة، محولة تجربة النوم الهادئة إلى معركة استنزاف صامتة. هل نحن حقًا نستيقظ مرهقين أم أن عقولنا تقنعنا بذلك؟ استكشف معنا الخفايا المذهلة وراء هذا اللغز اليومي الذي يراه الكثيرون طبيعيًا، بينما هو قد يكون جرس إنذار حقيقي. ما الذي يمنع جسدك حقًا من الشعور بالراحة الحقيقية؟",
+    "hashtags": "#علم_النفس #نوم #إرهاق #صحة_نفسية #فراش #راحة #تعب #وعي #تحفيز #نصائح #حقيقة #psychology #sleep #exhaustion #mentalhealth",
+    "search_terms": [
+      "person waking up tired",
+      "exhausted man in bed",
+      "woman feeling drained",
+      "sleep deprivation",
+      "mental fatigue",
+      "heavy eyelids morning"
+    ],
+    "duration": 12,
+    "title_theme": "yellow",
+    "read_theme": "green",
+    "video_filter": "red",
+    "music": "a64.mp3",
+    "created_at": "2026-12-20T22:57:01.378714+00:00"
   }
 ]
