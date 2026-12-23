@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1423,
-    "title": "ماذا يعني أن يزعجك تجاهل رسالة غير مهمة؟",
-    "read_text": "👇 لماذا يحدث هذا؟ في الوصف👇",
-    "description": "هل شعرت يومًا بغضب شديد لمجرد تجاهل رسالة بسيطة لا تحمل أي أهمية؟ يبدو الأمر غريبًا، أليس كذلك؟ هذا الانزعاج المفاجئ يحمل في طياته سرًا دفينًا عن حالتك النفسية الداخلية. إنه ليس مجرد رد فعل عابر، بل هو إشارة عميقة لما يجري في أعماق عقلك الباطن. ربما يعكس هذا الانزعاج خوفًا من الرفض، أو شعورًا بعدم التقدير، أو حتى صراعًا مع توقعاتك العالية. قد يشير إلى أنك تضع قيمة أكبر من اللازم على التواصل، أو أنك حساس بشكل خاص للإشارات التي قد تفسرها على أنها إهمال. الحقيقة قد تكون أبسط وأكثر تعقيدًا مما تتخيل. هل تساءلت يومًا لماذا تمنح بعض التفاصيل الصغيرة كل هذه القوة لتؤثر في يومك؟",
-    "hashtags": "#علم_نفس #علم_نفس_سلوكي #تحليل_الشخصية #مشاعر #تجاهل #رسائل #ردود_فعل #نفسية #فكر #استفزاز #psychology #behavior #self_awareness #communication #mind",
-    "search_terms": [
-      "emotional portrait, thoughtful expression, looking away",
-      "person contemplating, subtle sadness, soft lighting",
-      "close-up face, pensive mood, natural light",
-      "woman thinking deeply, frustrated sigh, indoor setting",
-      "man looking out window, internal conflict, cinematic",
-      "anxious person, worried glance, shallow depth of field"
-    ],
-    "duration": 13,
-    "title_theme": "cyan",
-    "read_theme": "red",
-    "video_filter": "dark_green",
-    "music": "a30.mp3",
-    "created_at": "2026-11-02T23:16:17.016266+00:00"
-  },
-  {
     "excel_number": 1424,
     "title": "السر وراء فتحك الملف الشخصي بعد كل نقاش",
     "read_text": "👇 الإشارة التي لم تنتبه لها في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_blue",
     "music": "a29.mp3",
     "created_at": "2026-12-23T18:15:55.042465+00:00"
+  },
+  {
+    "excel_number": 1923,
+    "title": "ماذا يعني أن تشعر بالخجل من احتياج طبيعي؟",
+    "read_text": "👇 الحقيقة كاملة في الوصف👇",
+    "description": "هل شعرت يومًا بخجل غريب من حاجاتك الإنسانية البسيطة؟ تلك الرغبة الملحة في القرب، أو الحاجة إلى الدعم، أو حتى مجرد طلب المساعدة، قد تبدو أحيانًا كعبء ثقيل، كشيء يستوجب الاختباء. لكن ما الذي يكمن خلف هذا الشعور الغامض؟ لماذا نميل لتغطية احتياجاتنا الأساسية وكأنها وصمة عار؟ في أعماق النفس البشرية، تتشكل أحيانًا قناعات خفية تربط بين الضعف والخجل، مما يدفعنا إلى بناء جدران وهمية حول قلوبنا. هذا الفيديو سيكشف لك الستار عن الأسباب النفسية العميقة لهذا السلوك، ويشرح كيف أن الاعتراف باحتياجاتك هو بداية القوة الحقيقية، وليس ضعفًا. اكتشف معي لماذا يصبح الشعور بالخجل من أبسط احتياجاتك علامة واضحة على صراع داخلي عميق. هل حقًا ما نشعر به يعكس حقيقتنا أم ما تعلمناه؟",
+    "hashtags": "#علم_نفس #علم_النفس #علم_نفس_اجتماعي #علم_نفس_الطفل #تحليل_شخصية #تحليل_سلوك #تطوير_الذات #صحة_نفسية #علاقات #الخجل #احتياجات_نفسية #selflove #psychology #mentalhealth #behavioranalysis",
+    "search_terms": [
+      "vulnerable person looking away",
+      "sad person sitting alone",
+      "person contemplating deeply",
+      "emotional portrait close up",
+      "lonely person in thought",
+      "person hiding face in hands"
+    ],
+    "duration": 13,
+    "title_theme": "purple",
+    "read_theme": "yellow",
+    "video_filter": "red",
+    "music": "a30.mp3",
+    "created_at": "2026-12-23T19:44:09.327331+00:00"
   }
 ]
