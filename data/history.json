@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1457,
-    "title": "ماذا يعني أن ينظر الشخص للساعة أثناء حديثك؟",
-    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
-    "description": "هل سبق وتساءلت ماذا يخفي النظر المفاجئ للساعة أثناء محادثة؟ إنها ليست مجرد نزوة عابرة، بل قد تكون إشارة أعمق إلى حالة عقلية معقدة. غالبًا ما ترتبط هذه الحركة اللاواعية بمشاعر تتراوح بين الملل والرغبة في الهروب، لكن السر يكمن في التفاصيل الدقيقة التي تحكم هذه الإشارة. قد يعكس الأمر عدم اهتمام حقيقي بما يُقال، أو ربما يشير إلى رغبة دفينة في إنهاء التفاعل بسرعة. في بعض الأحيان، قد يكون مجرد علامة على التوتر أو الشعور بالضغط. فهم هذه الإشارات غير اللفظية يفتح لك بابًا لفهم أعمق للدوافع الحقيقية وراء تصرفات الآخرين. ما الذي يجعله يفضل عقارب الوقت على حديثك؟ هل هناك ما يشغل باله أكثر من كلماتك؟",
-    "hashtags": "#علم_نفس #لغة_الجسد #تحليل_السلوك #علاقات #تنمية_بشرية #نصائح #دراما #فضول #تفكير #سلوك #psychology #bodylanguage #behavioranalysis #relationships #communication",
-    "search_terms": [
-      "man looking at watch during conversation cinematic",
-      "woman checking time, feeling bored emotional",
-      "person glancing at watch, wanting to leave portrait",
-      "close up face, subtle watch check anxiety",
-      "thoughtful person looking away, checking wrist",
-      "overwhelmed person checking watch, seeking escape"
-    ],
-    "duration": 14,
-    "title_theme": "cyan",
-    "read_theme": "yellow",
-    "video_filter": "red",
-    "music": "a4.mp3",
-    "created_at": "2026-11-06T01:11:35.190174+00:00"
-  },
-  {
     "excel_number": 1458,
     "title": "السر وراء تحريك الحاجب لحظة الشك الحقيقي",
     "read_text": "👇 التفسير النفسي في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a3.mp3",
     "created_at": "2026-12-26T22:30:39.857650+00:00"
+  },
+  {
+    "excel_number": 4,
+    "title": "السر النفسي الذي يجعلك تفشل في ترك هاتفك قبل النوم",
+    "read_text": "👇 المعنى الحقيقي في الوصف👇",
+    "description": "هل سبق لك أن تساءلت لماذا تجد صعوبة بالغة في وضع هاتفك جانبًا قبل النوم؟ يبدو الأمر بسيطًا، لكن وراء هذا السلوك اليومي يكمن سر نفسي عميق يخدع عقلك باستمرار. أنت تظن أنك تتحكم بالقرار، لكن الحقيقة أعمق من ذلك بكثير. هناك آلية دقيقة جدًا تتلاعب برغباتك الأساسية، فتجعلك أسيرًا لشاشة لا تقدم لك سوى وهم الإشباع اللحظي. هذا السلوك ليس مجرد عادة سيئة، بل هو استجابة لمطالب داخلية غير مشبعة، تمنحك إياها التكنولوجيا بجرعات صغيرة متتالية. كل نقرة وكل تمريرة هي محاولة يائسة لسد فجوة أكبر. هل تدرك حقًا كيف يؤثر هذا الإدمان الصامت على أدائك اليومي وعلى صحتك العقلية؟",
+    "hashtags": "#علم_نفس #نوم #إدمان_الهاتف #نصائح #تطوير_الذات #صحة_نفسية #تحفيز #وعي #روتين_مسائي #تفكير #عادات #selfcare #psychology #digitaldetox #sleephygiene",
+    "search_terms": [
+      "person struggling with phone before sleep cinematic",
+      "emotional portrait of someone anxious about phone at night",
+      "close up face distracted by phone late at night",
+      "frustrated person trying to put phone away bed",
+      "late night phone addiction emotional close up",
+      "sleeplessness caused by phone screen glow cinematic"
+    ],
+    "duration": 14,
+    "title_theme": "purple",
+    "read_theme": "green",
+    "video_filter": "dark_green",
+    "music": "a4.mp3",
+    "created_at": "2026-12-26T23:13:52.939826+00:00"
   }
 ]
