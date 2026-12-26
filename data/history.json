@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1456,
-    "title": "الحقيقة خلف شد الشفاه عند كتم الاعتراض",
-    "read_text": "👇 الإشارة التي لم تنتبه لها في الوصف👇",
-    "description": "هل تساءلت يومًا عن الرسالة الحقيقية خلف تلك الابتسامة المصطنعة في اللحظات الحرجة؟ غالبًا ما تخفي إيماءاتنا البسيطة شبكات معقدة من المشاعر المتضاربة التي لا نفصح عنها أبدًا. هذا الشد الخفي للشفاه ليس مجرد عادة عابرة، بل هو درع نفسي يحاول عبثًا إخفاء الصراع الداخلي. إنه اعتراف صامت بأن الحقيقة المرغوبة لا تتماشى مع الواقع المفروض، محاولة يائسة للحفاظ على التوازن الهش. ينم عن رغبة دفينة في قول 'لا' ولكن خوفًا من العواقب، أو ربما مجرد فقدان للطاقة لمواجهة الموقف. إنه رقصة ما بين الظاهر والباطن، بين ما نشعر به وما نظهر. فهل نستطيع حقًا فهم ما يحدث خلف هذه الواجهة الصامتة؟",
-    "hashtags": "#علم_نفس #تحليل_سلوك #لغة_الجسد #تنمية_بشرية #علاقات #tiktokpsychology #bodylanguage #psychologyfacts #selfimprovement #relationshipgoals #socialskills #communication #emotionalintelligence #mindfulness #psychology",
-    "search_terms": [
-      "emotional portrait close-up woman suppressed emotion",
-      "subtle facial expression internal conflict cinematic",
-      "woman holding back words thoughtful gaze",
-      "anxiety subtle lip tension portrait",
-      "psychological struggle hidden feelings cinematic close-up",
-      "woman's face masked emotions subtle distress"
-    ],
-    "duration": 13,
-    "title_theme": "orange",
-    "read_theme": "green",
-    "video_filter": "dark_blue",
-    "music": "a3.mp3",
-    "created_at": "2026-11-06T00:37:32.270219+00:00"
-  },
-  {
     "excel_number": 1457,
     "title": "ماذا يعني أن ينظر الشخص للساعة أثناء حديثك؟",
     "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "red",
     "music": "a2.mp3",
     "created_at": "2026-12-26T21:06:45.813478+00:00"
+  },
+  {
+    "excel_number": 3,
+    "title": "لماذا يغضب والدك من أخطائك التي كان يرتكبها هو؟",
+    "read_text": "👇 التفسير الكامل في الوصف👇",
+    "description": "هل سبق وتساءلت لماذا يغضب الآباء بشدة من أخطاء يرتكبونها هم أنفسهم؟  الأمر يتجاوز مجرد التقلبات المزاجية العابرة، فهو يكشف عن أعماق نفسية معقدة لم تنتبه لها من قبل.  سنغوص في عالم الدوافع الخفية والرغبات المكبوتة التي تقود هذا السلوك المتناقض، لنكشف الستار عن الأسرار التي تخفيها الوجوه العائلية.  ربما يمثل غضب الأب تجاه أخطاء أبنائه طريقة لا شعورية لرفض جوانب معينة من ذاته، أو لمحاولة إعادة تشكيل الواقع ليتوافق مع صورة مثالية لا يملكها.  قد يكون هذا الغضب بمثابة قناع يخفي خوفاً عميقاً من الفشل أو عجزه عن تقبل فكرة التقدم في العمر.  في بعض الأحيان، يكون مجرد صدى للتجارب الماضية والتربية التي تلقاها، مما يعزز دائرة لا تنتهي من ردود الفعل المشابهة.  ما هو السر الحقيقي وراء هذه الديناميكية النفسية المربكة؟",
+    "hashtags": "#علم_نفس #علاقات_أسرية #تحليل_سلوك #علم_النفس_الاجتماعي #العلاقات_مع_الآباء #الصحة_النفسية #علم_نفس_الأسرة #تطوير_الذات #تفسير_الأحلام #التعامل_مع_النقد #psychoanalysis #parenting #familydynamics #behavioralpsychology #psychologyfacts",
+    "search_terms": [
+      "father's anger towards son's mistake cinematic",
+      "parental disappointment emotional portrait",
+      "generational conflict introspection cinematic",
+      "unconscious projection father son relationship",
+      "psychological drama family conflict close up",
+      "father's regret emotional struggle portrait"
+    ],
+    "duration": 12,
+    "title_theme": "yellow",
+    "read_theme": "red",
+    "video_filter": "black",
+    "music": "a3.mp3",
+    "created_at": "2026-12-26T22:30:39.857650+00:00"
   }
 ]
