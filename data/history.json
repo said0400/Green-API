@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1461,
-    "title": "ماذا يحدث عندما يبتلع الشخص ريقه قبل الرد؟",
-    "read_text": "👇 الجزء الأهم موجود في الوصف👇",
-    "description": "هل لاحظت يومًا ذلك الصمت المريب الذي يسبق إجابة شخص ما؟ تلك اللحظة التي تبتلع فيها ريقك قبل أن تنطق بكلمة، تحمل بين طياتها سرًا أعمق مما تتخيل. إنها ليست مجرد حركة لا إرادية، بل هي نافذة على عالم داخلي معقد يكشف الكثير عن طريقة تفكيرنا واستجابتنا. هذا الفعل البسيط يحمل دلالات نفسية عميقة، يكشف عن تردد، عن تقييم للكلمات القادمة، أو ربما محاولة لكسب بعض الثواني الثمينة لتنظيم الأفكار. قد يكون مؤشرًا على قلق خفي، أو إصرار على اختيار الرد المثالي، أو حتى محاولة بسيطة لتجنب المواجهة. اكتشف القوة الخفية وراء هذا الابتلاع المتوقف، وماذا يكشف حقًا عن عقلية المتحدث. هل هذا الابتلاع هو قناع أم نافذة؟",
-    "hashtags": "#علم_نفس #تحليل_سلوك #فضول #تفكير_عميق #تواصل_غير_لفظي #علم_نفس_اجتماعي #لغة_الجسد #psychoanalys #behavioranalysis #curiosity #deepthoughts #nonverbalcommunication #psychologyfacts #mindreading #humanbehavior",
-    "search_terms": [
-      "thoughtful person looking away cinematic",
-      "woman deep in thought portrait emotional",
-      "man pausing before speaking close up",
-      "introspective moment contemplation serene",
-      "person reflecting quiet solitude cinematic",
-      "anxious pause before answer close up"
-    ],
-    "duration": 11,
-    "title_theme": "green",
-    "read_theme": "black",
-    "video_filter": "red",
-    "music": "a14.mp3",
-    "created_at": "2026-11-06T18:32:13.326175+00:00"
-  },
-  {
     "excel_number": 1462,
     "title": "السر وراء اليدين المختفيتين تحت الطاولة",
     "read_text": "👇 ما وراء هذه الكلمات في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_blue",
     "music": "a13.mp3",
     "created_at": "2026-12-27T02:56:38.272612+00:00"
+  },
+  {
+    "excel_number": 8,
+    "title": "ما الذي يحدث لعقلك عندما تتجاهلك والدتك عمدًا؟",
+    "read_text": "👇 الإشارة التي لم تنتبه لها في الوصف👇",
+    "description": "هل تساءلت يومًا عن التأثير العميق للصمت المتعمد؟ عندما تتعمد والدتك تجاهلك، لا ينفطر قلبك فقط، بل يعبث بعقلك بطرق لا تتوقعها. هذه اللحظات القاسية تخلق ندوبًا نفسية تستمر حتى فترة طويلة. ما يحدث حقًا في أعماق دماغك يتجاوز مجرد الشعور بالرفض؛ إنه تغيير يتكشف ببطء، ويؤثر على فهمك لذاتك وعلاقاتك. هل تعتقد أن هذا التجاهل يجعلك أقوى أم هشًا؟ كيف يمكن لهذا التجاهل أن يعيد تشكيل طريقة تفاعلك مع العالم من حولك، ويجعلك تبحث عن التأكيد في أماكن خاطئة؟ إنه صراع داخلي حقيقي، غالبًا ما ينتهي بفقدان الثقة بالنفس، والشعور بأنك غير كافٍ. في نهاية المطاف، هل يصبح هذا التجاهل جزءًا من هويتك، أم هو مجرد اختبار قاسٍ لقدرتك على التكيف؟",
+    "hashtags": "#علم_النفس #التجاهل_المتعمد #العلاقات_الأسرية #الصحة_النفسية #تأثير_الأم #عقل_الطفل #الصد_العاطفي #الشعور_بالرفض #الثقة_بالنفس #علم_النفس_الاجتماعي #التفكيك_النفسي #EmotionalAbuse #ChildhoodTrauma #PsychologyFacts #MindGames",
+    "search_terms": [
+      "emotional woman portrait, sad expression, lonely, pensive, looking away",
+      "man crying, tears, emotional struggle, internal conflict, dark lighting",
+      "child looking out window, longing, sadness, atmospheric, cinematic",
+      "abandoned house interior, dusty, forgotten, sense of loss, somber mood",
+      "person staring into distance, lost in thought, psychological, introspective",
+      "silhouette against window, contemplation, isolation, emotional pain, moody"
+    ],
+    "duration": 12,
+    "title_theme": "orange",
+    "read_theme": "black",
+    "video_filter": "black",
+    "music": "a14.mp3",
+    "created_at": "2026-12-27T16:42:10.729781+00:00"
   }
 ]
