@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1465,
-    "title": "ماذا يعني أن يكثر الشخص من تعديل ملابسه؟",
-    "read_text": "👇 التفسير في الوصف👇",
-    "description": "هل سبق لك أن لاحظت أن البعض يكثر من تعديل ملابسه بشكل متكرر خلال اليوم؟ هذه العادة قد تحمل في طياتها رسائل نفسية عميقة تكشف الكثير عن دواخلنا. ما الذي يدفع الشخص لهذا الفعل دون وعي منه؟ هل هو مجرد سلوك عابر أم أنه يعكس حالة أعمق يمر بها؟ دعنا نغوص في عالم علم النفس لنكشف الأسرار الكامنة وراء هذا التصرف اللاواعي. غالبًا ما يرتبط هذا السلوك بالتوتر، القلق، أو عدم اليقين، حيث يشعر الشخص بحاجة للسيطرة على شيء مادي عندما يشعر بفقدان السيطرة في جوانب أخرى من حياته. قد يكون أيضًا محاولة لطلب الاهتمام أو لجذب انتباه الآخرين بطريقة غير مباشرة. إنه أشبه بلغة صامتة تتحدث عن احتياجاتنا ورغباتنا المخفية. هل يمكن لهذه التعديلات الطفيفة أن تخبرنا قصة حياتنا الداخلية؟",
-    "hashtags": "#علم_نفس #سلوك #تحليل_شخصية #لغة_الجسد #توتر #قلق #علاقات #وعي #لا_وعي #نصائح #تطوير_الذات #psychology #behavior #self_awareness #body_language",
-    "search_terms": [
-      "man adjusting tie cinematic",
-      "woman fidgeting with clothes emotional portrait",
-      "nervous person checking outfit close up",
-      "anxious individual adjusting collar thoughtful",
-      "person feeling self-conscious subtle movements",
-      "uncomfortable person smoothing clothes pensive"
-    ],
-    "duration": 13,
-    "title_theme": "cyan",
-    "read_theme": "black",
-    "video_filter": "black",
-    "music": "a18.mp3",
-    "created_at": "2026-11-06T23:34:16.615234+00:00"
-  },
-  {
     "excel_number": 1466,
     "title": "السر وراء ضحكة قصيرة بعد جملة حساسة",
     "read_text": "👇 السبب الحقيقي في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "black",
     "music": "a17.mp3",
     "created_at": "2026-12-27T20:16:55.911416+00:00"
+  },
+  {
+    "excel_number": 12,
+    "title": "لماذا تشعر أنك سمعت اسمك ينادى بينما أنت وحيد؟",
+    "read_text": "👇 التفاصيل التي تغير كل شيء في الوصف👇",
+    "description": "هل سبق لك أن شعرت بأن شخصًا ما ينادي اسمك في غرفتك الفارغة؟ قد يبدو الأمر مجرد وهم، لكن الحقيقة النفسية خلف هذه الظاهرة أعمق بكثير مما تتخيل. إنها ليست مجرد هلوسة عابرة، بل قد تكون مؤشرًا قويًا على نشاط عقلي غير واعٍ يكشف عن تركيزك الداخلي. هل يعقل أن يكون دماغك، في غياب المؤثرات الخارجية، قادرًا على توليد استجابات حسية ليبقيك في حالة تأهب؟ إنها عملية معقدة تربط بين الانتباه والذاكرة والتصور، وتشير إلى كيف يعالج عقلنا المعلومات حتى في سكونه التام. عندما ينادي اسمك من العدم، فربما يكون عقلك ببساطة يمارس تدريباته الذهنية الخفية، محاولًا صقل مهارات الإنصات لديك. فما هي الرسالة التي يحاول عقلك إيصالها لك في لحظات الوحدة تلك؟",
+    "hashtags": "#علم_النفس #حقيقة_علم_النفس #ظواهر_نفسية #علم_النفس_الاجتماعي #سلوك_بشري #تحليل_سلوك #عقل_البشر #علوم_نفسية #فضول #نصائح_نفسية #mind_tricks #psychologyfacts #behavior #humanbehavior #psycho",
+    "search_terms": [
+      "solitude introspection cinematic portrait",
+      "lonely thinking emotional close-up",
+      "inner monologue quiet reflection subtle",
+      "mindfulness absent-mindedness natural light",
+      "daydreaming contemplation serene",
+      "unconscious thoughts calm atmosphere"
+    ],
+    "duration": 12,
+    "title_theme": "pink",
+    "read_theme": "cyan",
+    "video_filter": "dark_green",
+    "music": "a18.mp3",
+    "created_at": "2026-12-27T21:37:15.530367+00:00"
   }
 ]
