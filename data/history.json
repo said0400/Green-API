@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1471,
-    "title": "لماذا يفضح الجلوس على طرف المقعد القلق؟",
-    "read_text": "👇 لماذا يحدث هذا؟ في الوصف👇",
-    "description": "هل لاحظت يومًا أن جلوسك على طرف المقعد يخبرنا سرًا عن حالتك النفسية؟ هذا الوضع البسيط يخفي وراءه كنزًا من الإشارات حول القلق المتملك. لماذا تتخذ أجسادنا هذه الوضعية اللاواعية عندما نشعر بالتوتر أو عدم الأمان؟ إنه استجابة فطرية، آلية دفاعية تعمل على مستوى عميق دون أن نشعر بها. الجسم يتأهب للهروب أو الدفاع، حتى في مواجهة تهديدات غير ملموسة. التشبث بحافة المقعد يمنح شعورًا زائفًا بالتحكم والاستعداد، كمن ينتظر شيئًا ما ليحدث. هذه الحركة اللاإرادية تكشف مدى تأثير القلق على أدق تصرفاتنا اليومية. هل تساءلت يومًا ما هي الرسالة التي يرسلها جسدك عندما تجلس بهذه الطريقة؟",
-    "hashtags": "#علم_نفس #قلق #علم_النفس_السلوكي #تحليل_شخصية #نصائح_نفسية #علم_نفس_اجتماعي #تطوير_الذات #مشاعر #صحة_نفسية #psychology #anxiety #behavioralpsychology #selfimprovement #mindfulness #psychologicalfacts",
-    "search_terms": [
-      "anxious person sitting on edge of seat cinematic",
-      "nervous person fidgeting on chair emotional portrait",
-      "fearful individual on edge of couch close up",
-      "stressed person tense on seat looking away",
-      "uncomfortable person on chair cinematic portrait",
-      "vulnerable person sitting alone worried expression"
-    ],
-    "duration": 13,
-    "title_theme": "cyan",
-    "read_theme": "red",
-    "video_filter": "red",
-    "music": "a28.mp3",
-    "created_at": "2026-11-07T17:01:04.714865+00:00"
-  },
-  {
     "excel_number": 1472,
     "title": "الحقيقة خلف التفاف الجسد بعيدًا رغم الموافقة",
     "read_text": "👇 الإشارة التي لم تنتبه لها في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "purple",
     "music": "a23.mp3",
     "created_at": "2026-12-28T03:28:56.688830+00:00"
+  },
+  {
+    "excel_number": 18,
+    "title": "ماذا يعني صمت والدك الطويل بعد ارتكابك لخطأ فادح؟",
+    "read_text": "👇 السبب الحقيقي في الوصف👇",
+    "description": "هل تساءلت يومًا لماذا يطول صمت الأب بعد خطأ جسيم ترتكبه؟  الصمت في هذه اللحظة ليس فراغًا، بل هو مساحة تتشكل فيها مشاعر أعمق من الكلمات، تفاصيل دقيقة قد تتجاهلها الأذن ولكنها تدركها الروح.  في هذا الفيديو، نغوص في أعماق النفس البشرية لنكشف ما وراء تلك السكون المطبق، لنفك رموز الإشارات غير المنطوقة التي تحمل ثقل التجارب وخيبات الأمل.  هذا الصمت قد يعني استيعابًا للألم، أو تقييمًا للصلاح، أو ربما توقعًا لتغيير قادم.  إنه حوار صامت يكشف عن طبقات معقدة من الحب، والخيبة، والأمل المخفي.  هل هذا الصمت اختبار لقوتك، أم دعوة للتفكير العميق في عواقب أفعالك؟",
+    "hashtags": "#علم_النفس #العلاقات_الأسرية #الوالدين #التحفيز #التطوير_الذاتي #التواصل_غير_اللفظي #فهم_الآخرين #مشاعر #الحياة #التعلم #تطوير #selfcare #psychology #parenting #family",
+    "search_terms": [
+      "father silence emotional portrait",
+      "parental disappointment contemplative closeup",
+      "man deep thought fatherhood",
+      "introspective male portrait cinematic",
+      "emotional father son moment silent",
+      "parental judgment silent reflection"
+    ],
+    "duration": 15,
+    "title_theme": "orange",
+    "read_theme": "cyan",
+    "video_filter": "gray",
+    "music": "a28.mp3",
+    "created_at": "2026-12-28T20:25:02.445876+00:00"
   }
 ]
