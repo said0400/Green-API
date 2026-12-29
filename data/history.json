@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1474,
-    "title": "السر وراء الابتسامة التي تظهر في جانب واحد",
-    "read_text": "👇 التفسير النفسي في الوصف👇",
-    "description": "هل تعلم أن ابتسامة جانب واحد قد تخفي عالمًا من المشاعر المعقدة؟ يغفل الكثيرون عن التفاصيل الدقيقة التي تفضح حقيقة ما يدور في عقولنا، وكيف أن أبسط تعابير الوجه قد تكون مفتاحًا لفهم أعمق للنفس البشرية. هذه الابتسامة الخفية، التي تبدو عابرة، تحمل في طياتها رسائل مشفرة عن مشاعر دفينة، عن صراع داخلي، أو ربما عن ذكاء اجتماعي فائق. إنها دعوة للتوقف والتأمل في لغة الجسد غير المنطوقة، تلك التي تتجاوز الكلمات لتكشف عن جوانب مخفية من الشخصية. هل تتساءل ما الذي يمكن أن يكشفه جانب واحد من ابتسامتك عن شخصيتك الحقيقية؟",
-    "hashtags": "#علم_النفس #تحليل_الشخصية #لغة_الجسد #علم_النفس_الاجتماعي #مشاعر #نصائح #تطوير_الذات #سلوك #الغموض #فهم_الناس #psychology #bodylanguage #behavior #humanbehavior #selfimprovement",
-    "search_terms": [
-      "subtle smile cinematic portrait",
-      "emotions behind a smile stock footage",
-      "hidden feelings facial expression film",
-      "thoughtful person close up emotional",
-      "psychology of expression cinematic",
-      "contemplative gaze soft focus"
-    ],
-    "duration": 15,
-    "title_theme": "yellow",
-    "read_theme": "green",
-    "video_filter": "red",
-    "music": "a31.mp3",
-    "created_at": "2026-11-07T21:06:17.904126+00:00"
-  },
-  {
     "excel_number": 1475,
     "title": "لماذا تشير القدم إلى المكان المرغوب؟",
     "read_text": "👇 الحقيقة كاملة في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "red",
     "music": "a30.mp3",
     "created_at": "2026-12-28T23:33:52.035309+00:00"
+  },
+  {
+    "excel_number": 21,
+    "title": "لماذا يقلدك صديقك في طريقة كلامك دون أن يشعر؟",
+    "read_text": "👇 ما الذي يقصده فعلاً؟ في الوصف👇",
+    "description": "هل لاحظت يومًا أن طريقة كلام أحدهم بدأت تشبه طريقتك بالضبط دون وعي؟ قد يبدو الأمر مجرد صدفة، لكنه يخفي تحت سطحه حقائق نفسية عميقة حول الانتماء والتقليد. ينجذب العقل البشري بشكل لا إرادي للأشخاص الذين يشعر بالارتباط بهم، مما يدفع لتبني إيماءاتهم، تعابيرهم، وحتى مفرداتهم كآلية لتقوية الروابط غير المرئية. هذا التقليد اللاواعي ليس مجرد محاكاة، بل هو اعتراف ضمني بالتقدير والإعجاب، وتعبير عن الرغبة في القرب. عندما يقلدك صديقك، فهو في الغالب يؤكد أنك تشكل جزءًا مهمًا من عالمه، وأنك مصدر إلهام له. هل تعتقد أن هذا التقليد يعزز الصداقة أم يثير قلقك؟",
+    "hashtags": "#علم_نفس #علم_النفس #علم_نفس_اجتماعي #سلوك_بشري #تقليد #صداقة #علاقات_إنسانية #تنمية_بشرية #تحليل_شخصية #تطوير_الذات #psychology #social_psychology #behavioral_psychology #friendship #relationships",
+    "search_terms": [
+      "intimate conversation emotional connection",
+      "subtle mirroring human interaction",
+      "unconscious mimicry empathy",
+      "people bonding trust connection",
+      "close friends understanding empathy",
+      "face expressions subtle emotions"
+    ],
+    "duration": 11,
+    "title_theme": "cyan",
+    "read_theme": "yellow",
+    "video_filter": "gray",
+    "music": "a31.mp3",
+    "created_at": "2026-12-29T00:26:54.104557+00:00"
   }
 ]
