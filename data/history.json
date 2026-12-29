@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1484,
-    "title": "الحقيقة النفسية خلف خفض الذقن أثناء الاستماع",
-    "read_text": "👇 المعنى الحقيقي في الوصف👇",
-    "description": "هل تعلم أن إيماءة خفض الذقن البسيطة أثناء الاستماع تخفي وراءها أسرارًا نفسية عميقة لم تخطر ببالك؟ إنها ليست مجرد عادة عابرة، بل رسالة لاواعية تحمل في طياتها الكثير. يفسر علماء النفس هذه الحركة على أنها دليل على الانفتاح الذهني والاستعداد لاستقبال المعلومات، لكن ما وراء هذا التفسير الظاهري؟ لماذا يتخذ البعض هذه الوضعية بشكل غريزي، بينما يتجنبها آخرون تمامًا؟ قد يشير ذلك إلى مستوى الثقة بالنفس، أو مدى تقبل الأفكار الجديدة، أو حتى طبيعة العلاقة بين المتحدث والمستمع. إن فهم هذه الإشارة الدقيقة يمكن أن يفتح لنا أبوابًا لفهم أعمق للتواصل غير اللفظي، ويكشف عن دوافع خفية تؤثر في تفاعلاتنا اليومية. هل تتوقف لتفكر في الرسائل التي ترسلها جسدك دون أن تدري؟",
-    "hashtags": "#علم_النفس #لغة_الجسد #السلوك_البشري #التواصل_غير_اللفظي #تحليل_الشخصية #نصائح_نفسية #الذكاء_العاطفي #تطوير_الذات #علاقات_صحية #علم_المشاعر #psychology #bodylanguage #behavioralanalysis #communicationtips #selfawareness",
-    "search_terms": [
-      "person listening intently, chin down, thoughtful expression, cinematic portrait",
-      "close-up of a person in deep thought, subtle chin movement, emotional portrait",
-      "psychological moment, listening with focus, head slightly down, cinematic",
-      "introspective gaze, chin resting on hand, soft focus, emotional portrait",
-      "non-verbal communication, listening gesture, chin down, cinematic mood",
-      "mindfulness, deep listening, contemplation, emotional close-up"
-    ],
-    "duration": 13,
-    "title_theme": "purple",
-    "read_theme": "red",
-    "video_filter": "dark_green",
-    "music": "a46.mp3",
-    "created_at": "2026-11-08T21:23:46.452468+00:00"
-  },
-  {
     "excel_number": 1485,
     "title": "ماذا يحدث عندما يتراجع الجسد نصف خطوة؟",
     "read_text": "👇 ما الذي يقصده فعلاً؟ في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_blue",
     "music": "a45.mp3",
     "created_at": "2026-12-29T20:59:34.112780+00:00"
+  },
+  {
+    "excel_number": 31,
+    "title": "ما الذي تخفيه زوجتك عندما تبالغ في الاهتمام بالتفاصيل؟",
+    "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
+    "description": "هل لاحظت كيف تتحول التفاصيل الصغيرة إلى مساحات شاسعة من الصمت المريب؟ عندما تبدأ زوجتك بالتدقيق في كل شاردة وواردة، ليس من قبيل المبالغة أنها تضع حجاباً سميكاً على حقيقة أكبر. هذا التركيز المفرط على التفاصيل ليس إلا قناعاً يخفي صراعاً داخلياً عميقاً، أو ربما محاولة يائسة لتجنب مواجهة ما. قد تكون هذه التفاصيل نافذتك الوحيدة لفهم العالم الذي تعيشه بعيداً عن عينيك، أو ربما هي محض تشتيت مقصود. ابحث جيداً في هذه التفاصيل، فقد تكون هي المفتاح الذي سيفتح لك أبواباً لم تكن تتخيل وجودها. هل هذه الحساسية تجاه التفاصيل مجرد قلق طبيعي أم أنها إشارة لخطر كامن؟",
+    "hashtags": "#علم_النفس #علاقات_زوجية #تحليل_سلوك #الاهتمام_بالتفاصيل #أسرار #الحياة_الزوجية #غموض #فضول #تفكير #psychoanalysis #relationshipgoals #behavior #secrets #intricacies #what_she_hides",
+    "search_terms": [
+      "woman lost in thought, cinematic",
+      "overthinking woman, emotional portrait",
+      "woman stressed, close up",
+      "woman looking away, melancholic",
+      "woman in contemplation, shallow depth of field",
+      "woman feeling anxious, dramatic lighting"
+    ],
+    "duration": 12,
+    "title_theme": "cyan",
+    "read_theme": "red",
+    "video_filter": "red",
+    "music": "a46.mp3",
+    "created_at": "2026-12-29T21:59:12.900457+00:00"
   }
 ]
