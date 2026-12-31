@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1503,
-    "title": "ماذا يحدث لعقلك عندما يملأ الفراغ بقصة؟",
-    "read_text": "👇 لماذا يحدث هذا؟ في الوصف👇",
-    "description": "هل سبق لك أن شعرت بأن الفراغ بداخلك يمتلك وعيًا خاصًا، وأن رواية معينة أصبحت ملاذك الوحيد؟ إن مجرد امتلاء العقل بقصة ما يغير آلية عمله بشكل جذري، مؤثرًا على إدراكك للواقع وموازينك الداخلية. يبدأ العقل في استهلاك كل معلومة تتعلق بتلك القصة، ليصبح جزءًا لا يتجزأ من تفكيرك اليومي. تتشكل قناعات جديدة، وتتبدل وجهات النظر، ويصبح تحليل الأحداث متأثرًا بخيوط تلك الرواية. هذه الظاهرة تكشف عمق قدرة القصص على إعادة تشكيل كياننا وهويتنا. إنها ليست مجرد ترف ذهني، بل هي عملية تحول نفسي قد لا ندرك أبعادها كاملة. هل نتحكم بالقصص التي نختارها، أم أنها هي من يتحكم بنا في نهاية المطاف؟ 🤔",
-    "hashtags": "#علم_النفس #تطوير_الذات #قصص #العقل_الباطن #التحفيز #تغيير_الواقع #فراغ_داخلي #قوة_القصص #تفكير_إيجابي #psychology #mindset #storytelling #selfhelp #innerpeace #inspiration",
-    "search_terms": [
-      "thoughtful person looking out window cinematic",
-      "woman deep in thought close up emotional",
-      "man staring into distance pensive",
-      "interior lonely room dramatic lighting",
-      "person reading book absorbing story",
-      "brain activity abstract visualization emotional"
-    ],
-    "duration": 12,
-    "title_theme": "cyan",
-    "read_theme": "red",
-    "video_filter": "black",
-    "music": "a70.mp3",
-    "created_at": "2026-11-10T21:34:48.590890+00:00"
-  },
-  {
     "excel_number": 1504,
     "title": "السر وراء ثقتك بذكرى لم تقع هكذا",
     "read_text": "👇 الإشارة التي لم تنتبه لها في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "purple",
     "music": "a69.mp3",
     "created_at": "2026-12-31T19:05:50.938743+00:00"
+  },
+  {
+    "excel_number": 50,
+    "title": "الحقيقة وراء أحلام السقوط من مكان مرتفع أثناء النوم",
+    "read_text": "👇 السبب الحقيقي في الوصف👇",
+    "description": "هل شعرت يومًا أنك تسقط من أعلى نقطة في منتصف نومك، لتستيقظ بفزع مفاجئ؟ هذا الشعور الغريب ليس مجرد عارض عابر، بل يحمل في طياته أسرارًا عميقة عن حالتك النفسية والجسدية. لماذا يحدث ذلك تحديدًا في لحظة الانتقال بين الوعي والنوم؟ وما هي الرسائل التي يحاول عقلك الباطن إيصالها لك من خلال هذا الكابوس المتكرر؟ إنها ليست مجرد هلوسة، بل قد تكون إشارة واضحة لاحتياجات غير ملباة أو توترات تراكمت دون أن تدركها. يكمن السر في تفسيرات علمية ونفسية مدهشة تفسر هذه الظاهرة. هل تساءلت يومًا ما الذي يحاول جسدك أن يقوله لك عندما يهتز فجأة في منتصف الليل؟",
+    "hashtags": "#علم_نفس #أحلام #تفسير_الأحلام #نوم #فزع_النوم #كوابيس #عقل_باطن #نصائح_نفسية #علم_النفس_التحليلي #psychology #dreams #dreaminterpretation #sleep #nightmares #subconscious",
+    "search_terms": [
+      "man falling dream cinematic",
+      "woman falling asleep stress",
+      "person waking up from nightmare",
+      "anxiety in sleep emotional",
+      "subconscious mind abstract",
+      "falling sensation sleep cinematic portrait"
+    ],
+    "duration": 13,
+    "title_theme": "yellow",
+    "read_theme": "cyan",
+    "video_filter": "dark_green",
+    "music": "a70.mp3",
+    "created_at": "2026-12-31T20:44:00.701346+00:00"
   }
 ]
