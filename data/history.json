@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1505,
-    "title": "لماذا يعيد الدماغ كتابة الماضي كل مرة؟",
-    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
-    "description": "هل سبق لك أن تساءلت لماذا ذكرياتك عن حدث معين تبدو مختلفة اليوم عما كانت عليه بالأمس؟ هذا ليس خطأك، بل هو خدعة مذهلة يقوم بها دماغك باستمرار. غالبًا ما نعتقد أن ذاكرتنا أشبه بتسجيل فيديو دقيق، لكن الحقيقة أبعد ما تكون عن ذلك. في الواقع، كل مرة تسترجع فيها ذكرى، يقوم دماغك بإعادة بنائها من جديد، ممزوجًا بمشاعر وتجارب حالية، مما يمنحها شكلاً جديدًا. هذا التكيف المستمر يسمح لنا بالتعامل مع التغيرات، لكنه يعني أيضًا أن الماضي الذي نعرفه قد لا يكون دقيقًا تمامًا. هل هذا يعني أن كل ما نتذكره هو مجرد وهم؟ وكيف يؤثر هذا على فهمنا لأنفسنا وللعالم من حولنا؟ اكتشف القوة الخفية لدماغك في إعادة تشكيل الواقع الخاص بك.",
-    "hashtags": "#علم_نفس #الذاكرة #الدماغ #psychology #memory #brain #تحليل_سلوك #ذكريات #relatability #self_awareness #علاقات #تطوير_الذات #neuroscience #mental_health #human_behavior",
-    "search_terms": [
-      "brain activity cinematic",
-      "memory reconstruction emotional",
-      "nostalgia portrait cinematic",
-      "past reflecting introspection",
-      "mind rewiring emotional portrait",
-      "human mind thought process cinematic"
-    ],
-    "duration": 13,
-    "title_theme": "red",
-    "read_theme": "orange",
-    "video_filter": "gray",
-    "music": "a2.mp3",
-    "created_at": "2026-11-10T23:47:54.974021+00:00"
-  },
-  {
     "excel_number": 1506,
     "title": "الحقيقة النفسية خلف نسيانك أسماء من لا يلمسونك",
     "read_text": "👇 التفسير النفسي في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "gray",
     "music": "a1.mp3",
     "created_at": "2026-12-31T21:39:36.350542+00:00"
+  },
+  {
+    "excel_number": 52,
+    "title": "ماذا يعني لو كنت تفكر في الموت بشكل مفاجئ؟",
+    "read_text": "👇 المعنى الحقيقي في الوصف👇",
+    "description": "هل سبق لك أن شعرت بفكرة الموت تغزو عقلك دون سابق إنذار؟ ما الذي قد تشير إليه هذه اللحظات المفاجئة التي تزرع قلقًا عميقًا في الروح؟ إنها ليست مجرد خواطر عابرة، بل قد تكون رسائل خفية من عقلك الباطن تدعوك للانتباه. غالبًا ما يخفي هذا الشعور الغامض أسبابًا أعمق تتجاوز مجرد المزاج العابر. قد يعكس إرهاقًا نفسيًا متراكمًا، أو رغبة لا واعية في التغيير، أو حتى إشارات إلى ضغوط حياتية لم تواجهها بشكل مباشر. في بعض الأحيان، يكون مجرد تفكير في الموت طريقة لتقدير الحياة بشكل أعمق. هل تعتقد أن هذه الأفكار هي دعوة للبحث عن معنى أعمق، أم مجرد ظاهرة نفسية عابرة لا تستحق القلق؟",
+    "hashtags": "#علم_النفس #الصحة_النفسية #التفكير_العميق #تحليل_السلوك #علم_المشاعر #التفكير_السلبي #اليقظة_الذهنية #البحث_عن_المعنى #التطور_الشخصي #life_lessons #mindfulness #psychologyfacts #mentalhealthawareness #selfdiscovery #innerpeace",
+    "search_terms": [
+      "melancholy portrait",
+      "contemplative close up",
+      "person lost in thought outdoors",
+      "anxious facial expression",
+      "emotional human connection",
+      "existential dread cinematic"
+    ],
+    "duration": 15,
+    "title_theme": "orange",
+    "read_theme": "purple",
+    "video_filter": "purple",
+    "music": "a2.mp3",
+    "created_at": "2026-12-31T22:53:10.563743+00:00"
   }
 ]
