@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1512,
-    "title": "السر وراء نسيانك للمهم وتذكر التافه المؤلم",
-    "read_text": "👇 ما الذي يحدث فعلاً؟ في الوصف👇",
-    "description": "لماذا تستمر في نسيان ما هو مهم حقًا، بينما يبقى الألم التافه محفورًا في ذاكرتك؟ هل تساءلت يومًا عن القوة الغامضة التي تجعل بعض الذكريات تتشبث بنا بينما تتلاشى أخرى؟ هناك سر دفين في أعمق أعماق النفس البشرية يحكم هذه الظاهرة، آلية دفاعية معقدة لم نفهمها بالكامل بعد. يعتقد الكثيرون أنها مجرد صدفة، لكن الواقع أعمق بكثير؛ يتعلق الأمر بكيفية معالجتنا للعواطف، وتصنيفنا للتجارب، وحتى ببنائنا لهويتنا. الأفكار المزعجة والمتناقضة تلعب دورًا حاسمًا، فهي غالبًا ما تجبرنا على تذكر التفاصيل المؤلمة الصغيرة لمنعنا من مواجهة حقيقة أكبر قد تكون مدمرة. إنها طريقة عقلك لحمايتك، بطريقة ملتوية. ما هو السبب الحقيقي وراء هذا النسيان الانتقائي، وهل هناك طريقة للتحكم فيه؟",
-    "hashtags": "#علم_نفس #الذاكرة #نسيان #تذكر #الالم #ذكريات #تحليل_سلوك #نفسي #عقل_البشر #psychology #memory #forgetting #trauma #human_behavior #mind",
-    "search_terms": [
-      "cinematic emotional portrait of pensive person",
-      "thoughtful face looking away",
-      "person lost in thought, soft lighting",
-      "overwhelmed mind, abstract visual",
-      "memory fading, selective focus",
-      "internal struggle, dramatic lighting"
-    ],
-    "duration": 15,
-    "title_theme": "green",
-    "read_theme": "cyan",
-    "video_filter": "black",
-    "music": "a15.mp3",
-    "created_at": "2026-11-11T22:24:02.093237+00:00"
-  },
-  {
     "excel_number": 1513,
     "title": "لماذا تبدو الطفولة أقرب من الأمس أحيانًا؟",
     "read_text": "👇 التفسير في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "red",
     "music": "a14.mp3",
     "created_at": "2027-01-01T17:47:50.877610+00:00"
+  },
+  {
+    "excel_number": 59,
+    "title": "لماذا يشعر بعض الناس بالمتعة عند رؤية الآخرين يفشلون؟",
+    "read_text": "👇 الحقيقة كاملة في الوصف👇",
+    "description": "هل سبق لك أن شعرت بمتعة خفية وأنت ترى شخصًا آخر يتعثر؟ هذا الشعور الغريب يحمل سرًا عميقًا في النفس البشرية، ويثير تساؤلات حول دوافعنا اللاواعية. لماذا نجد رضىً ما في فشل الآخرين، حتى لو لم يكن لديهم علاقة شخصية بنا؟ هذا الظاهرة، المعروفة علميًا باسم 'شمت' أو 'Felicitación Maliciosa'، لها جذور معقدة تتجاوز مجرد الحسد. يتعلق الأمر أحيانًا بتعزيز تقديرنا لذواتنا، أو بالشعور بالانتماء لمجموعة عند رؤية تماثل تجاربنا. قد يكون فشل الآخر تذكيرًا لنا بأننا لسنا وحدنا في معاناتنا، أو حتى إثباتًا بأن الصعوبات يمكن التغلب عليها. هذه الظاهرة تكشف جانبًا مظلمًا وربما إنسانيًا فطريًا في دواخلنا. هل هذا يعني أننا سيئون بطبيعتنا، أم أننا ببساطة نستخدم آليات دفاع نفسية معقدة للبقاء؟",
+    "hashtags": "#علم_نفس #شمت #فضول #تحليل_سلوك #تفكير_عميق #نفسيات #مشاعر_معقدة #self_sabotage #psychologyfacts #human_behavior #mindset #understanding_people #social_psychology #inner_thoughts #dark_psychology",
+    "search_terms": [
+      "sad man looking out window cinematic",
+      "woman crying alone portrait emotional",
+      "person looking defeated thoughtful",
+      "introspective mood lonely figure",
+      "frustrated person close up cinematic",
+      "contemplative expression soft focus"
+    ],
+    "duration": 11,
+    "title_theme": "red",
+    "read_theme": "pink",
+    "video_filter": "gray",
+    "music": "a15.mp3",
+    "created_at": "2027-01-01T19:05:47.292085+00:00"
   }
 ]
