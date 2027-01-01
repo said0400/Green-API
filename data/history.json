@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1510,
-    "title": "الحقيقة خلف تذكرك الأماكن من الضوء لا الشكل",
-    "read_text": "👇 ما وراء هذه الكلمات في الوصف👇",
-    "description": "لماذا تبدو بعض الأماكن مألوفة في الظلام أكثر من النور؟ هل عقلك يخترع ذكريات مكانية خاطئة أم أن هناك تفسيراً أعمق؟ إن الطريقة التي نتذكر بها الفضاء المحيط بنا ليست دائمًا دقيقة كما نعتقد، وغالبًا ما تتأثر بعوامل نفسية خفية. قد تجد نفسك تعرف طريقك بشكل أفضل في الظلام، وتشعر وكأنك زرت المكان من قبل، حتى لو كانت المرة الأولى. هذا الشعور الغريب يكمن في طبيعة الإدراك البشري وكيفية معالجتنا للمعلومات الحسية. هل هذه الظاهرة مجرد هلوسة بصرية أم أنها نافذة على قدرات الدماغ الخفية؟ كيف يؤثر الضوء أو غيابه على ذاكرتنا للمكان؟ هل يمكن أن تكون ذكرياتنا عن الأماكن مبنية على مشاعر أكثر من أشكال؟",
-    "hashtags": "#علم_النفس #الذاكرة #الادراك #العقل_البشري #حقائق_مثيرة #فضول #ألغاز #تطوير_الذات #تحفيز #العلاقات #علم_المشاعر #lifehacks #psychologyfacts #memory #brain",
-    "search_terms": [
-      "cinematic emotional person looking thoughtful in dim light",
-      "portrait of someone remembering a place in low light",
-      "interior dimly lit atmospheric memory",
-      "person lost in thought in a familiar dark space",
-      "psychological portrait of introspection",
-      "cinematic low light memory recall"
-    ],
-    "duration": 14,
-    "title_theme": "purple",
-    "read_theme": "red",
-    "video_filter": "gray",
-    "music": "a13.mp3",
-    "created_at": "2026-11-11T17:29:55.338785+00:00"
-  },
-  {
     "excel_number": 1511,
     "title": "ماذا يحدث عندما تسمع رواية تغيّر ذكرتك؟",
     "read_text": "👇 لماذا تعتبر هذه علامة مهمة؟ في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "purple",
     "music": "a10.mp3",
     "created_at": "2027-01-01T02:20:49.965859+00:00"
+  },
+  {
+    "excel_number": 57,
+    "title": "ماذا يعني لو كنت تتذكر تفاصيل تافهة من طفولتك؟",
+    "read_text": "👇 ما لا يخبرك به أحد في الوصف👇",
+    "description": "هل تساءلت يومًا لماذا تعلق في ذهنك أصغر التفاصيل وأكثرها عبثية من أيام طفولتك؟ تلك الومضات غير المتوقعة، كالأغنية التي كنت تسمعها أو لون ستارة غرفة قديمة، تحمل سرًا أعمق مما تظن. إنها ليست مجرد ذكريات عشوائية، بل قد تكون بصمات تركها اللاوعي ليبوح بمعانٍ خفية عن شخصيتك الحالية. يبدو الأمر وكأن عقلك يحتفظ بتلك التفاصيل ليس للإمتاع، بل ربما ليخبرك بشيء مهم عن مخاوفك، أحلامك، أو حتى رغباتك الدفينة التي لم تفهمها بعد. في بعض الأحيان، تشير هذه التفاصيل المتطفلة إلى أحداث مؤثرة شكلت نظرتك للعالم. ما الذي تخفيه ذاكرتك الطفولية عنك حقًا؟",
+    "hashtags": "#علم_نفس #ذكريات_الطفولة #تحليل_السلوك #علم_النفس_العميق #اللاوعي #تنمية_الذات #فضول #تفسير_الأحلام #psychology #childhoodmemories #behavioranalysis #mindfulness #selfdiscovery #secrets #unconsciousmind",
+    "search_terms": [
+      "childhood memory close up emotional",
+      "nostalgic childhood flashback cinematic",
+      "young child introspective portrait",
+      "memory recall subtle emotion",
+      "childhood innocence thoughtful gaze",
+      "lost in thought child portrait cinematic"
+    ],
+    "duration": 15,
+    "title_theme": "black",
+    "read_theme": "red",
+    "video_filter": "black",
+    "music": "a13.mp3",
+    "created_at": "2027-01-01T04:08:43.150059+00:00"
   }
 ]
