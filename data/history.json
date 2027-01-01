@@ -1,26 +1,5 @@
 [
   {
-    "excel_number": 1507,
-    "title": "ماذا يعني أن تتذكر الشعور لا الحدث؟",
-    "read_text": "👇 الحقيقة كاملة في الوصف👇",
-    "description": "هل تساءلت يومًا لماذا تستحضر بعض المشاعر بقوة أكبر من تفاصيل الأحداث نفسها؟ هل يمتلك الماضي ذاكرة خاصة بنا لا تفارقنا أبداً؟ قد يبدو الأمر غريباً، لكن الطريقة التي نتذكر بها العالم من حولنا تكشف أسرارًا عميقة عن عقولنا. إنها ليست مجرد ذكريات عابرة، بل هي بصمات روحانية تتشكل بفعل تجاربنا العميقة. هذا الفيديو يغوص في أعماق النفس البشرية ليكشف كيف أن الشعور قد يطغى على الحدث، وكيف أن الأحاسيس وحدها تصبح سجلاً لحياتنا. سنتعرف على الأسباب النفسية الكامنة وراء هذه الظاهرة وكيف تؤثر على إدراكنا للزمن. اكتشف لماذا تبقى المشاعر حية فينا حتى بعد أن تتلاشى تفاصيل الموقف. هل يمكن أن يكون ما نشعر به أصدق من أي شيء نراه؟",
-    "hashtags": "#علم_النفس #الذكريات #المشاعر #الوعي #التذكر #العقل_البشري #علم_النفس_الاجتماعي #تحليل_السلوك #self_awareness #memory #emotions #psychology_facts #mind_power #neurology #human_behavior",
-    "search_terms": [
-      "emotional portrait close-up",
-      "thoughtful expression cinematic",
-      "nostalgic memory looking away",
-      "pensive mood soft lighting",
-      "inner reflection close-up",
-      "vulnerable emotion face"
-    ],
-    "duration": 13,
-    "title_theme": "yellow",
-    "read_theme": "red",
-    "video_filter": "red",
-    "music": "a4.mp3",
-    "created_at": "2026-11-11T00:56:59.320216+00:00"
-  },
-  {
     "excel_number": 1508,
     "title": "السر وراء اختفاء التفاصيل وبقاء الجملة الواحدة",
     "read_text": "👇 التفاصيل التي تغير كل شيء في الوصف👇",
@@ -10498,5 +10477,26 @@
     "video_filter": "dark_green",
     "music": "a3.mp3",
     "created_at": "2026-12-31T23:56:22.364067+00:00"
+  },
+  {
+    "excel_number": 54,
+    "title": "لماذا يتغير سلوك زوجك تمامًا عندما يتواجد مع أصدقائه؟",
+    "read_text": "👇 السر وراء ذلك في الوصف👇",
+    "description": "هل تساءلت يومًا ما الذي يجعل زوجك يتحول بشكل جذري عند جلوسه مع أصدقائه؟ هذه الظاهرة النفسية تبدو غريبة، لكنها تحمل في طياتها أسرارًا عميقة عن الطبيعة البشرية والرغبة في الانتماء. هناك قوى خفية تؤثر على سلوكياتنا، تجعلنا نتصرف بطرق مختلفة تمامًا في بيئات اجتماعية متباينة. اكتشف معنا كيف تتشكل الهويات المتعددة لدينا، وكيف تؤثر ديناميكيات المجموعة على طريقة تعبيرنا عن ذواتنا الحقيقية، أم أنها مجرد أقنعة نخفي وراءها ما لا يريد الآخرون رؤيته؟ هل ما يظهر أمام أصدقائه هو الوجه الآخر لشخصيته، أم أنه مجرد انعكاس للبيئة المحيطة؟",
+    "hashtags": "#علم_النفس #علاقات #سلوك_الرجل #التغيير_السلوكي #ديناميكيات_المجموعة #الذكاء_الاجتماعي #الارتباط_الاجتماعي #تحليل_الشخصية #التأثير_الاجتماعي #Psychology #Relationships #BehavioralAnalysis #SocialDynamics #Couples #MaritalLife",
+    "search_terms": [
+      "man changing behavior with friends cinematic",
+      "male social dynamics emotional portrait",
+      "psychology of group behavior cinematic",
+      "identity shift men friends emotional",
+      "man conforming to group cinematic",
+      "subtle social influence male portrait"
+    ],
+    "duration": 12,
+    "title_theme": "red",
+    "read_theme": "green",
+    "video_filter": "black",
+    "music": "a4.mp3",
+    "created_at": "2027-01-01T01:01:04.697464+00:00"
   }
 ]
